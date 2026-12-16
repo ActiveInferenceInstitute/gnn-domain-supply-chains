@@ -1,5 +1,5 @@
 {
-  "source_sha256": "32bb6be8ff4dc6ebf214eb856b20c84372f412ca104c033a3b3b87503210f4a8",
+  "source_sha256": "51562c9350400ded182d2b03ccd1b297c9a0708af6989179114410ffb453f324",
   "formal_blocks": {
     "def:inventory-position": "Definition 1",
     "prop:lead-time-orders": "Proposition 1",
@@ -11,9 +11,9 @@
   "domain_proof_sha256": "faf0eb03ac1ab91fb4e42d2bf611b1c649317582d84587f363dd89716f7e6edb",
   "market_sha256": "4da24c09ad837dacbf8b15f0da96653f48cc9258f3810ffd77829ea66bd123c0",
   "integration_sha256": "e9aeb4dd44db7275edef6dd1cd16dbcefe1ab6fea4c0b4efd8b6efee4af0f460",
-  "offline_sha256": "53ecae0f358dee17d80d0b29b900baf7171bbee5d880427c1331577d9df8ef21",
+  "offline_sha256": "848b946c5573ce86b13ed208454edafb03dd07a3480fed63da00a5adfeb3ca45",
   "figures": 9,
-  "mathml": 46,
+  "mathml": 62,
   "numbered_equations": {
     "supply-report-timestamp": "1",
     "position-invariance": "2",
@@ -22,16 +22,19 @@
     "m25de755cc11e": "5",
     "mc57105a4e7d1": "6",
     "md0883ca386be": "7",
-    "pairedrestore": "8"
+    "pairedrestore": "8",
+    "twofactors": "9",
+    "recoverysign": "10",
+    "omitpairs": "11"
   },
   "contact": "daniel@activeinference.institute",
-  "doi_status": "10.5281/zenodo.25247896 (reserved)",
-  "reserved_doi": "10.5281/zenodo.25247896",
+  "doi_status": "10.5281/zenodo.25247896",
+  "manuscript_doi": "10.5281/zenodo.25247896",
   "model_study_sha256": "2563dcc4bc05327b6d93403af5c40755d38c4c64e2d67dcaad209897c1609008",
   "acquisition_sha256": "8fc32a5530574b452f9fccfa1221c53ebf405f3885d79865da702829d36d703c",
-  "internal_links": 61,
-  "commit": "bfa272e81b03f6cee174467e32a8a591c2076712",
-  "pdf_sha256": "811ff19ff971a537abed6a37c23283621cc7a65696b539c91014755b03b17995",
+  "internal_links": 72,
+  "commit": "f8094f59f476566d722cf156446c7ba8e6538f9a",
+  "pdf_sha256": "600a22e33c1dfd857f0e86e7c4026e9e1a51e07ba0221d8c9cbd8a29914ada86",
   "pilot_sha256": "bcd4b7e032498a2147a2e7c979f46ee60260b4cf2cdfea10fe4dbe7641bf776c",
   "robustness_sha256": "42ecb5e7bf396039ae3b5686ac2744be1a2d3f68da286b33470d5f32c3a81957"
 }
