@@ -1,0 +1,1059 @@
+{
+  "finding": "Report-minus-mask total cost ranged from -231.75 to 233.96 credits per path at equal fees.",
+  "limitation": "The single demand step stays fixed. Each phase moves all pre- and post-step reports, so the first post-step arrival cannot by itself explain phase differences.",
+  "measures": {
+    "by_phase": [
+      {
+        "first_post_step_report_delivery_week": 10,
+        "mean_cost_delta": -231.75,
+        "mean_immediate_units_delta": 1.3333333333333333,
+        "mean_operating_delta": -303.75,
+        "phase": 0,
+        "source_weeks": [
+          5,
+          9,
+          13,
+          17,
+          21,
+          25,
+          29,
+          33,
+          37,
+          41,
+          45,
+          49
+        ]
+      },
+      {
+        "first_post_step_report_delivery_week": 11,
+        "mean_cost_delta": 30.791666666666668,
+        "mean_immediate_units_delta": 0.4583333333333333,
+        "mean_operating_delta": -41.208333333333336,
+        "phase": 1,
+        "source_weeks": [
+          6,
+          10,
+          14,
+          18,
+          22,
+          26,
+          30,
+          34,
+          38,
+          42,
+          46,
+          50
+        ]
+      },
+      {
+        "first_post_step_report_delivery_week": 12,
+        "mean_cost_delta": 156.29166666666666,
+        "mean_immediate_units_delta": -0.4583333333333333,
+        "mean_operating_delta": 84.29166666666667,
+        "phase": 2,
+        "source_weeks": [
+          7,
+          11,
+          15,
+          19,
+          23,
+          27,
+          31,
+          35,
+          39,
+          43,
+          47,
+          51
+        ]
+      },
+      {
+        "first_post_step_report_delivery_week": 13,
+        "mean_cost_delta": 233.95833333333334,
+        "mean_immediate_units_delta": -0.7083333333333334,
+        "mean_operating_delta": 161.95833333333334,
+        "phase": 3,
+        "source_weeks": [
+          8,
+          12,
+          16,
+          20,
+          24,
+          28,
+          32,
+          36,
+          40,
+          44,
+          48,
+          52
+        ]
+      }
+    ],
+    "change_week": 9,
+    "rows": [
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 370,
+          "operating_cost": 4847,
+          "reports": 0,
+          "total_cost": 4847
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4472,
+            "reports": 36,
+            "total_cost": 4544
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4811,
+            "reports": 36,
+            "total_cost": 4883
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4988,
+            "reports": 36,
+            "total_cost": 5060
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 5068,
+            "reports": 36,
+            "total_cost": 5140
+          }
+        ],
+        "seed": 200
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 366,
+          "operating_cost": 5132,
+          "reports": 0,
+          "total_cost": 5132
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 4714,
+            "reports": 36,
+            "total_cost": 4786
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 367,
+            "operating_cost": 5037,
+            "reports": 36,
+            "total_cost": 5109
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 366,
+            "operating_cost": 5167,
+            "reports": 36,
+            "total_cost": 5239
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 366,
+            "operating_cost": 5242,
+            "reports": 36,
+            "total_cost": 5314
+          }
+        ],
+        "seed": 201
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 374,
+          "operating_cost": 4658,
+          "reports": 0,
+          "total_cost": 4658
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 374,
+            "operating_cost": 4304,
+            "reports": 36,
+            "total_cost": 4376
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 374,
+            "operating_cost": 4736,
+            "reports": 36,
+            "total_cost": 4808
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 374,
+            "operating_cost": 4776,
+            "reports": 36,
+            "total_cost": 4848
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 374,
+            "operating_cost": 4834,
+            "reports": 36,
+            "total_cost": 4906
+          }
+        ],
+        "seed": 202
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 376,
+          "operating_cost": 4569,
+          "reports": 0,
+          "total_cost": 4569
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 376,
+            "operating_cost": 4235,
+            "reports": 36,
+            "total_cost": 4307
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 376,
+            "operating_cost": 4611,
+            "reports": 36,
+            "total_cost": 4683
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 376,
+            "operating_cost": 4600,
+            "reports": 36,
+            "total_cost": 4672
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 376,
+            "operating_cost": 4652,
+            "reports": 36,
+            "total_cost": 4724
+          }
+        ],
+        "seed": 203
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 383,
+          "operating_cost": 4642,
+          "reports": 0,
+          "total_cost": 4642
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 383,
+            "operating_cost": 4525,
+            "reports": 36,
+            "total_cost": 4597
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 383,
+            "operating_cost": 4620,
+            "reports": 36,
+            "total_cost": 4692
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 383,
+            "operating_cost": 4730,
+            "reports": 36,
+            "total_cost": 4802
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 383,
+            "operating_cost": 4822,
+            "reports": 36,
+            "total_cost": 4894
+          }
+        ],
+        "seed": 204
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 376,
+          "operating_cost": 4354,
+          "reports": 0,
+          "total_cost": 4354
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 376,
+            "operating_cost": 4108,
+            "reports": 36,
+            "total_cost": 4180
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 376,
+            "operating_cost": 4417,
+            "reports": 36,
+            "total_cost": 4489
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 376,
+            "operating_cost": 4478,
+            "reports": 36,
+            "total_cost": 4550
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 376,
+            "operating_cost": 4517,
+            "reports": 36,
+            "total_cost": 4589
+          }
+        ],
+        "seed": 205
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 375,
+          "operating_cost": 4887,
+          "reports": 0,
+          "total_cost": 4887
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 375,
+            "operating_cost": 4639,
+            "reports": 36,
+            "total_cost": 4711
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 375,
+            "operating_cost": 4797,
+            "reports": 36,
+            "total_cost": 4869
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 375,
+            "operating_cost": 4996,
+            "reports": 36,
+            "total_cost": 5068
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 373,
+            "operating_cost": 5137,
+            "reports": 36,
+            "total_cost": 5209
+          }
+        ],
+        "seed": 206
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 380,
+          "operating_cost": 4656,
+          "reports": 0,
+          "total_cost": 4656
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4414,
+            "reports": 36,
+            "total_cost": 4486
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4609,
+            "reports": 36,
+            "total_cost": 4681
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4776,
+            "reports": 36,
+            "total_cost": 4848
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4878,
+            "reports": 36,
+            "total_cost": 4950
+          }
+        ],
+        "seed": 207
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 382,
+          "operating_cost": 4680,
+          "reports": 0,
+          "total_cost": 4680
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 382,
+            "operating_cost": 4422,
+            "reports": 36,
+            "total_cost": 4494
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 382,
+            "operating_cost": 4625,
+            "reports": 36,
+            "total_cost": 4697
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4817,
+            "reports": 36,
+            "total_cost": 4889
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 379,
+            "operating_cost": 4916,
+            "reports": 36,
+            "total_cost": 4988
+          }
+        ],
+        "seed": 208
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 386,
+          "operating_cost": 4763,
+          "reports": 0,
+          "total_cost": 4763
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 386,
+            "operating_cost": 4477,
+            "reports": 36,
+            "total_cost": 4549
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 385,
+            "operating_cost": 4682,
+            "reports": 36,
+            "total_cost": 4754
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 384,
+            "operating_cost": 4851,
+            "reports": 36,
+            "total_cost": 4923
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 384,
+            "operating_cost": 4933,
+            "reports": 36,
+            "total_cost": 5005
+          }
+        ],
+        "seed": 209
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 381,
+          "operating_cost": 4763,
+          "reports": 0,
+          "total_cost": 4763
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 382,
+            "operating_cost": 4433,
+            "reports": 36,
+            "total_cost": 4505
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 382,
+            "operating_cost": 4762,
+            "reports": 36,
+            "total_cost": 4834
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 379,
+            "operating_cost": 4830,
+            "reports": 36,
+            "total_cost": 4902
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 379,
+            "operating_cost": 4887,
+            "reports": 36,
+            "total_cost": 4959
+          }
+        ],
+        "seed": 210
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 370,
+          "operating_cost": 4768,
+          "reports": 0,
+          "total_cost": 4768
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4636,
+            "reports": 36,
+            "total_cost": 4708
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4771,
+            "reports": 36,
+            "total_cost": 4843
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4775,
+            "reports": 36,
+            "total_cost": 4847
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4821,
+            "reports": 36,
+            "total_cost": 4893
+          }
+        ],
+        "seed": 211
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 375,
+          "operating_cost": 4545,
+          "reports": 0,
+          "total_cost": 4545
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 375,
+            "operating_cost": 4310,
+            "reports": 36,
+            "total_cost": 4382
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 375,
+            "operating_cost": 4500,
+            "reports": 36,
+            "total_cost": 4572
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 375,
+            "operating_cost": 4654,
+            "reports": 36,
+            "total_cost": 4726
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 375,
+            "operating_cost": 4732,
+            "reports": 36,
+            "total_cost": 4804
+          }
+        ],
+        "seed": 212
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 369,
+          "operating_cost": 4886,
+          "reports": 0,
+          "total_cost": 4886
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 4775,
+            "reports": 36,
+            "total_cost": 4847
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 4785,
+            "reports": 36,
+            "total_cost": 4857
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 4916,
+            "reports": 36,
+            "total_cost": 4988
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 5001,
+            "reports": 36,
+            "total_cost": 5073
+          }
+        ],
+        "seed": 213
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 380,
+          "operating_cost": 4714,
+          "reports": 0,
+          "total_cost": 4714
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4356,
+            "reports": 36,
+            "total_cost": 4428
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4659,
+            "reports": 36,
+            "total_cost": 4731
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4805,
+            "reports": 36,
+            "total_cost": 4877
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 380,
+            "operating_cost": 4876,
+            "reports": 36,
+            "total_cost": 4948
+          }
+        ],
+        "seed": 214
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 379,
+          "operating_cost": 4850,
+          "reports": 0,
+          "total_cost": 4850
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 384,
+            "operating_cost": 4358,
+            "reports": 36,
+            "total_cost": 4430
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 381,
+            "operating_cost": 4786,
+            "reports": 36,
+            "total_cost": 4858
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 378,
+            "operating_cost": 4958,
+            "reports": 36,
+            "total_cost": 5030
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 378,
+            "operating_cost": 5016,
+            "reports": 36,
+            "total_cost": 5088
+          }
+        ],
+        "seed": 215
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 385,
+          "operating_cost": 4783,
+          "reports": 0,
+          "total_cost": 4783
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 385,
+            "operating_cost": 4689,
+            "reports": 36,
+            "total_cost": 4761
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 385,
+            "operating_cost": 4725,
+            "reports": 36,
+            "total_cost": 4797
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 385,
+            "operating_cost": 4851,
+            "reports": 36,
+            "total_cost": 4923
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 384,
+            "operating_cost": 5007,
+            "reports": 36,
+            "total_cost": 5079
+          }
+        ],
+        "seed": 216
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 367,
+          "operating_cost": 5109,
+          "reports": 0,
+          "total_cost": 5109
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 372,
+            "operating_cost": 4656,
+            "reports": 36,
+            "total_cost": 4728
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 5010,
+            "reports": 36,
+            "total_cost": 5082
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 367,
+            "operating_cost": 5157,
+            "reports": 36,
+            "total_cost": 5229
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 367,
+            "operating_cost": 5227,
+            "reports": 36,
+            "total_cost": 5299
+          }
+        ],
+        "seed": 217
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 369,
+          "operating_cost": 4954,
+          "reports": 0,
+          "total_cost": 4954
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 4541,
+            "reports": 36,
+            "total_cost": 4613
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 4896,
+            "reports": 36,
+            "total_cost": 4968
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 5092,
+            "reports": 36,
+            "total_cost": 5164
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 5172,
+            "reports": 36,
+            "total_cost": 5244
+          }
+        ],
+        "seed": 218
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 369,
+          "operating_cost": 5173,
+          "reports": 0,
+          "total_cost": 5173
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 377,
+            "operating_cost": 4672,
+            "reports": 36,
+            "total_cost": 4744
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 373,
+            "operating_cost": 5009,
+            "reports": 36,
+            "total_cost": 5081
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 5167,
+            "reports": 36,
+            "total_cost": 5239
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 369,
+            "operating_cost": 5223,
+            "reports": 36,
+            "total_cost": 5295
+          }
+        ],
+        "seed": 219
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 378,
+          "operating_cost": 4937,
+          "reports": 0,
+          "total_cost": 4937
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 381,
+            "operating_cost": 4687,
+            "reports": 36,
+            "total_cost": 4759
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 377,
+            "operating_cost": 4868,
+            "reports": 36,
+            "total_cost": 4940
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 377,
+            "operating_cost": 5018,
+            "reports": 36,
+            "total_cost": 5090
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 375,
+            "operating_cost": 5128,
+            "reports": 36,
+            "total_cost": 5200
+          }
+        ],
+        "seed": 220
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 372,
+          "operating_cost": 4869,
+          "reports": 0,
+          "total_cost": 4869
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 372,
+            "operating_cost": 4617,
+            "reports": 36,
+            "total_cost": 4689
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 371,
+            "operating_cost": 4824,
+            "reports": 36,
+            "total_cost": 4896
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 5001,
+            "reports": 36,
+            "total_cost": 5073
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 5085,
+            "reports": 36,
+            "total_cost": 5157
+          }
+        ],
+        "seed": 221
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 358,
+          "operating_cost": 5185,
+          "reports": 0,
+          "total_cost": 5185
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 364,
+            "operating_cost": 4767,
+            "reports": 36,
+            "total_cost": 4839
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 362,
+            "operating_cost": 5069,
+            "reports": 36,
+            "total_cost": 5141
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 358,
+            "operating_cost": 5215,
+            "reports": 36,
+            "total_cost": 5287
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 358,
+            "operating_cost": 5275,
+            "reports": 36,
+            "total_cost": 5347
+          }
+        ],
+        "seed": 222
+      },
+      {
+        "masked": {
+          "fees": 0,
+          "immediate_customer_units": 371,
+          "operating_cost": 4743,
+          "reports": 0,
+          "total_cost": 4743
+        },
+        "phase": [
+          {
+            "fees": 72,
+            "immediate_customer_units": 372,
+            "operating_cost": 4370,
+            "reports": 36,
+            "total_cost": 4442
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 371,
+            "operating_cost": 4869,
+            "reports": 36,
+            "total_cost": 4941
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4872,
+            "reports": 36,
+            "total_cost": 4944
+          },
+          {
+            "fees": 72,
+            "immediate_customer_units": 370,
+            "operating_cost": 4905,
+            "reports": 36,
+            "total_cost": 4977
+          }
+        ],
+        "seed": 223
+      }
+    ],
+    "warmup_weeks": 4,
+    "weeks": 53
+  },
+  "question": "Does moving a four-week reporting calendar at equal purchase count change its cost and service?",
+  "schema": "gnn-supply-chains/matched-purchase-phase-v1"
+}

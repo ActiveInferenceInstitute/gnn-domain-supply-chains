@@ -1,0 +1,3 @@
+# Abstract
+
+The time of a forecast and the use of a substitute change different parts of inventory risk. We compare report timing and perishable replenishment in two finite-horizon experiments. We generated 512 new synthetic worlds per study and replayed each label under the specified mechanism and a stress condition. The estimated gain in inventory and report cost was 1.793 (paired standard error 0.6997). The estimated gain in total shop cost was 11.26 (paired standard error 0.8818). The benefit of a later report vanished at the ordering deadline. Substitution reduced lost sales, but the increase in terminal waste exceeded the reduction in ordinary expiry. These contrasts concern the specified simulation laws. Earlier controls are retained separately.

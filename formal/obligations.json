@@ -1,0 +1,19 @@
+{
+  "primary": {
+    "assumptions": "(t lag lead due : ℕ) (h : lag + lead ≤ due)",
+    "model": "651ab15d295d15f1ef8658ad691bdb4c089045337efea348cd335b1b31c4222c",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationSupplyChains.latest_snapshot"
+    ]
+  },
+  "second": {
+    "assumptions": "(old fresh sold : ℕ) (h : sold ≤ old + fresh)",
+    "model": "0215a55d88c43bbef5d03f3deea97a7135703093987c521f96e1e0421b1707f6",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationSupplyChains.inventory_partition",
+      "ValidationSupplyChains.waste_contrast"
+    ]
+  }
+}

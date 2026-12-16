@@ -1,0 +1,132 @@
+# Interpretation of the original control
+
+The adaptive-versus-periodic comparison isolates timing among reporting policies with similar fulfillment and equal purchase counts. The much better outcomes of base stock change the operational interpretation. A more timely report does not guarantee that an estimate blended into a local policy produces a good upstream replenishment target. Immediate fulfillment and a transparent component breakdown are necessary to interpret any credit advantage. The current Brier loss evaluates only the inferred high-demand regime.
+
+The position proof assumes consistent counting of commitments and the same target and requirement paths when comparing order sequences. Real supply chains may forecast from observed delivery delays, revise promises, substitute across stock-keeping units, expedite orders, or cancel from multiple queues. The stochastic fixture has one item, calibrated threshold emissions and synthetic credits. Capacity and demand shifts occur together in the held-out scenario, so the observed difference cannot attribute sensitivity to one shift alone.
+
+An empirical validation would log generation, receipt and publication times for retail demand, replenishment requests and status changes before reconstructing each desk's information set. A split by facility and future calendar period should freeze forecast and control settings and check ledger closure independently. Where purchase timing can be randomized within a budget, compare matched-cost schedules prospectively using fill, backlog age and physical inventory as separate outcomes. Calibrate the fee, holding and service weights from the corresponding units before using the credit objective for a real replenishment decision.
+
+# Two linked experiments
+
+The first experiment isolates a mechanism in the original problem. The second asks a distinct question with a new observation and decision model. Both use synthetic worlds. The development sample comprises 64 seeds. Two held-out settings reuse 128 new seeds, so estimates across these settings are dependent. Each contrast uses a single paired difference per world. A world containing multiple agents, events or factorial cells contributes one observation.
+
+## Buying demand information before the order cutoff
+
+A paid demand report is useful only when the replenishment decision can still act on it. This experiment isolates the timing constraint in a single commitment with a physical lead time. Demand at the service deadline follows a two-state Markov process with symmetric transitions. A report is a noisy snapshot of the regime at purchase. It is released after a separate reporting lag. The buyer may place a low or high replenishment order at the last feasible clock. A late order cannot fill deadline demand. Both arms choose whether to pay for one report using its forecast reduction in expected inventory loss before the signal is observed.
+
+$$
+\Pr(H_D=1\mid R_s=r)=
+\frac{1}{2}+(2r-1)(a-\frac{1}{2})(2\rho-1)^{D-s}
+$$ {#eq:m25de755cc11e}
+
+Here $a$ is report accuracy, $\rho$ is regime persistence, and $D-s$ is the age of a snapshot at service. The opening arm can buy at clock zero. The deadline arm can buy at the latest snapshot whose release is still actionable. Both see only purchased, released reports when ordering, and estimate the terminal demand regime using the same known law. Their loss combines holding cost, shortage cost, and the report fee. The recovery diagnostic counts the physical inventory mismatch at the deadline.
+
+We compare paired demand paths and potential report errors under a development lead time, a shorter lead time that opens space for fresher snapshots, and a stress setting in which report and material delays consume the purchase window. The latest usable report should have greater forecast value under positive persistence, conditional on its arriving in time. Purchase fees and asymmetric costs can leave both arms with the same optimal stock order or make both decline a purchase. The single commitment removes upstream behavioral feedback, so the result does not identify a network-wide inventory effect. A field study would timestamp report orders, release, replenishment commitment, receipt and actual demand, then preregister a randomized purchase-timing comparison across comparable order cycles. [@lee1997]
+
+### Paired estimates
+
+The comparator is opening report. The proposed rule is deadline report. The score measures inventory and report cost per replenishment episode, with lower scores preferred. The difference subtracts the comparator from the proposed rule. The last column counts identical scores.
+
+| Setting | Worlds | Comparator | Proposed | Difference | Paired SE | Ties |
+|:---|---:|---:|---:|---:|---:|---:|
+| Development | 64 | 8.125 | 8.969 | 0.8438 | 2.21 | 0 |
+| Mechanism | 128 | 9.219 | 8.031 | -1.188 | 1.467 | 0 |
+| Stress | 128 | 9.688 | 9.688 | 0 | 0 | 128 |
+
+All realized scores coincide under stress. The proposed rule improves the score in 0 stress worlds and worsens it in 0. Stored decision records differ in 0 worlds. The recovery measure is defined as follows. Absolute unit mismatch at the service deadline. Its stress means are 4.844 for the comparator and 4.844 for the proposal.
+
+One stockkeeping item, one ordering deadline and known regime persistence omit multi-echelon feedback.
+
+## Perishable stocking with a flexible substitute
+
+When customers accept a substitute, shared capacity can make one product more valuable than its own sales forecast suggests. This experiment compares a substitution-aware order with a model that treats the products independently while observing the same realized shelf inventory. A shop opens with two products and fresh units arrive before demand. Stock from the prior day expires at closing after first-in-first-out consumption. New unsold units can carry over for one day. One product can substitute for the other's unfilled requests after its own customers are served. The environment draws daily demand spikes and a day-level acceptance condition independently.
+
+$$
+S= A\min\{(D_1-I_1)_+,(I_2-D_2)_+\}
+$$ {#eq:mc57105a4e7d1}
+
+Here (A) indicates acceptance, (D_i) is requested demand, and (I_i) is available opening stock following the replenishment. Accepted substitutions reduce both preferred-product shortages and leftover substitute stock by (S). Both policies choose integer orders under the same shelf capacity and minimize expected one-day cost. Both assign costs to unmet requests, purchases, expiring stock, and fresh carryover. On the last day, fresh leftovers incur disposal cost. The substitution-aware rule includes the acceptance probability in its forecasts. The comparison rule assumes zero substitution in its forecasts while the simulated consumers retain the same substitution behavior across arms.
+
+We pair shops by demand and acceptance draws. The mechanism setting has substantial substitution acceptance, while the stress condition makes substitution less reliable and couples that change with tighter shelf capacity, more demand spikes and higher disposal cost. The expected benefit is therefore conditional on the spare substitute stock remaining available after native demand. We report cost and the number of requests left unserved after substitution. A field comparison would obtain opening inventory and expiration age by unit, attempted purchases by preferred item, accepted substitutions and disposals, then freeze forecast laws on previous stores before testing matched replenishment cycles. Because the policy uses a single-day objective, it can sacrifice future service for lower current expected cost.
+
+### Paired estimates
+
+The comparator is separate stock. The proposed rule is substitution stock. The score measures total cost per shop episode, including ordering and carrying charges, with lower scores preferred. The difference subtracts the comparator from the proposed rule. The last column counts identical scores.
+
+| Setting | Worlds | Comparator | Proposed | Difference | Paired SE | Ties |
+|:---|---:|---:|---:|---:|---:|---:|
+| Development | 64 | 72.53 | 72.53 | 0 | 0 | 64 |
+| Mechanism | 128 | 75.18 | 61.28 | -13.9 | 1.568 | 0 |
+| Stress | 128 | 72.09 | 72.09 | 0 | 0 | 128 |
+
+All realized scores coincide under stress. The proposed rule improves the score in 0 stress worlds and worsens it in 0. Stored decision records differ in 0 worlds. The recovery measure is defined as follows. Units left unserved after actual substitution. Its stress means are 7.125 for the comparator and 7.125 for the proposal.
+
+Zero replenishment lead time and an exogenous all-or-none substitution event omit customer learning.
+
+## Interpreting the contrasts
+
+In [@fig:paired], a positive value favors the proposed policy after orienting each outcome to its preferred direction. Intervals describe Monte Carlo uncertainty under each specified generator. Reusing a seed across settings need not preserve every draw when program branches change. The intervals do not address model misspecification, repeated comparisons or uncertainty about real population parameters. A tie in a finite simulation leaves open differences on other histories.
+
+![Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.](figures/paired.png){#fig:paired width=100% fig-alt="Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."}
+
+## How the advantage changes under stress
+
+A score improvement counts as a win. We estimate the chance of a decisive pair and, conditional on a difference, the chance of a win. Both probabilities have independent symmetric beta priors with half-unit shapes. The table gives the posterior predictive probability of a win in a fresh simulation under each setting. When every pair ties, the conditional win probability stays at its prior.
+
+For the magnitude comparison we orient each score difference $g$ so positive favors the proposal. We keep the same seed label $i$ across the two settings and calculate
+
+$$
+s_i=g_{i,\mathrm{stress}}-g_{i,\mathrm{mechanism}}.
+$$ {#eq:md0883ca386be}
+
+Shift is the mean of these changes in each study’s own score units. SD is the posterior standard deviation of the mean under uniform simplex weights on the observed seed labels. It describes sensitivity to their relative weights and cannot capture outcomes absent from the simulations.
+
+| Study | Mechanism | Stress | Shift | SD |
+|:---|---:|---:|---:|---:|
+| Reports | 0.3436 | 0.001938 | −1.188 | 1.456 |
+| Substitution | 0.7761 | 0.001938 | −13.9 | 1.556 |
+
+Both stress comparisons tie throughout. The first experiment loses its actionable timing window. In the second, lower substitution acceptance and more spikes leave the tested order rules with identical scores. The latter finding concerns these arms and costs only. Logs of unmet demand and refused substitutions would help distinguish genuine agreement from sales censored at stockout.
+
+JAX computes the paired moments and predictive probabilities [@jaxteam]. RxInfer independently fits both probability factors [@bagaev2023]. Both use the same outcome records. Agreement checks the computations, while the simulation assumptions require separate validation.
+
+# Independent validation
+
+The benefit of a later report vanished at the ordering deadline. Substitution reduced lost sales, but the increase in terminal waste exceeded the reduction in ordinary expiry. In the following table, study I measures inventory and report cost and study II measures total shop cost. A positive gain favors the proposed policy. Each row has 512 paired comparisons. SE denotes the Monte Carlo standard error.
+
+| Study and setting | Gain | SE | Wins | Ties | Losses |
+|:---|---:|---:|---:|---:|---:|
+| I · mechanism | 1.793 | 0.6997 | 175 | 0 | 337 |
+| I · stress | 0 | 0 | 0 | 512 | 0 |
+| II · mechanism | 11.26 | 0.8818 | 370 | 0 | 142 |
+| II · stress | 0 | 0 | 0 | 512 | 0 |
+
+## Study I. Report timing against the replenishment clock
+
+Lee, So and Tang connect the value of sharing demand information to serial dependence in demand in a two-level supply chain [@lee2000sharing]. Here persistence determines how quickly a report loses predictive value. Pricing each report and imposing a final ordering time isolate the conditions under which that information can change one replenishment decision.
+
+The validation generator starts with the demand regime at service and samples earlier states backward. This works because the symmetric two-state chain starts at stationarity and is reversible. Separately generated report errors are applied after reconstructing the path. The evaluator prices stock remaining after service, counts requests left unmet and checks whether each purchased report could arrive before commitment.
+
+A separate calculation conditions on each report value and propagates the distribution of service demand one transition at a time. Holding persistence at 0.92 and lead time at two slots, the expected saving from the deadline policy declines from 1.983 to 1.105 cost units as reporting lag increases from one to two slots. The comparison includes the option to decline purchase. When lead time plus lag equals the service deadline, clock zero is the only available snapshot. Consequently both arms face the same decision for every signal.
+
+A procurement trial would randomize the timing offer within matched product and supplier groups. Record late arrivals, declined reports and attempted purchases to distinguish a narrow decision window from low information quality.
+
+Stress changed the mean gain by -1.793 (paired SE 0.6997). The complete policy outputs differed in 512 mechanism worlds and 0 stress worlds. The recovery endpoint was absolute unit mismatch at the service deadline. Its proposed-minus-comparator contrast was -2.07 under the mechanism and 0 under stress.
+
+Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.0004873 to 0.0009728. Both positive estimates come entirely from smoothing. No stress win or loss was observed.
+
+## Study II. Expiry and substitution in replenishment
+
+Bassok, Anupindi and Akella analyze allocation across products with downward substitution in a single selling period [@bassok1999inventory]. The simulated shop permits one direction of substitution subject to customer acceptance. Carrying fresh units into the next day links successive orders, making the distinction between ordinary expiry and terminal write-off consequential.
+
+The accounting check tracks individual units in arrival order. Each purchased unit must leave through a sale, ordinary expiry or disposal at the study horizon. On the original 128 mechanism paths the substitution policy leaves 4.156 fewer requests unmet per shop (paired standard error 0.324), while disposal rises by 0.789 units (0.151). The distinction between disposal and expiry changes the interpretation. Ordinary expiry falls by 0.602 units but the terminal write-off increases by 1.391.
+
+On the 512 fresh mechanism paths, total disposal rose by 0.9531 units per shop (paired SE 0.07478). Ordinary expiry fell by 0.5215 units while terminal disposal rose by 1.475. The stopping rule therefore affects the answer to the waste question.
+
+On the original paths, shortage charges fall by 16.625 cost units and carry charges fall by 1.819. Additional orders cost 2.967 and disposal costs increase by 1.578. The net saving of 13.898 therefore comes with more terminal stock. Under the study's disposal convention the joint objective fails despite the lower total cost. A reachability check enumerates both demand levels and both acceptance states at every reachable paired inventory. In development and stress both policies issue the same orders throughout.
+
+A shop trial should measure attempted purchases and accepted substitutions separately, track cohorts beyond the nominal endpoint and compare terminal disposal with realized salvage. This would test whether the apparent waste increase survives a rolling horizon.
+
+Stress changed the mean gain by -11.26 (paired SE 0.8818). The complete policy outputs differed in 512 mechanism worlds and 0 stress worlds. The recovery endpoint was units left unserved after actual substitution. Its proposed-minus-comparator contrast was -3.594 under the mechanism and 0 under stress.
+
+Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.0004873 to 0.0009728. Both positive estimates come entirely from smoothing. No stress win or loss was observed.

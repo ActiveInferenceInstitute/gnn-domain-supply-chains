@@ -1,0 +1,92 @@
+[
+  {
+    "axes": {
+      "arrivals": [
+        3,
+        52,
+        4
+      ],
+      "backlog": [
+        3,
+        52,
+        4
+      ],
+      "beliefHigh": [
+        3,
+        52,
+        4
+      ],
+      "cost": [
+        3
+      ],
+      "demand": [
+        52
+      ],
+      "fulfillment": [
+        3,
+        52,
+        4
+      ],
+      "ordered": [
+        3,
+        52,
+        4
+      ],
+      "orders": [
+        3,
+        52,
+        4
+      ],
+      "query": [
+        3,
+        52,
+        4
+      ],
+      "report": [
+        3,
+        52,
+        4
+      ],
+      "shipment": [
+        3,
+        52,
+        4
+      ],
+      "stock": [
+        3,
+        52,
+        4
+      ]
+    },
+    "edge_count": 18,
+    "file": "models/four-stage.gnn.md",
+    "model": "Inventory and delayed information in a four-stage pipeline",
+    "parameter_names": [
+      "weeks",
+      "delivery_delay",
+      "message_delay",
+      "initial_on_hand",
+      "initial_outbound",
+      "initial_pipeline",
+      "initial_orders",
+      "demand_low",
+      "demand_high",
+      "change_week",
+      "demand_jitter",
+      "warmup",
+      "holding_rate",
+      "backlog_rate",
+      "report_price",
+      "report_cycle",
+      "order_cap",
+      "cover_weeks",
+      "forecast_gain",
+      "high_prior",
+      "regime_hazard",
+      "order_likelihood_scale",
+      "report_likelihood_scale"
+    ],
+    "reader_commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+    "source_sha256": "719a0e302f0a48b4e7c35c39434811f0b33dfe58311669fdf6e45b4cffaffae1"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "case": "05-supply-chains",
+  "metrics": {
+    "first_posterior": 0.682926829268,
+    "last_posterior": 0.306791569087,
+    "prediction": 0.639024390244,
+    "sequence_probability": 0.1708
+  },
+  "repository": "gnn-supply-chains",
+  "schema": "gnn-research/reference-v1",
+  "source_sha256": "58637aab1a3518eaecd168615f50431197296dbc2a9a4f1d9c766e583213d377",
+  "stage": "synthetic"
+}

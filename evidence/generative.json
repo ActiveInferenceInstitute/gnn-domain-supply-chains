@@ -1,0 +1,168 @@
+{
+  "gnn_sha256": "0f0abe0cabd8e35c220b4979de684b160e0d584dae5442184102c194f999280f",
+  "implementation_sha256": "78bc1851a959fcb692c3c0ffb7b88362aa772a1d2e99d2b94c1115f468c732f8",
+  "ledger": {
+    "evaluator.jsonl": "9f7c8c6b169a99c8f70c20c740233f3b7eb9bc7b795329baf3723a82c4dfd008",
+    "trials.jsonl": "41c0951873b1bbc48636994154cf1cdb4a6bb131737888a20983e5d5a075bece"
+  },
+  "methods_sha256": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+  "microcase": {
+    "lagged_high": 0.65,
+    "receipt_position": 12
+  },
+  "phases": {
+    "development": {
+      "contrast": {
+        "adverse": 24,
+        "favorable": 40,
+        "max": 65.68,
+        "mean": -7.448125,
+        "min": -128.09,
+        "se": 3.4273665781,
+        "ties": 0
+      },
+      "n": 64,
+      "recovery": {
+        "adaptive": {
+          "max": 0.29223016425,
+          "mean": 0.23843182543,
+          "min": 0.18690441459,
+          "se": 0.0029792979118
+        },
+        "base_stock": {
+          "max": 0.29292754686,
+          "mean": 0.24599159386,
+          "min": 0.21377848012,
+          "se": 0.002499033856
+        },
+        "ewma": {
+          "max": 0.29292754686,
+          "mean": 0.24599159386,
+          "min": 0.21377848012,
+          "se": 0.002499033856
+        },
+        "periodic": {
+          "max": 0.29411884543,
+          "mean": 0.23900554323,
+          "min": 0.16442654649,
+          "se": 0.0033963536761
+        }
+      },
+      "scores": {
+        "adaptive": {
+          "max": 1989.16,
+          "mean": 863.98953125,
+          "min": 367.92,
+          "se": 46.792245471
+        },
+        "base_stock": {
+          "max": 946.91,
+          "mean": 422.1646875,
+          "min": 262.4,
+          "se": 19.106872442
+        },
+        "ewma": {
+          "max": 2231.92,
+          "mean": 1011.416875,
+          "min": 419.95,
+          "se": 54.85978468
+        },
+        "periodic": {
+          "max": 1997.66,
+          "mean": 871.43765625,
+          "min": 372.15,
+          "se": 47.365763297
+        }
+      }
+    },
+    "heldout": {
+      "contrast": {
+        "adverse": 51,
+        "favorable": 77,
+        "max": 160.77,
+        "mean": -6.987109375,
+        "min": -80.45,
+        "se": 2.8175099848,
+        "ties": 0
+      },
+      "n": 128,
+      "recovery": {
+        "adaptive": {
+          "max": 0.29925129748,
+          "mean": 0.24979029702,
+          "min": 0.18177472521,
+          "se": 0.0018130311848
+        },
+        "base_stock": {
+          "max": 0.30137794047,
+          "mean": 0.24983256867,
+          "min": 0.21647255857,
+          "se": 0.0018099679665
+        },
+        "ewma": {
+          "max": 0.30137794047,
+          "mean": 0.24983256867,
+          "min": 0.21647255857,
+          "se": 0.0018099679665
+        },
+        "periodic": {
+          "max": 0.31505310451,
+          "mean": 0.25227256975,
+          "min": 0.18538593242,
+          "se": 0.0023735414865
+        }
+      },
+      "scores": {
+        "adaptive": {
+          "max": 3162.94,
+          "mean": 1042.1232812,
+          "min": 335.04,
+          "se": 43.06239422
+        },
+        "base_stock": {
+          "max": 1783.9,
+          "mean": 503.02390625,
+          "min": 247.27,
+          "se": 21.958740726
+        },
+        "ewma": {
+          "max": 3182.2,
+          "mean": 1195.0883594,
+          "min": 421.83,
+          "se": 46.527762965
+        },
+        "periodic": {
+          "max": 3147.86,
+          "mean": 1049.1103906,
+          "min": 339.17,
+          "se": 42.825030266
+        }
+      }
+    }
+  },
+  "schema": "gnn-generative/2",
+  "spec": {
+    "baseline": "periodic",
+    "development": "regular_resupply",
+    "direction": "min",
+    "finding": "Paired service-adjusted supply cost under stochastic queues and delayed reporting",
+    "heldout": "volatile_resupply",
+    "limitation": "The stylized chain has one item and calibrated report emissions; credit weights are illustrative.",
+    "parameters": {
+      "ewma_weight": 0.28,
+      "horizon": 36,
+      "report_age": 2,
+      "report_fee": 1.0,
+      "review_interval": 4
+    },
+    "proposal": "adaptive",
+    "question": "When does a timestamped retailer report justify its purchase in a stochastic supply chain?",
+    "roles": {
+      "order": "Action",
+      "purchase": "Action",
+      "regime": "HiddenState",
+      "report": "Observation"
+    },
+    "unit": "simulation credits per chain"
+  }
+}

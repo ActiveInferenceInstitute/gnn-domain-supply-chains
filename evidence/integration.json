@@ -1,0 +1,872 @@
+{
+  "bridge": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+  "files": {
+    "models/acquisition.gnn.md": {
+      "graph": {
+        "annotations": {
+          "read": "Action",
+          "sensor": "LikelihoodMapping",
+          "signal": "Observation",
+          "state": "HiddenState",
+          "transition": "TransitionMatrix"
+        },
+        "axes": {
+          "belief": [
+            2
+          ],
+          "fee": [
+            2
+          ],
+          "read": [
+            2
+          ],
+          "risk": [
+            1
+          ],
+          "sensor": [
+            2,
+            2,
+            2
+          ],
+          "signal": [
+            2
+          ],
+          "state": [
+            2
+          ],
+          "transition": [
+            2,
+            2
+          ]
+        },
+        "edges": [
+          [
+            [
+              "state"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "read"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "sensor"
+            ],
+            "DIRECTED",
+            [
+              "signal"
+            ]
+          ],
+          [
+            [
+              "signal"
+            ],
+            "DIRECTED",
+            [
+              "belief"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "transition"
+            ]
+          ],
+          [
+            [
+              "transition"
+            ],
+            "DIRECTED",
+            [
+              "state"
+            ]
+          ],
+          [
+            [
+              "fee"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "risk"
+            ],
+            "DIRECTED",
+            [
+              "read"
+            ]
+          ]
+        ],
+        "horizon": 2,
+        "name": "05-supply-chains optional sensing",
+        "parameters": {
+          "early_cost": 0.05,
+          "late_cost": 0.05,
+          "outcomes": 2,
+          "prior_yes": 0.35
+        }
+      },
+      "identifiers": {
+        "read": "term-action",
+        "sensor": "term-likelihood",
+        "signal": "term-observation",
+        "state": "term-hidden-state",
+        "transition": "term-transition"
+      },
+      "local_roles": [
+        "belief",
+        "fee",
+        "risk"
+      ],
+      "original_labels": {},
+      "sha256": "874b871a00665240bc92917707a6d499279f6fab88dc5aa32bffd6b4eaae5034"
+    },
+    "models/four-stage.gnn.md": {
+      "graph": {
+        "annotations": {
+          "demand": "HiddenState",
+          "ordered": "Action",
+          "query": "Action",
+          "report": "Observation"
+        },
+        "axes": {
+          "arrivals": [
+            3,
+            52,
+            4
+          ],
+          "backlog": [
+            3,
+            52,
+            4
+          ],
+          "beliefHigh": [
+            3,
+            52,
+            4
+          ],
+          "cost": [
+            3
+          ],
+          "demand": [
+            52
+          ],
+          "fulfillment": [
+            3,
+            52,
+            4
+          ],
+          "ordered": [
+            3,
+            52,
+            4
+          ],
+          "orders": [
+            3,
+            52,
+            4
+          ],
+          "query": [
+            3,
+            52,
+            4
+          ],
+          "report": [
+            3,
+            52,
+            4
+          ],
+          "shipment": [
+            3,
+            52,
+            4
+          ],
+          "stock": [
+            3,
+            52,
+            4
+          ]
+        },
+        "edges": [
+          [
+            [
+              "demand"
+            ],
+            "DIRECTED",
+            [
+              "orders"
+            ]
+          ],
+          [
+            [
+              "ordered"
+            ],
+            "DIRECTED",
+            [
+              "orders"
+            ]
+          ],
+          [
+            [
+              "orders"
+            ],
+            "DIRECTED",
+            [
+              "backlog"
+            ]
+          ],
+          [
+            [
+              "arrivals"
+            ],
+            "DIRECTED",
+            [
+              "stock"
+            ]
+          ],
+          [
+            [
+              "stock"
+            ],
+            "DIRECTED",
+            [
+              "fulfillment"
+            ]
+          ],
+          [
+            [
+              "backlog"
+            ],
+            "DIRECTED",
+            [
+              "fulfillment"
+            ]
+          ],
+          [
+            [
+              "fulfillment"
+            ],
+            "DIRECTED",
+            [
+              "shipment"
+            ]
+          ],
+          [
+            [
+              "shipment"
+            ],
+            "DIRECTED",
+            [
+              "arrivals"
+            ]
+          ],
+          [
+            [
+              "demand"
+            ],
+            "DIRECTED",
+            [
+              "report"
+            ]
+          ],
+          [
+            [
+              "query"
+            ],
+            "DIRECTED",
+            [
+              "report"
+            ]
+          ],
+          [
+            [
+              "report"
+            ],
+            "DIRECTED",
+            [
+              "beliefHigh"
+            ]
+          ],
+          [
+            [
+              "orders"
+            ],
+            "DIRECTED",
+            [
+              "beliefHigh"
+            ]
+          ],
+          [
+            [
+              "beliefHigh"
+            ],
+            "DIRECTED",
+            [
+              "ordered"
+            ]
+          ],
+          [
+            [
+              "stock"
+            ],
+            "DIRECTED",
+            [
+              "ordered"
+            ]
+          ],
+          [
+            [
+              "backlog"
+            ],
+            "DIRECTED",
+            [
+              "ordered"
+            ]
+          ],
+          [
+            [
+              "stock"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ],
+          [
+            [
+              "backlog"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ],
+          [
+            [
+              "query"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ]
+        ],
+        "horizon": 52,
+        "name": "Inventory and delayed information in a four-stage pipeline",
+        "parameters": {
+          "backlog_rate": 3,
+          "change_week": 9,
+          "cover_weeks": 6,
+          "delivery_delay": 2,
+          "demand_high": 8,
+          "demand_jitter": 0,
+          "demand_low": 4,
+          "forecast_gain": 0.4,
+          "high_prior": 0.1,
+          "holding_rate": 1,
+          "initial_on_hand": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "initial_orders": [
+            [
+              4,
+              4,
+              4,
+              4
+            ]
+          ],
+          "initial_outbound": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "initial_pipeline": [
+            [
+              4,
+              4,
+              4,
+              4
+            ]
+          ],
+          "message_delay": 1,
+          "order_cap": 30,
+          "order_likelihood_scale": 4.0,
+          "regime_hazard": 0.05,
+          "report_cycle": 4,
+          "report_likelihood_scale": 0.8,
+          "report_price": 2,
+          "warmup": 4,
+          "weeks": 52
+        }
+      },
+      "identifiers": {
+        "demand": "term-hidden-state",
+        "ordered": "term-action",
+        "query": "term-action",
+        "report": "term-observation"
+      },
+      "local_roles": [
+        "arrivals",
+        "backlog",
+        "beliefHigh",
+        "cost",
+        "fulfillment",
+        "orders",
+        "shipment",
+        "stock"
+      ],
+      "original_labels": {},
+      "sha256": "719a0e302f0a48b4e7c35c39434811f0b33dfe58311669fdf6e45b4cffaffae1"
+    },
+    "models/reference.gnn.md": {
+      "graph": {
+        "annotations": {
+          "A": "LikelihoodMapping",
+          "B": "TransitionMatrix",
+          "C": "Preference",
+          "D": "Prior",
+          "o": "Observation",
+          "s": "HiddenState",
+          "t": "Time",
+          "u": "Action"
+        },
+        "axes": {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            2,
+            2,
+            1
+          ],
+          "C": [
+            2
+          ],
+          "D": [
+            2
+          ],
+          "o": [
+            2
+          ],
+          "s": [
+            2
+          ],
+          "t": [
+            1
+          ],
+          "u": [
+            1
+          ]
+        },
+        "edges": [
+          [
+            [
+              "D"
+            ],
+            "DIRECTED",
+            [
+              "s"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "UNDIRECTED",
+            [
+              "A"
+            ]
+          ],
+          [
+            [
+              "A"
+            ],
+            "UNDIRECTED",
+            [
+              "o"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "UNDIRECTED",
+            [
+              "B"
+            ]
+          ],
+          [
+            [
+              "u"
+            ],
+            "DIRECTED",
+            [
+              "B"
+            ]
+          ]
+        ],
+        "horizon": 2,
+        "name": "The four-echelon distribution game / two-step observation control",
+        "parameters": {
+          "emission_no": 0.2,
+          "emission_yes": 0.8,
+          "enter_yes": 0.12,
+          "prior_yes": 0.35,
+          "stay_yes": 0.88
+        }
+      },
+      "identifiers": {
+        "A": "term-likelihood",
+        "B": "term-transition",
+        "C": "term-preference",
+        "D": "term-prior",
+        "o": "term-observation",
+        "s": "term-hidden-state",
+        "t": "term-time",
+        "u": "term-action"
+      },
+      "local_roles": [],
+      "original_labels": {
+        "A": "LikelihoodMatrix",
+        "B": "TransitionMatrix",
+        "C": "LogPreferenceVector",
+        "D": "PriorOverHiddenStates",
+        "o": "Observation",
+        "s": "HiddenState",
+        "t": "Time",
+        "u": "Action"
+      },
+      "sha256": "58637aab1a3518eaecd168615f50431197296dbc2a9a4f1d9c766e583213d377"
+    },
+    "models/v2.gnn.md": {
+      "graph": {
+        "annotations": {
+          "order": "Action",
+          "purchase": "Action",
+          "regime": "HiddenState",
+          "report": "Observation"
+        },
+        "axes": {
+          "backlog": [
+            4
+          ],
+          "belief": [
+            4,
+            2
+          ],
+          "capacity": [
+            5
+          ],
+          "commitments": [
+            4
+          ],
+          "cost": [
+            1
+          ],
+          "demand": [
+            10
+          ],
+          "order": [
+            4
+          ],
+          "position": [
+            4
+          ],
+          "purchase": [
+            4
+          ],
+          "regime": [
+            2
+          ],
+          "report": [
+            4,
+            2
+          ],
+          "stock": [
+            4
+          ],
+          "transit": [
+            4
+          ]
+        },
+        "edges": [
+          [
+            [
+              "regime"
+            ],
+            "DIRECTED",
+            [
+              "regime"
+            ]
+          ],
+          [
+            [
+              "regime"
+            ],
+            "DIRECTED",
+            [
+              "demand"
+            ]
+          ],
+          [
+            [
+              "demand"
+            ],
+            "DIRECTED",
+            [
+              "report"
+            ]
+          ],
+          [
+            [
+              "purchase"
+            ],
+            "DIRECTED",
+            [
+              "report"
+            ]
+          ],
+          [
+            [
+              "report"
+            ],
+            "DIRECTED",
+            [
+              "belief"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "order"
+            ]
+          ],
+          [
+            [
+              "stock"
+            ],
+            "DIRECTED",
+            [
+              "position"
+            ]
+          ],
+          [
+            [
+              "commitments"
+            ],
+            "DIRECTED",
+            [
+              "position"
+            ]
+          ],
+          [
+            [
+              "backlog"
+            ],
+            "DIRECTED",
+            [
+              "position"
+            ]
+          ],
+          [
+            [
+              "position"
+            ],
+            "DIRECTED",
+            [
+              "order"
+            ]
+          ],
+          [
+            [
+              "position"
+            ],
+            "DIRECTED",
+            [
+              "purchase"
+            ]
+          ],
+          [
+            [
+              "order"
+            ],
+            "DIRECTED",
+            [
+              "commitments"
+            ]
+          ],
+          [
+            [
+              "capacity"
+            ],
+            "DIRECTED",
+            [
+              "stock"
+            ]
+          ],
+          [
+            [
+              "transit"
+            ],
+            "DIRECTED",
+            [
+              "stock"
+            ]
+          ],
+          [
+            [
+              "stock"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ],
+          [
+            [
+              "backlog"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ],
+          [
+            [
+              "purchase"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ]
+        ],
+        "horizon": 36,
+        "name": "Timestamped reporting in a stochastic supply chain",
+        "parameters": {
+          "ewma_weight": 0.28,
+          "horizon": 36,
+          "report_age": 2,
+          "report_fee": 1.0,
+          "review_interval": 4
+        }
+      },
+      "identifiers": {
+        "order": "term-action",
+        "purchase": "term-action",
+        "regime": "term-hidden-state",
+        "report": "term-observation"
+      },
+      "local_roles": [
+        "backlog",
+        "belief",
+        "capacity",
+        "commitments",
+        "cost",
+        "demand",
+        "position",
+        "stock",
+        "transit"
+      ],
+      "original_labels": {},
+      "sha256": "0f0abe0cabd8e35c220b4979de684b160e0d584dae5442184102c194f999280f"
+    }
+  },
+  "finite_law": {
+    "comparison": "strict improvement greater than 1e-14 nats",
+    "first": {
+      "information_nats": 0.1764561231968,
+      "posterior": [
+        [
+          0.6829268292682926,
+          0.3170731707317073
+        ],
+        [
+          0.11864406779661014,
+          0.8813559322033899
+        ]
+      ],
+      "predictive": [
+        0.41,
+        0.59
+      ]
+    },
+    "last": {
+      "information_nats": 0.1764561231968,
+      "posterior": [
+        [
+          0.6829268292682926,
+          0.3170731707317073
+        ],
+        [
+          0.11864406779661014,
+          0.8813559322033899
+        ]
+      ],
+      "predictive": [
+        0.41,
+        0.59
+      ]
+    },
+    "last_posterior": 0.30679156908665106,
+    "reachable_checks": 18,
+    "scales": 6,
+    "transition_next_previous_action": [
+      [
+        [
+          0.88
+        ],
+        [
+          0.12
+        ]
+      ],
+      [
+        [
+          0.12
+        ],
+        [
+          0.88
+        ]
+      ]
+    ],
+    "zero_mass_policy": "no contribution"
+  },
+  "upstream": {
+    "Active_Inference_Ontology": "2e87cb3659eab765386222c33b5b7d880ca36583",
+    "Generalized_Notation_Notation": "4c249ce89d8375ee3f67afbdad30bfee704cec63",
+    "fep_formal": "a1088835807114d014fa5dc8752d8747805d4485"
+  }
+}

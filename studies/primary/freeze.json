@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "opening_report",
+    "deadline_report"
+  ],
+  "design": "6f28a9a5ad1c3019f5fde34f0258ad03291127cadaf26fc7150c87e19c2fb956",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "inventory and report cost per replenishment episode",
+  "n": 512,
+  "orientation": "min",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "6bba1695ec3fa0c6afc4ccc64910a88587945c07700c053b5220b1696cbb55cb",
+  "preregistration": "66674f200ec1565bc4310989aebaa5c163e95a896f4058e9985f862f8df793a3",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Absolute unit mismatch at the service deadline.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "05.primary",
+  "validator": "44d338177ef793a402a459ba2aef7bd9581daf2b94165d472ae91548654500a3"
+}

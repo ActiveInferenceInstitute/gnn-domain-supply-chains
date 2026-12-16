@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "separate_stock",
+    "substitution_stock"
+  ],
+  "design": "630ce2f432ba69cbe27bfb4e27500590ed8b6d2499c7664701f029f4dfe853a6",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "lost-sales and waste cost per shop episode",
+  "n": 512,
+  "orientation": "min",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "85bddaab4dfc143c33af4bae464fb4ec1cea3f63894c124bf0aa6fe46a2d787d",
+  "preregistration": "2b1656b6b67588064d57cc24e609aba1edd41f15260de76d6adc8892941f9f56",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Units left unserved after actual substitution.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "05.second",
+  "validator": "fe5fc40d446ae3b6c88d7de1f3e18adbd5a413cf929583fc662d95e9ac460cc2"
+}

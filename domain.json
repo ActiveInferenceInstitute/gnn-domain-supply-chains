@@ -1,0 +1,13 @@
+{
+  "id": "05",
+  "repository": "gnn-domain-supply-chains",
+  "historical": "gnn-supply-chains",
+  "branch": "codex/05-supply-chains",
+  "case": "05-supply-chains",
+  "baseline": "8f78dc49da930978b83d400ab1fcde557ed17233",
+  "studies": [
+    "primary",
+    "second"
+  ],
+  "capabilities": []
+}

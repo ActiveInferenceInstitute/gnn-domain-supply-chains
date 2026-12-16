@@ -1,0 +1,14 @@
+{
+  "id": "05",
+  "series": "Supply networks",
+  "motif": "Four stages with twelve starting units at each stage",
+  "color": "#93501D",
+  "light": "#FFC56C",
+  "interpretation": [
+    "The denominator is customer demand variance. Flat demand leaves this ratio undefined, even if orders also stay constant.",
+    "Cost combines holding, backlog and information charges. Read it alongside immediate customer service.",
+    "Units count as filled only when the retailer can supply them at once. Clearing a backlog later does not undo a delay.",
+    "Each trajectory contributes its largest retail backlog before averaging. This measure excludes waiting elsewhere in the chain."
+  ],
+  "paper_title": "The value of demand reports and substitution in inventory control"
+}

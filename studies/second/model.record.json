@@ -1,0 +1,378 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "shop_demand",
+        ">",
+        "inventory_and_sales"
+      ],
+      [
+        "inventory_and_sales",
+        ">",
+        "joint_replenishment"
+      ],
+      [
+        "joint_replenishment",
+        ">",
+        "outcome"
+      ],
+      [
+        "shop_demand",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "inventory_and_sales=observe(shop_demand)\njoint_replenishment=decide(inventory_and_sales)\noutcome=score(shop_demand,joint_replenishment)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "acceptance": 0.8,
+      "capacity": 8,
+      "carry_cost": 0.8,
+      "days": 9,
+      "high": 5,
+      "low": 2,
+      "order_cost": 0.6,
+      "shortage_cost": 4,
+      "spike_a": 0.38,
+      "spike_b": 0.25,
+      "waste_cost": 2
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "Can stocking a flexible substitute reduce lost sales without increasing expiry costs? A joint one-day stocking rule anticipates one-way substitution and consumes old stock first. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Expiry and substitution in replenishment",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 0,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 1,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "inventory_and_sales": "Observation",
+      "joint_replenishment": "Action",
+      "outcome": "Outcome",
+      "shop_demand": "HiddenState"
+    },
+    "passive_model": false,
+    "state_factors": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "shop_demand",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "shop_demand",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "inventory_and_sales",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "joint_replenishment",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "Can stocking a flexible substitute reduce lost sales without increasing expiry costs? A joint one-day stocking rule anticipates one-way substitution and consumes old stock first. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "shop_demand"
+        ],
+        "targets": [
+          "inventory_and_sales"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "inventory_and_sales"
+        ],
+        "targets": [
+          "joint_replenishment"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "joint_replenishment"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "shop_demand"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Expiry and substitution in replenishment",
+    "ontology": {
+      "inventory_and_sales": "Observation",
+      "joint_replenishment": "Action",
+      "outcome": "Outcome",
+      "shop_demand": "HiddenState"
+    },
+    "parameters": [
+      {
+        "name": "days",
+        "section": "InitialParameterization",
+        "value": 9
+      },
+      {
+        "name": "capacity",
+        "section": "InitialParameterization",
+        "value": 8
+      },
+      {
+        "name": "low",
+        "section": "InitialParameterization",
+        "value": 2
+      },
+      {
+        "name": "high",
+        "section": "InitialParameterization",
+        "value": 5
+      },
+      {
+        "name": "spike_a",
+        "section": "InitialParameterization",
+        "value": 0.38
+      },
+      {
+        "name": "spike_b",
+        "section": "InitialParameterization",
+        "value": 0.25
+      },
+      {
+        "name": "acceptance",
+        "section": "InitialParameterization",
+        "value": 0.8
+      },
+      {
+        "name": "shortage_cost",
+        "section": "InitialParameterization",
+        "value": 4
+      },
+      {
+        "name": "waste_cost",
+        "section": "InitialParameterization",
+        "value": 2
+      },
+      {
+        "name": "carry_cost",
+        "section": "InitialParameterization",
+        "value": 0.8
+      },
+      {
+        "name": "order_cost",
+        "section": "InitialParameterization",
+        "value": 0.6
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "inventory_and_sales=observe(shop_demand)\njoint_replenishment=decide(inventory_and_sales)\noutcome=score(shop_demand,joint_replenishment)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "shop_demand",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "inventory_and_sales",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "joint_replenishment",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1328,
+    "name": "model.gnn.md",
+    "sha256": "sha256:0215a55d88c43bbef5d03f3deea97a7135703093987c521f96e1e0421b1707f6"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

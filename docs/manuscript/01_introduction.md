@@ -1,0 +1,17 @@
+# Introduction
+
+A burst of replenishment orders can reflect retail demand, stock rebuilding, or a delayed response to a previous shortage. These signals are endogenous once each desk chooses an order based on its recent queue and stock. The bullwhip literature identifies demand-signal processing, batching, rationing and price variation as sources of upstream amplification [@lee1997]. Distribution-game experiments examined ordering behavior and information availability under delays [@sterman1989; @croson2006]. Controlled numerical agents make it possible to replay the same customer shocks while changing ordering rules [@xiao2009].
+
+Forecast changes, replenishment delays and demand sharing can all affect upstream order volatility [@chen2000]. The previous deterministic lead-time experiment fixes inventory-position coverage and separates changes in receipts from changes in ordering. Here the chain faces random stocking opportunities as well as demand variation. The study asks when downstream demand information is worth buying, compared first with a periodic policy at equal fees and then with no-report rules under the same physical conditions. The retail report has a known generation time. A demand filter uses that timestamp even though payment and release occur later.
+
+The primary comparison uses a single service-adjusted cost at a common price. We inspect immediate fulfillment and recovery of the hidden demand regime separately. This design distinguishes a controller that forecasts the demand regime well from one that serves customers well while moving goods through four separate queues.
+
+## Report freshness and physical flexibility under supply constraints
+
+The bullwhip literature describes demand-signal processing as a source of upstream amplification [@lee1997], and work on simple supply chains links forecasting, information, and lead times to order variance [@chen2000]. The report-timing study holds the stocking action fixed in form and shifts the snapshot toward the last feasible order. Its mean gain in the mechanism condition reverses the development comparison, and the stresses yield a tie. A newer snapshot may more closely track the demand state or simply be available in fewer actionable situations. The result does not identify which effect dominates across real operational calendars.
+
+The stocking study addresses a different source of resilience. A flexible product can substitute for a preferred product, but overstock can expire and customers may refuse the substitute. The paired proposal helps under the mechanism setting and ties in the other reported settings. The gain could reflect improved service through substitution or the model's specific joint stocking heuristic and expiry accounting. A discriminating experiment would vary report age and release independently of supplier delays in a controlled replay, then cross expiry pressure with a randomized offer of substitution at fixed stock. Recording fill rates, refusals, leftovers, and actual order times would identify whether either mechanism improves service through better forecasts or through a larger set of feasible ways to fulfill demand.
+
+## Two questions for independent validation
+
+Does buying a report at the latest actionable snapshot reduce stock imbalance? Can stocking a flexible substitute reduce lost sales without increasing expiry costs? Each question has its own observation process, score, recovery endpoint and independent generator. The original control provides a separate point of reference.

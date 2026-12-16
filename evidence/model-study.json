@@ -1,0 +1,2689 @@
+{
+  "calendar": [
+    {
+      "cycle": 3,
+      "extra_units": 16,
+      "mean_extra_cost": -158.7,
+      "paths": [
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 374,
+            "operating": 4635,
+            "reports": 0,
+            "total": 4635
+          },
+          "paid": {
+            "immediate": 374,
+            "operating": 4416,
+            "reports": 48,
+            "total": 4512
+          },
+          "requested": 374,
+          "seed": 0
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 361,
+            "operating": 4252,
+            "reports": 0,
+            "total": 4252
+          },
+          "paid": {
+            "immediate": 361,
+            "operating": 4188,
+            "reports": 48,
+            "total": 4284
+          },
+          "requested": 361,
+          "seed": 1
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 369,
+            "operating": 4572,
+            "reports": 0,
+            "total": 4572
+          },
+          "paid": {
+            "immediate": 369,
+            "operating": 4485,
+            "reports": 48,
+            "total": 4581
+          },
+          "requested": 370,
+          "seed": 2
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 366,
+            "operating": 4872,
+            "reports": 0,
+            "total": 4872
+          },
+          "paid": {
+            "immediate": 370,
+            "operating": 4667,
+            "reports": 48,
+            "total": 4763
+          },
+          "requested": 376,
+          "seed": 3
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 371,
+            "operating": 4669,
+            "reports": 0,
+            "total": 4669
+          },
+          "paid": {
+            "immediate": 375,
+            "operating": 4283,
+            "reports": 48,
+            "total": 4379
+          },
+          "requested": 376,
+          "seed": 4
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 373,
+            "operating": 4834,
+            "reports": 0,
+            "total": 4834
+          },
+          "paid": {
+            "immediate": 378,
+            "operating": 4557,
+            "reports": 48,
+            "total": 4653
+          },
+          "requested": 378,
+          "seed": 5
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 370,
+            "operating": 4904,
+            "reports": 0,
+            "total": 4904
+          },
+          "paid": {
+            "immediate": 372,
+            "operating": 4436,
+            "reports": 48,
+            "total": 4532
+          },
+          "requested": 373,
+          "seed": 6
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 360,
+            "operating": 4798,
+            "reports": 0,
+            "total": 4798
+          },
+          "paid": {
+            "immediate": 360,
+            "operating": 4621,
+            "reports": 48,
+            "total": 4717
+          },
+          "requested": 360,
+          "seed": 7
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 371,
+            "operating": 4646,
+            "reports": 0,
+            "total": 4646
+          },
+          "paid": {
+            "immediate": 372,
+            "operating": 4263,
+            "reports": 48,
+            "total": 4359
+          },
+          "requested": 372,
+          "seed": 8
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 369,
+            "operating": 4551,
+            "reports": 0,
+            "total": 4551
+          },
+          "paid": {
+            "immediate": 369,
+            "operating": 4270,
+            "reports": 48,
+            "total": 4366
+          },
+          "requested": 369,
+          "seed": 9
+        }
+      ],
+      "week": 9
+    },
+    {
+      "cycle": 4,
+      "extra_units": -6,
+      "mean_extra_cost": 213.5,
+      "paths": [
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 374,
+            "operating": 4635,
+            "reports": 0,
+            "total": 4635
+          },
+          "paid": {
+            "immediate": 374,
+            "operating": 4801,
+            "reports": 33,
+            "total": 4867
+          },
+          "requested": 374,
+          "seed": 0
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 361,
+            "operating": 4252,
+            "reports": 0,
+            "total": 4252
+          },
+          "paid": {
+            "immediate": 361,
+            "operating": 4424,
+            "reports": 33,
+            "total": 4490
+          },
+          "requested": 361,
+          "seed": 1
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 369,
+            "operating": 4572,
+            "reports": 0,
+            "total": 4572
+          },
+          "paid": {
+            "immediate": 369,
+            "operating": 4805,
+            "reports": 33,
+            "total": 4871
+          },
+          "requested": 370,
+          "seed": 2
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 366,
+            "operating": 4872,
+            "reports": 0,
+            "total": 4872
+          },
+          "paid": {
+            "immediate": 360,
+            "operating": 5090,
+            "reports": 33,
+            "total": 5156
+          },
+          "requested": 376,
+          "seed": 3
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 371,
+            "operating": 4669,
+            "reports": 0,
+            "total": 4669
+          },
+          "paid": {
+            "immediate": 371,
+            "operating": 4737,
+            "reports": 33,
+            "total": 4803
+          },
+          "requested": 376,
+          "seed": 4
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 373,
+            "operating": 4834,
+            "reports": 0,
+            "total": 4834
+          },
+          "paid": {
+            "immediate": 373,
+            "operating": 4816,
+            "reports": 33,
+            "total": 4882
+          },
+          "requested": 378,
+          "seed": 5
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 370,
+            "operating": 4904,
+            "reports": 0,
+            "total": 4904
+          },
+          "paid": {
+            "immediate": 370,
+            "operating": 4984,
+            "reports": 33,
+            "total": 5050
+          },
+          "requested": 373,
+          "seed": 6
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 360,
+            "operating": 4798,
+            "reports": 0,
+            "total": 4798
+          },
+          "paid": {
+            "immediate": 360,
+            "operating": 4989,
+            "reports": 33,
+            "total": 5055
+          },
+          "requested": 360,
+          "seed": 7
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 371,
+            "operating": 4646,
+            "reports": 0,
+            "total": 4646
+          },
+          "paid": {
+            "immediate": 371,
+            "operating": 4809,
+            "reports": 33,
+            "total": 4875
+          },
+          "requested": 372,
+          "seed": 8
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 369,
+            "operating": 4551,
+            "reports": 0,
+            "total": 4551
+          },
+          "paid": {
+            "immediate": 369,
+            "operating": 4753,
+            "reports": 33,
+            "total": 4819
+          },
+          "requested": 369,
+          "seed": 9
+        }
+      ],
+      "week": 9
+    },
+    {
+      "cycle": 3,
+      "extra_units": -8,
+      "mean_extra_cost": 183.9,
+      "paths": [
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 370,
+            "operating": 4473,
+            "reports": 0,
+            "total": 4473
+          },
+          "paid": {
+            "immediate": 370,
+            "operating": 4564,
+            "reports": 48,
+            "total": 4660
+          },
+          "requested": 370,
+          "seed": 0
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 357,
+            "operating": 4305,
+            "reports": 0,
+            "total": 4305
+          },
+          "paid": {
+            "immediate": 357,
+            "operating": 4414,
+            "reports": 48,
+            "total": 4510
+          },
+          "requested": 357,
+          "seed": 1
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 366,
+            "operating": 4463,
+            "reports": 0,
+            "total": 4463
+          },
+          "paid": {
+            "immediate": 366,
+            "operating": 4622,
+            "reports": 48,
+            "total": 4718
+          },
+          "requested": 366,
+          "seed": 2
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 367,
+            "operating": 4798,
+            "reports": 0,
+            "total": 4798
+          },
+          "paid": {
+            "immediate": 362,
+            "operating": 4934,
+            "reports": 48,
+            "total": 5030
+          },
+          "requested": 372,
+          "seed": 3
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 372,
+            "operating": 4426,
+            "reports": 0,
+            "total": 4426
+          },
+          "paid": {
+            "immediate": 372,
+            "operating": 4537,
+            "reports": 48,
+            "total": 4633
+          },
+          "requested": 372,
+          "seed": 4
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 363,
+            "operating": 4890,
+            "reports": 0,
+            "total": 4890
+          },
+          "paid": {
+            "immediate": 363,
+            "operating": 4833,
+            "reports": 48,
+            "total": 4929
+          },
+          "requested": 374,
+          "seed": 5
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 364,
+            "operating": 4874,
+            "reports": 0,
+            "total": 4874
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4848,
+            "reports": 48,
+            "total": 4944
+          },
+          "requested": 369,
+          "seed": 6
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 356,
+            "operating": 4735,
+            "reports": 0,
+            "total": 4735
+          },
+          "paid": {
+            "immediate": 353,
+            "operating": 4863,
+            "reports": 48,
+            "total": 4959
+          },
+          "requested": 356,
+          "seed": 7
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 368,
+            "operating": 4407,
+            "reports": 0,
+            "total": 4407
+          },
+          "paid": {
+            "immediate": 368,
+            "operating": 4542,
+            "reports": 48,
+            "total": 4638
+          },
+          "requested": 368,
+          "seed": 8
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 364,
+            "operating": 4643,
+            "reports": 0,
+            "total": 4643
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4736,
+            "reports": 48,
+            "total": 4832
+          },
+          "requested": 365,
+          "seed": 9
+        }
+      ],
+      "week": 10
+    },
+    {
+      "cycle": 4,
+      "extra_units": -6,
+      "mean_extra_cost": 144.7,
+      "paths": [
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 370,
+            "operating": 4473,
+            "reports": 0,
+            "total": 4473
+          },
+          "paid": {
+            "immediate": 370,
+            "operating": 4549,
+            "reports": 33,
+            "total": 4615
+          },
+          "requested": 370,
+          "seed": 0
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 357,
+            "operating": 4305,
+            "reports": 0,
+            "total": 4305
+          },
+          "paid": {
+            "immediate": 357,
+            "operating": 4394,
+            "reports": 33,
+            "total": 4460
+          },
+          "requested": 357,
+          "seed": 1
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 366,
+            "operating": 4463,
+            "reports": 0,
+            "total": 4463
+          },
+          "paid": {
+            "immediate": 366,
+            "operating": 4617,
+            "reports": 33,
+            "total": 4683
+          },
+          "requested": 366,
+          "seed": 2
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 367,
+            "operating": 4798,
+            "reports": 0,
+            "total": 4798
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4924,
+            "reports": 33,
+            "total": 4990
+          },
+          "requested": 372,
+          "seed": 3
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 372,
+            "operating": 4426,
+            "reports": 0,
+            "total": 4426
+          },
+          "paid": {
+            "immediate": 372,
+            "operating": 4486,
+            "reports": 33,
+            "total": 4552
+          },
+          "requested": 372,
+          "seed": 4
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 363,
+            "operating": 4890,
+            "reports": 0,
+            "total": 4890
+          },
+          "paid": {
+            "immediate": 363,
+            "operating": 4836,
+            "reports": 33,
+            "total": 4902
+          },
+          "requested": 374,
+          "seed": 5
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 364,
+            "operating": 4874,
+            "reports": 0,
+            "total": 4874
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4852,
+            "reports": 33,
+            "total": 4918
+          },
+          "requested": 369,
+          "seed": 6
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 356,
+            "operating": 4735,
+            "reports": 0,
+            "total": 4735
+          },
+          "paid": {
+            "immediate": 353,
+            "operating": 4871,
+            "reports": 33,
+            "total": 4937
+          },
+          "requested": 356,
+          "seed": 7
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 368,
+            "operating": 4407,
+            "reports": 0,
+            "total": 4407
+          },
+          "paid": {
+            "immediate": 368,
+            "operating": 4535,
+            "reports": 33,
+            "total": 4601
+          },
+          "requested": 368,
+          "seed": 8
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 364,
+            "operating": 4643,
+            "reports": 0,
+            "total": 4643
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4737,
+            "reports": 33,
+            "total": 4803
+          },
+          "requested": 365,
+          "seed": 9
+        }
+      ],
+      "week": 10
+    },
+    {
+      "cycle": 3,
+      "extra_units": 4,
+      "mean_extra_cost": 74.8,
+      "paths": [
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 366,
+            "operating": 4414,
+            "reports": 0,
+            "total": 4414
+          },
+          "paid": {
+            "immediate": 366,
+            "operating": 4376,
+            "reports": 48,
+            "total": 4472
+          },
+          "requested": 366,
+          "seed": 0
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 353,
+            "operating": 4412,
+            "reports": 0,
+            "total": 4412
+          },
+          "paid": {
+            "immediate": 353,
+            "operating": 4435,
+            "reports": 48,
+            "total": 4531
+          },
+          "requested": 353,
+          "seed": 1
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 362,
+            "operating": 4296,
+            "reports": 0,
+            "total": 4296
+          },
+          "paid": {
+            "immediate": 362,
+            "operating": 4416,
+            "reports": 48,
+            "total": 4512
+          },
+          "requested": 362,
+          "seed": 2
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 365,
+            "operating": 4695,
+            "reports": 0,
+            "total": 4695
+          },
+          "paid": {
+            "immediate": 365,
+            "operating": 4654,
+            "reports": 48,
+            "total": 4750
+          },
+          "requested": 368,
+          "seed": 3
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 366,
+            "operating": 4401,
+            "reports": 0,
+            "total": 4401
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4545,
+            "reports": 48,
+            "total": 4641
+          },
+          "requested": 368,
+          "seed": 4
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 352,
+            "operating": 4965,
+            "reports": 0,
+            "total": 4965
+          },
+          "paid": {
+            "immediate": 359,
+            "operating": 4772,
+            "reports": 48,
+            "total": 4868
+          },
+          "requested": 370,
+          "seed": 5
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 365,
+            "operating": 4650,
+            "reports": 0,
+            "total": 4650
+          },
+          "paid": {
+            "immediate": 365,
+            "operating": 4576,
+            "reports": 48,
+            "total": 4672
+          },
+          "requested": 365,
+          "seed": 6
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 350,
+            "operating": 4789,
+            "reports": 0,
+            "total": 4789
+          },
+          "paid": {
+            "immediate": 349,
+            "operating": 4725,
+            "reports": 48,
+            "total": 4821
+          },
+          "requested": 352,
+          "seed": 7
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 364,
+            "operating": 4371,
+            "reports": 0,
+            "total": 4371
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4349,
+            "reports": 48,
+            "total": 4445
+          },
+          "requested": 364,
+          "seed": 8
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 360,
+            "operating": 4732,
+            "reports": 0,
+            "total": 4732
+          },
+          "paid": {
+            "immediate": 360,
+            "operating": 4665,
+            "reports": 48,
+            "total": 4761
+          },
+          "requested": 361,
+          "seed": 9
+        }
+      ],
+      "week": 11
+    },
+    {
+      "cycle": 4,
+      "extra_units": 7,
+      "mean_extra_cost": 7.8,
+      "paths": [
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 366,
+            "operating": 4414,
+            "reports": 0,
+            "total": 4414
+          },
+          "paid": {
+            "immediate": 366,
+            "operating": 4322,
+            "reports": 33,
+            "total": 4388
+          },
+          "requested": 366,
+          "seed": 0
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 353,
+            "operating": 4412,
+            "reports": 0,
+            "total": 4412
+          },
+          "paid": {
+            "immediate": 353,
+            "operating": 4403,
+            "reports": 33,
+            "total": 4469
+          },
+          "requested": 353,
+          "seed": 1
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 362,
+            "operating": 4296,
+            "reports": 0,
+            "total": 4296
+          },
+          "paid": {
+            "immediate": 362,
+            "operating": 4341,
+            "reports": 33,
+            "total": 4407
+          },
+          "requested": 362,
+          "seed": 2
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 365,
+            "operating": 4695,
+            "reports": 0,
+            "total": 4695
+          },
+          "paid": {
+            "immediate": 367,
+            "operating": 4589,
+            "reports": 33,
+            "total": 4655
+          },
+          "requested": 368,
+          "seed": 3
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 366,
+            "operating": 4401,
+            "reports": 0,
+            "total": 4401
+          },
+          "paid": {
+            "immediate": 365,
+            "operating": 4474,
+            "reports": 33,
+            "total": 4540
+          },
+          "requested": 368,
+          "seed": 4
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 352,
+            "operating": 4965,
+            "reports": 0,
+            "total": 4965
+          },
+          "paid": {
+            "immediate": 359,
+            "operating": 4769,
+            "reports": 33,
+            "total": 4835
+          },
+          "requested": 370,
+          "seed": 5
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 365,
+            "operating": 4650,
+            "reports": 0,
+            "total": 4650
+          },
+          "paid": {
+            "immediate": 365,
+            "operating": 4574,
+            "reports": 33,
+            "total": 4640
+          },
+          "requested": 365,
+          "seed": 6
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 350,
+            "operating": 4789,
+            "reports": 0,
+            "total": 4789
+          },
+          "paid": {
+            "immediate": 349,
+            "operating": 4721,
+            "reports": 33,
+            "total": 4787
+          },
+          "requested": 352,
+          "seed": 7
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 364,
+            "operating": 4371,
+            "reports": 0,
+            "total": 4371
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4306,
+            "reports": 33,
+            "total": 4372
+          },
+          "requested": 364,
+          "seed": 8
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 360,
+            "operating": 4732,
+            "reports": 0,
+            "total": 4732
+          },
+          "paid": {
+            "immediate": 360,
+            "operating": 4644,
+            "reports": 33,
+            "total": 4710
+          },
+          "requested": 361,
+          "seed": 9
+        }
+      ],
+      "week": 11
+    },
+    {
+      "cycle": 3,
+      "extra_units": 9,
+      "mean_extra_cost": -187.1,
+      "paths": [
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 360,
+            "operating": 4471,
+            "reports": 0,
+            "total": 4471
+          },
+          "paid": {
+            "immediate": 362,
+            "operating": 4083,
+            "reports": 48,
+            "total": 4179
+          },
+          "requested": 362,
+          "seed": 0
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 349,
+            "operating": 4501,
+            "reports": 0,
+            "total": 4501
+          },
+          "paid": {
+            "immediate": 349,
+            "operating": 4356,
+            "reports": 48,
+            "total": 4452
+          },
+          "requested": 349,
+          "seed": 1
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 358,
+            "operating": 4167,
+            "reports": 0,
+            "total": 4167
+          },
+          "paid": {
+            "immediate": 358,
+            "operating": 4075,
+            "reports": 48,
+            "total": 4171
+          },
+          "requested": 358,
+          "seed": 2
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 361,
+            "operating": 4650,
+            "reports": 0,
+            "total": 4650
+          },
+          "paid": {
+            "immediate": 363,
+            "operating": 4338,
+            "reports": 48,
+            "total": 4434
+          },
+          "requested": 364,
+          "seed": 3
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 364,
+            "operating": 4352,
+            "reports": 0,
+            "total": 4352
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4199,
+            "reports": 48,
+            "total": 4295
+          },
+          "requested": 364,
+          "seed": 4
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 361,
+            "operating": 4696,
+            "reports": 0,
+            "total": 4696
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4445,
+            "reports": 48,
+            "total": 4541
+          },
+          "requested": 366,
+          "seed": 5
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 359,
+            "operating": 4617,
+            "reports": 0,
+            "total": 4617
+          },
+          "paid": {
+            "immediate": 358,
+            "operating": 4345,
+            "reports": 48,
+            "total": 4441
+          },
+          "requested": 361,
+          "seed": 6
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 342,
+            "operating": 4891,
+            "reports": 0,
+            "total": 4891
+          },
+          "paid": {
+            "immediate": 345,
+            "operating": 4473,
+            "reports": 48,
+            "total": 4569
+          },
+          "requested": 348,
+          "seed": 7
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 359,
+            "operating": 4466,
+            "reports": 0,
+            "total": 4466
+          },
+          "paid": {
+            "immediate": 359,
+            "operating": 4067,
+            "reports": 48,
+            "total": 4163
+          },
+          "requested": 360,
+          "seed": 8
+        },
+        {
+          "cycle": 3,
+          "masked": {
+            "immediate": 353,
+            "operating": 4805,
+            "reports": 0,
+            "total": 4805
+          },
+          "paid": {
+            "immediate": 353,
+            "operating": 4404,
+            "reports": 48,
+            "total": 4500
+          },
+          "requested": 357,
+          "seed": 9
+        }
+      ],
+      "week": 12
+    },
+    {
+      "cycle": 4,
+      "extra_units": 10,
+      "mean_extra_cost": -257,
+      "paths": [
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 360,
+            "operating": 4471,
+            "reports": 0,
+            "total": 4471
+          },
+          "paid": {
+            "immediate": 362,
+            "operating": 4037,
+            "reports": 33,
+            "total": 4103
+          },
+          "requested": 362,
+          "seed": 0
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 349,
+            "operating": 4501,
+            "reports": 0,
+            "total": 4501
+          },
+          "paid": {
+            "immediate": 349,
+            "operating": 4336,
+            "reports": 33,
+            "total": 4402
+          },
+          "requested": 349,
+          "seed": 1
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 358,
+            "operating": 4167,
+            "reports": 0,
+            "total": 4167
+          },
+          "paid": {
+            "immediate": 358,
+            "operating": 3939,
+            "reports": 33,
+            "total": 4005
+          },
+          "requested": 358,
+          "seed": 2
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 361,
+            "operating": 4650,
+            "reports": 0,
+            "total": 4650
+          },
+          "paid": {
+            "immediate": 363,
+            "operating": 4295,
+            "reports": 33,
+            "total": 4361
+          },
+          "requested": 364,
+          "seed": 3
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 364,
+            "operating": 4352,
+            "reports": 0,
+            "total": 4352
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4121,
+            "reports": 33,
+            "total": 4187
+          },
+          "requested": 364,
+          "seed": 4
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 361,
+            "operating": 4696,
+            "reports": 0,
+            "total": 4696
+          },
+          "paid": {
+            "immediate": 364,
+            "operating": 4441,
+            "reports": 33,
+            "total": 4507
+          },
+          "requested": 366,
+          "seed": 5
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 359,
+            "operating": 4617,
+            "reports": 0,
+            "total": 4617
+          },
+          "paid": {
+            "immediate": 359,
+            "operating": 4334,
+            "reports": 33,
+            "total": 4400
+          },
+          "requested": 361,
+          "seed": 6
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 342,
+            "operating": 4891,
+            "reports": 0,
+            "total": 4891
+          },
+          "paid": {
+            "immediate": 345,
+            "operating": 4467,
+            "reports": 33,
+            "total": 4533
+          },
+          "requested": 348,
+          "seed": 7
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 359,
+            "operating": 4466,
+            "reports": 0,
+            "total": 4466
+          },
+          "paid": {
+            "immediate": 359,
+            "operating": 4037,
+            "reports": 33,
+            "total": 4103
+          },
+          "requested": 360,
+          "seed": 8
+        },
+        {
+          "cycle": 4,
+          "masked": {
+            "immediate": 353,
+            "operating": 4805,
+            "reports": 0,
+            "total": 4805
+          },
+          "paid": {
+            "immediate": 353,
+            "operating": 4379,
+            "reports": 33,
+            "total": 4445
+          },
+          "requested": 357,
+          "seed": 9
+        }
+      ],
+      "week": 12
+    }
+  ],
+  "finding": "Of 7 schedules, 1 beat the no-purchase policy on mean total cost. All schedules were simulated again with demand and price held fixed.",
+  "limitation": "The step date also changes time in the high-demand regime. Each pair shares a demand path.",
+  "paths": [
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 374,
+        "operating": 4635,
+        "reports": 0,
+        "total": 4635
+      },
+      "paid": {
+        "immediate": 374,
+        "operating": 4429,
+        "reports": 141,
+        "total": 4711
+      },
+      "requested": 374,
+      "seed": 0
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 361,
+        "operating": 4252,
+        "reports": 0,
+        "total": 4252
+      },
+      "paid": {
+        "immediate": 361,
+        "operating": 4329,
+        "reports": 141,
+        "total": 4611
+      },
+      "requested": 361,
+      "seed": 1
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 369,
+        "operating": 4572,
+        "reports": 0,
+        "total": 4572
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4558,
+        "reports": 141,
+        "total": 4840
+      },
+      "requested": 370,
+      "seed": 2
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 366,
+        "operating": 4872,
+        "reports": 0,
+        "total": 4872
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4720,
+        "reports": 141,
+        "total": 5002
+      },
+      "requested": 376,
+      "seed": 3
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 371,
+        "operating": 4669,
+        "reports": 0,
+        "total": 4669
+      },
+      "paid": {
+        "immediate": 375,
+        "operating": 4302,
+        "reports": 141,
+        "total": 4584
+      },
+      "requested": 376,
+      "seed": 4
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 373,
+        "operating": 4834,
+        "reports": 0,
+        "total": 4834
+      },
+      "paid": {
+        "immediate": 378,
+        "operating": 4575,
+        "reports": 141,
+        "total": 4857
+      },
+      "requested": 378,
+      "seed": 5
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 370,
+        "operating": 4904,
+        "reports": 0,
+        "total": 4904
+      },
+      "paid": {
+        "immediate": 372,
+        "operating": 4448,
+        "reports": 141,
+        "total": 4730
+      },
+      "requested": 373,
+      "seed": 6
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 360,
+        "operating": 4798,
+        "reports": 0,
+        "total": 4798
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 4650,
+        "reports": 141,
+        "total": 4932
+      },
+      "requested": 360,
+      "seed": 7
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 371,
+        "operating": 4646,
+        "reports": 0,
+        "total": 4646
+      },
+      "paid": {
+        "immediate": 372,
+        "operating": 4327,
+        "reports": 141,
+        "total": 4609
+      },
+      "requested": 372,
+      "seed": 8
+    },
+    {
+      "cycle": 1,
+      "masked": {
+        "immediate": 369,
+        "operating": 4551,
+        "reports": 0,
+        "total": 4551
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4308,
+        "reports": 141,
+        "total": 4590
+      },
+      "requested": 369,
+      "seed": 9
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 374,
+        "operating": 4635,
+        "reports": 0,
+        "total": 4635
+      },
+      "paid": {
+        "immediate": 374,
+        "operating": 4606,
+        "reports": 69,
+        "total": 4744
+      },
+      "requested": 374,
+      "seed": 0
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 361,
+        "operating": 4252,
+        "reports": 0,
+        "total": 4252
+      },
+      "paid": {
+        "immediate": 361,
+        "operating": 4459,
+        "reports": 69,
+        "total": 4597
+      },
+      "requested": 361,
+      "seed": 1
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 369,
+        "operating": 4572,
+        "reports": 0,
+        "total": 4572
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4677,
+        "reports": 69,
+        "total": 4815
+      },
+      "requested": 370,
+      "seed": 2
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 366,
+        "operating": 4872,
+        "reports": 0,
+        "total": 4872
+      },
+      "paid": {
+        "immediate": 363,
+        "operating": 4867,
+        "reports": 69,
+        "total": 5005
+      },
+      "requested": 376,
+      "seed": 3
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 371,
+        "operating": 4669,
+        "reports": 0,
+        "total": 4669
+      },
+      "paid": {
+        "immediate": 374,
+        "operating": 4716,
+        "reports": 69,
+        "total": 4854
+      },
+      "requested": 376,
+      "seed": 4
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 373,
+        "operating": 4834,
+        "reports": 0,
+        "total": 4834
+      },
+      "paid": {
+        "immediate": 376,
+        "operating": 4757,
+        "reports": 69,
+        "total": 4895
+      },
+      "requested": 378,
+      "seed": 5
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 370,
+        "operating": 4904,
+        "reports": 0,
+        "total": 4904
+      },
+      "paid": {
+        "immediate": 370,
+        "operating": 4762,
+        "reports": 69,
+        "total": 4900
+      },
+      "requested": 373,
+      "seed": 6
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 360,
+        "operating": 4798,
+        "reports": 0,
+        "total": 4798
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 4761,
+        "reports": 69,
+        "total": 4899
+      },
+      "requested": 360,
+      "seed": 7
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 371,
+        "operating": 4646,
+        "reports": 0,
+        "total": 4646
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4605,
+        "reports": 69,
+        "total": 4743
+      },
+      "requested": 372,
+      "seed": 8
+    },
+    {
+      "cycle": 2,
+      "masked": {
+        "immediate": 369,
+        "operating": 4551,
+        "reports": 0,
+        "total": 4551
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4699,
+        "reports": 69,
+        "total": 4837
+      },
+      "requested": 369,
+      "seed": 9
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 374,
+        "operating": 4635,
+        "reports": 0,
+        "total": 4635
+      },
+      "paid": {
+        "immediate": 374,
+        "operating": 4416,
+        "reports": 48,
+        "total": 4512
+      },
+      "requested": 374,
+      "seed": 0
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 361,
+        "operating": 4252,
+        "reports": 0,
+        "total": 4252
+      },
+      "paid": {
+        "immediate": 361,
+        "operating": 4188,
+        "reports": 48,
+        "total": 4284
+      },
+      "requested": 361,
+      "seed": 1
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 369,
+        "operating": 4572,
+        "reports": 0,
+        "total": 4572
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4485,
+        "reports": 48,
+        "total": 4581
+      },
+      "requested": 370,
+      "seed": 2
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 366,
+        "operating": 4872,
+        "reports": 0,
+        "total": 4872
+      },
+      "paid": {
+        "immediate": 370,
+        "operating": 4667,
+        "reports": 48,
+        "total": 4763
+      },
+      "requested": 376,
+      "seed": 3
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 371,
+        "operating": 4669,
+        "reports": 0,
+        "total": 4669
+      },
+      "paid": {
+        "immediate": 375,
+        "operating": 4283,
+        "reports": 48,
+        "total": 4379
+      },
+      "requested": 376,
+      "seed": 4
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 373,
+        "operating": 4834,
+        "reports": 0,
+        "total": 4834
+      },
+      "paid": {
+        "immediate": 378,
+        "operating": 4557,
+        "reports": 48,
+        "total": 4653
+      },
+      "requested": 378,
+      "seed": 5
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 370,
+        "operating": 4904,
+        "reports": 0,
+        "total": 4904
+      },
+      "paid": {
+        "immediate": 372,
+        "operating": 4436,
+        "reports": 48,
+        "total": 4532
+      },
+      "requested": 373,
+      "seed": 6
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 360,
+        "operating": 4798,
+        "reports": 0,
+        "total": 4798
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 4621,
+        "reports": 48,
+        "total": 4717
+      },
+      "requested": 360,
+      "seed": 7
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 371,
+        "operating": 4646,
+        "reports": 0,
+        "total": 4646
+      },
+      "paid": {
+        "immediate": 372,
+        "operating": 4263,
+        "reports": 48,
+        "total": 4359
+      },
+      "requested": 372,
+      "seed": 8
+    },
+    {
+      "cycle": 3,
+      "masked": {
+        "immediate": 369,
+        "operating": 4551,
+        "reports": 0,
+        "total": 4551
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4270,
+        "reports": 48,
+        "total": 4366
+      },
+      "requested": 369,
+      "seed": 9
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 374,
+        "operating": 4635,
+        "reports": 0,
+        "total": 4635
+      },
+      "paid": {
+        "immediate": 374,
+        "operating": 4801,
+        "reports": 33,
+        "total": 4867
+      },
+      "requested": 374,
+      "seed": 0
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 361,
+        "operating": 4252,
+        "reports": 0,
+        "total": 4252
+      },
+      "paid": {
+        "immediate": 361,
+        "operating": 4424,
+        "reports": 33,
+        "total": 4490
+      },
+      "requested": 361,
+      "seed": 1
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 369,
+        "operating": 4572,
+        "reports": 0,
+        "total": 4572
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4805,
+        "reports": 33,
+        "total": 4871
+      },
+      "requested": 370,
+      "seed": 2
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 366,
+        "operating": 4872,
+        "reports": 0,
+        "total": 4872
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 5090,
+        "reports": 33,
+        "total": 5156
+      },
+      "requested": 376,
+      "seed": 3
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 371,
+        "operating": 4669,
+        "reports": 0,
+        "total": 4669
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4737,
+        "reports": 33,
+        "total": 4803
+      },
+      "requested": 376,
+      "seed": 4
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 373,
+        "operating": 4834,
+        "reports": 0,
+        "total": 4834
+      },
+      "paid": {
+        "immediate": 373,
+        "operating": 4816,
+        "reports": 33,
+        "total": 4882
+      },
+      "requested": 378,
+      "seed": 5
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 370,
+        "operating": 4904,
+        "reports": 0,
+        "total": 4904
+      },
+      "paid": {
+        "immediate": 370,
+        "operating": 4984,
+        "reports": 33,
+        "total": 5050
+      },
+      "requested": 373,
+      "seed": 6
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 360,
+        "operating": 4798,
+        "reports": 0,
+        "total": 4798
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 4989,
+        "reports": 33,
+        "total": 5055
+      },
+      "requested": 360,
+      "seed": 7
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 371,
+        "operating": 4646,
+        "reports": 0,
+        "total": 4646
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4809,
+        "reports": 33,
+        "total": 4875
+      },
+      "requested": 372,
+      "seed": 8
+    },
+    {
+      "cycle": 4,
+      "masked": {
+        "immediate": 369,
+        "operating": 4551,
+        "reports": 0,
+        "total": 4551
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4753,
+        "reports": 33,
+        "total": 4819
+      },
+      "requested": 369,
+      "seed": 9
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 374,
+        "operating": 4635,
+        "reports": 0,
+        "total": 4635
+      },
+      "paid": {
+        "immediate": 374,
+        "operating": 4735,
+        "reports": 24,
+        "total": 4783
+      },
+      "requested": 374,
+      "seed": 0
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 361,
+        "operating": 4252,
+        "reports": 0,
+        "total": 4252
+      },
+      "paid": {
+        "immediate": 361,
+        "operating": 4396,
+        "reports": 24,
+        "total": 4444
+      },
+      "requested": 361,
+      "seed": 1
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 369,
+        "operating": 4572,
+        "reports": 0,
+        "total": 4572
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4759,
+        "reports": 24,
+        "total": 4807
+      },
+      "requested": 370,
+      "seed": 2
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 366,
+        "operating": 4872,
+        "reports": 0,
+        "total": 4872
+      },
+      "paid": {
+        "immediate": 364,
+        "operating": 5052,
+        "reports": 24,
+        "total": 5100
+      },
+      "requested": 376,
+      "seed": 3
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 371,
+        "operating": 4669,
+        "reports": 0,
+        "total": 4669
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4746,
+        "reports": 24,
+        "total": 4794
+      },
+      "requested": 376,
+      "seed": 4
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 373,
+        "operating": 4834,
+        "reports": 0,
+        "total": 4834
+      },
+      "paid": {
+        "immediate": 373,
+        "operating": 4831,
+        "reports": 24,
+        "total": 4879
+      },
+      "requested": 378,
+      "seed": 5
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 370,
+        "operating": 4904,
+        "reports": 0,
+        "total": 4904
+      },
+      "paid": {
+        "immediate": 370,
+        "operating": 4987,
+        "reports": 24,
+        "total": 5035
+      },
+      "requested": 373,
+      "seed": 6
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 360,
+        "operating": 4798,
+        "reports": 0,
+        "total": 4798
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 4942,
+        "reports": 24,
+        "total": 4990
+      },
+      "requested": 360,
+      "seed": 7
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 371,
+        "operating": 4646,
+        "reports": 0,
+        "total": 4646
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4804,
+        "reports": 24,
+        "total": 4852
+      },
+      "requested": 372,
+      "seed": 8
+    },
+    {
+      "cycle": 6,
+      "masked": {
+        "immediate": 369,
+        "operating": 4551,
+        "reports": 0,
+        "total": 4551
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4699,
+        "reports": 24,
+        "total": 4747
+      },
+      "requested": 369,
+      "seed": 9
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 374,
+        "operating": 4635,
+        "reports": 0,
+        "total": 4635
+      },
+      "paid": {
+        "immediate": 374,
+        "operating": 4700,
+        "reports": 18,
+        "total": 4736
+      },
+      "requested": 374,
+      "seed": 0
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 361,
+        "operating": 4252,
+        "reports": 0,
+        "total": 4252
+      },
+      "paid": {
+        "immediate": 361,
+        "operating": 4347,
+        "reports": 18,
+        "total": 4383
+      },
+      "requested": 361,
+      "seed": 1
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 369,
+        "operating": 4572,
+        "reports": 0,
+        "total": 4572
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4694,
+        "reports": 18,
+        "total": 4730
+      },
+      "requested": 370,
+      "seed": 2
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 366,
+        "operating": 4872,
+        "reports": 0,
+        "total": 4872
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 4971,
+        "reports": 18,
+        "total": 5007
+      },
+      "requested": 376,
+      "seed": 3
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 371,
+        "operating": 4669,
+        "reports": 0,
+        "total": 4669
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4696,
+        "reports": 18,
+        "total": 4732
+      },
+      "requested": 376,
+      "seed": 4
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 373,
+        "operating": 4834,
+        "reports": 0,
+        "total": 4834
+      },
+      "paid": {
+        "immediate": 373,
+        "operating": 4817,
+        "reports": 18,
+        "total": 4853
+      },
+      "requested": 378,
+      "seed": 5
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 370,
+        "operating": 4904,
+        "reports": 0,
+        "total": 4904
+      },
+      "paid": {
+        "immediate": 370,
+        "operating": 4886,
+        "reports": 18,
+        "total": 4922
+      },
+      "requested": 373,
+      "seed": 6
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 360,
+        "operating": 4798,
+        "reports": 0,
+        "total": 4798
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 4853,
+        "reports": 18,
+        "total": 4889
+      },
+      "requested": 360,
+      "seed": 7
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 371,
+        "operating": 4646,
+        "reports": 0,
+        "total": 4646
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4690,
+        "reports": 18,
+        "total": 4726
+      },
+      "requested": 372,
+      "seed": 8
+    },
+    {
+      "cycle": 8,
+      "masked": {
+        "immediate": 369,
+        "operating": 4551,
+        "reports": 0,
+        "total": 4551
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4684,
+        "reports": 18,
+        "total": 4720
+      },
+      "requested": 369,
+      "seed": 9
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 374,
+        "operating": 4635,
+        "reports": 0,
+        "total": 4635
+      },
+      "paid": {
+        "immediate": 374,
+        "operating": 4748,
+        "reports": 12,
+        "total": 4772
+      },
+      "requested": 374,
+      "seed": 0
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 361,
+        "operating": 4252,
+        "reports": 0,
+        "total": 4252
+      },
+      "paid": {
+        "immediate": 361,
+        "operating": 4321,
+        "reports": 12,
+        "total": 4345
+      },
+      "requested": 361,
+      "seed": 1
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 369,
+        "operating": 4572,
+        "reports": 0,
+        "total": 4572
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4668,
+        "reports": 12,
+        "total": 4692
+      },
+      "requested": 370,
+      "seed": 2
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 366,
+        "operating": 4872,
+        "reports": 0,
+        "total": 4872
+      },
+      "paid": {
+        "immediate": 366,
+        "operating": 4974,
+        "reports": 12,
+        "total": 4998
+      },
+      "requested": 376,
+      "seed": 3
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 371,
+        "operating": 4669,
+        "reports": 0,
+        "total": 4669
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4756,
+        "reports": 12,
+        "total": 4780
+      },
+      "requested": 376,
+      "seed": 4
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 373,
+        "operating": 4834,
+        "reports": 0,
+        "total": 4834
+      },
+      "paid": {
+        "immediate": 373,
+        "operating": 4818,
+        "reports": 12,
+        "total": 4842
+      },
+      "requested": 378,
+      "seed": 5
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 370,
+        "operating": 4904,
+        "reports": 0,
+        "total": 4904
+      },
+      "paid": {
+        "immediate": 370,
+        "operating": 4984,
+        "reports": 12,
+        "total": 5008
+      },
+      "requested": 373,
+      "seed": 6
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 360,
+        "operating": 4798,
+        "reports": 0,
+        "total": 4798
+      },
+      "paid": {
+        "immediate": 360,
+        "operating": 4914,
+        "reports": 12,
+        "total": 4938
+      },
+      "requested": 360,
+      "seed": 7
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 371,
+        "operating": 4646,
+        "reports": 0,
+        "total": 4646
+      },
+      "paid": {
+        "immediate": 371,
+        "operating": 4761,
+        "reports": 12,
+        "total": 4785
+      },
+      "requested": 372,
+      "seed": 8
+    },
+    {
+      "cycle": 12,
+      "masked": {
+        "immediate": 369,
+        "operating": 4551,
+        "reports": 0,
+        "total": 4551
+      },
+      "paid": {
+        "immediate": 369,
+        "operating": 4631,
+        "reports": 12,
+        "total": 4655
+      },
+      "requested": 369,
+      "seed": 9
+    }
+  ],
+  "question": "Can a different fixed purchase interval reduce the cost of using retailer reports?",
+  "report_price": 2,
+  "summary": [
+    {
+      "cheaper_paths": 3,
+      "extra_immediate_units": 15,
+      "interval_weeks": 1,
+      "mean_extra_cost": 73.3,
+      "mean_extra_operating_cost": -208.7,
+      "mean_operating_saving": 208.7,
+      "scored_reports": 141
+    },
+    {
+      "cheaper_paths": 1,
+      "extra_immediate_units": 3,
+      "interval_weeks": 2,
+      "mean_extra_cost": 155.6,
+      "mean_extra_operating_cost": 17.6,
+      "mean_operating_saving": -17.6,
+      "scored_reports": 69
+    },
+    {
+      "cheaper_paths": 8,
+      "extra_immediate_units": 16,
+      "interval_weeks": 3,
+      "mean_extra_cost": -158.7,
+      "mean_extra_operating_cost": -254.7,
+      "mean_operating_saving": 254.7,
+      "scored_reports": 48
+    },
+    {
+      "cheaper_paths": 0,
+      "extra_immediate_units": -6,
+      "interval_weeks": 4,
+      "mean_extra_cost": 213.5,
+      "mean_extra_operating_cost": 147.5,
+      "mean_operating_saving": -147.5,
+      "scored_reports": 33
+    },
+    {
+      "cheaper_paths": 0,
+      "extra_immediate_units": -2,
+      "interval_weeks": 6,
+      "mean_extra_cost": 169.8,
+      "mean_extra_operating_cost": 121.8,
+      "mean_operating_saving": -121.8,
+      "scored_reports": 24
+    },
+    {
+      "cheaper_paths": 0,
+      "extra_immediate_units": -6,
+      "interval_weeks": 8,
+      "mean_extra_cost": 96.5,
+      "mean_extra_operating_cost": 60.5,
+      "mean_operating_saving": -60.5,
+      "scored_reports": 18
+    },
+    {
+      "cheaper_paths": 0,
+      "extra_immediate_units": 0,
+      "interval_weeks": 12,
+      "mean_extra_cost": 108.2,
+      "mean_extra_operating_cost": 84.2,
+      "mean_operating_saving": -84.2,
+      "scored_reports": 12
+    }
+  ]
+}

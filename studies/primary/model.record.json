@@ -1,0 +1,360 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "demand_regimes",
+        ">",
+        "purchased_demand_report"
+      ],
+      [
+        "purchased_demand_report",
+        ">",
+        "purchase_and_order"
+      ],
+      [
+        "purchase_and_order",
+        ">",
+        "outcome"
+      ],
+      [
+        "demand_regimes",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "purchased_demand_report=observe(demand_regimes)\npurchase_and_order=decide(purchased_demand_report)\noutcome=score(demand_regimes,purchase_and_order)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "accuracy": 0.87,
+      "due": 7,
+      "high": 14,
+      "holding_cost": 2,
+      "lead": 2,
+      "low": 4,
+      "persistence": 0.92,
+      "report_fee": 1,
+      "report_lag": 1,
+      "shortage_cost": 3
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "Does buying a report at the latest actionable snapshot reduce stock imbalance? The report snapshot shifts toward fulfillment while delivery still precedes the ordering cutoff. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Report timing against the replenishment clock",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 0,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 0,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "demand_regimes": "HiddenState",
+      "outcome": "Outcome",
+      "purchase_and_order": "Action",
+      "purchased_demand_report": "Observation"
+    },
+    "passive_model": false,
+    "state_factors": [],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "demand_regimes",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "purchased_demand_report",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "purchase_and_order",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "Does buying a report at the latest actionable snapshot reduce stock imbalance? The report snapshot shifts toward fulfillment while delivery still precedes the ordering cutoff. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "demand_regimes"
+        ],
+        "targets": [
+          "purchased_demand_report"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "purchased_demand_report"
+        ],
+        "targets": [
+          "purchase_and_order"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "purchase_and_order"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "demand_regimes"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Report timing against the replenishment clock",
+    "ontology": {
+      "demand_regimes": "HiddenState",
+      "outcome": "Outcome",
+      "purchase_and_order": "Action",
+      "purchased_demand_report": "Observation"
+    },
+    "parameters": [
+      {
+        "name": "due",
+        "section": "InitialParameterization",
+        "value": 7
+      },
+      {
+        "name": "lead",
+        "section": "InitialParameterization",
+        "value": 2
+      },
+      {
+        "name": "report_lag",
+        "section": "InitialParameterization",
+        "value": 1
+      },
+      {
+        "name": "persistence",
+        "section": "InitialParameterization",
+        "value": 0.92
+      },
+      {
+        "name": "accuracy",
+        "section": "InitialParameterization",
+        "value": 0.87
+      },
+      {
+        "name": "low",
+        "section": "InitialParameterization",
+        "value": 4
+      },
+      {
+        "name": "high",
+        "section": "InitialParameterization",
+        "value": 14
+      },
+      {
+        "name": "shortage_cost",
+        "section": "InitialParameterization",
+        "value": 3
+      },
+      {
+        "name": "holding_cost",
+        "section": "InitialParameterization",
+        "value": 2
+      },
+      {
+        "name": "report_fee",
+        "section": "InitialParameterization",
+        "value": 1
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "purchased_demand_report=observe(demand_regimes)\npurchase_and_order=decide(purchased_demand_report)\noutcome=score(demand_regimes,purchase_and_order)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "demand_regimes",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "purchased_demand_report",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "purchase_and_order",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1355,
+    "name": "model.gnn.md",
+    "sha256": "sha256:651ab15d295d15f1ef8658ad691bdb4c089045337efea348cd335b1b31c4222c"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

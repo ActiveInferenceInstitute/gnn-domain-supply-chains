@@ -1,0 +1,77 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "panel-1.png",
+      "caption": "Factory orders were most variable relative to demand under the adaptive forecast.",
+      "label": "fig:panel1",
+      "metadata": {
+        "alt_text": "variance ratio. Base stock 1.3816, Forecast 95.556, Belief + report 22.803, Belief only 21.259."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-2.png",
+      "caption": "Base stock incurred the lowest cost alongside a lower immediate fill rate.",
+      "label": "fig:panel2",
+      "metadata": {
+        "alt_text": "simulation credits. Base stock 1011, Forecast 6484.7, Belief + report 4886.8, Belief only 4673.3."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-3.png",
+      "caption": "The belief policies filled nearly all customer units within their request week.",
+      "label": "fig:panel3",
+      "metadata": {
+        "alt_text": "share of units. Base stock 0.7844, Forecast 0.98232, Belief + report 0.99175, Belief only 0.99334."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-4.png",
+      "caption": "The largest retailer deficits by week were higher under base stock.",
+      "label": "fig:panel4",
+      "metadata": {
+        "alt_text": "items. Base stock 5, Forecast 2.7, Belief + report 1.4, Belief only 1.2."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-5.png",
+      "caption": "The observed reporting schedule costs more on average even at a zero report price.",
+      "label": "fig:panel5",
+      "metadata": {
+        "alt_text": "Extra credits per path. 0 per report 147.5, 0.5 per report 164, 1 per report 180.5, 2 per report 213.5, 4 per report 279.5."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-6.png",
+      "caption": "Mean report-access minus masked-report cost at fixed target coverage. Each difference pairs identical customer demand. Positive values favor masking.",
+      "label": "fig:panel6",
+      "metadata": {
+        "alt_text": "simulation credits per path. 1 wk 171.53, 2 wk 218.03, 3 wk 242.06, 4 wk 231.66."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-7.png",
+      "caption": "Mean simulation credits per chain across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
+      "label": "fig:panel7",
+      "metadata": {
+        "alt_text": "simulation credits per chain. periodic 1049.1, adaptive 1042.1, base stock 503.02, ewma 1195.1."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "paired.png",
+      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.",
+      "label": "fig:paired",
+      "metadata": {
+        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

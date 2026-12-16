@@ -1,0 +1,11 @@
+{
+  "development": {
+    "lead": 4
+  },
+  "mechanism": {},
+  "stress": {
+    "lead": 5,
+    "persistence": 0.78,
+    "report_lag": 2
+  }
+}

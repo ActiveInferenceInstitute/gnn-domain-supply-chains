@@ -1,0 +1,12 @@
+{
+  "development": {
+    "acceptance": 0.3
+  },
+  "mechanism": {},
+  "stress": {
+    "acceptance": 0.18,
+    "capacity": 7,
+    "spike_a": 0.68,
+    "waste_cost": 3
+  }
+}

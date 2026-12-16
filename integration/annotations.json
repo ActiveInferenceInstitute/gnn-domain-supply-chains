@@ -1,0 +1,31 @@
+{
+  "models/acquisition.gnn.md": {
+    "read": "Action",
+    "sensor": "LikelihoodMapping",
+    "signal": "Observation",
+    "state": "HiddenState",
+    "transition": "TransitionMatrix"
+  },
+  "models/four-stage.gnn.md": {
+    "demand": "HiddenState",
+    "ordered": "Action",
+    "query": "Action",
+    "report": "Observation"
+  },
+  "models/reference.gnn.md": {
+    "A": "LikelihoodMapping",
+    "B": "TransitionMatrix",
+    "C": "Preference",
+    "D": "Prior",
+    "o": "Observation",
+    "s": "HiddenState",
+    "t": "Time",
+    "u": "Action"
+  },
+  "models/v2.gnn.md": {
+    "order": "Action",
+    "purchase": "Action",
+    "regime": "HiddenState",
+    "report": "Observation"
+  }
+}

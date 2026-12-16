@@ -1,0 +1,40 @@
+{
+  "action": "joint_replenishment",
+  "baseline": "separate_stock",
+  "direction": "min",
+  "latent": "shop_demand",
+  "limitation": "Zero replenishment lead time and an exogenous all-or-none substitution event omit customer learning.",
+  "mechanism": "A joint one-day stocking rule anticipates one-way substitution and consumes old stock first.",
+  "name": "Expiry and substitution in replenishment",
+  "observation": "inventory_and_sales",
+  "parameters": {
+    "acceptance": 0.8,
+    "capacity": 8,
+    "carry_cost": 0.8,
+    "days": 9,
+    "high": 5,
+    "low": 2,
+    "order_cost": 0.6,
+    "shortage_cost": 4,
+    "spike_a": 0.38,
+    "spike_b": 0.25,
+    "waste_cost": 2
+  },
+  "proposal": "substitution_stock",
+  "question": "Can stocking a flexible substitute reduce lost sales without increasing expiry costs?",
+  "recovery": "Units left unserved after actual substitution.",
+  "settings": {
+    "development": {
+      "acceptance": 0.3
+    },
+    "mechanism": {},
+    "stress": {
+      "acceptance": 0.18,
+      "capacity": 7,
+      "spike_a": 0.68,
+      "waste_cost": 3
+    }
+  },
+  "stress": "Substitution acceptance falls while the preferred product faces more demand spikes.",
+  "unit": "lost-sales and waste cost per shop episode"
+}

@@ -1,0 +1,4136 @@
+{
+  "design": {
+    "config": {
+      "backlog_rate": 3,
+      "change_week": 9,
+      "cover_weeks": 6,
+      "delivery_delay": 2,
+      "demand_high": 8,
+      "demand_jitter": 1,
+      "demand_low": 4,
+      "forecast_gain": 0.4,
+      "high_prior": 0.1,
+      "holding_rate": 1,
+      "initial_on_hand": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "initial_orders": [
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "initial_outbound": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "initial_pipeline": [
+        [
+          4,
+          4,
+          4,
+          4
+        ]
+      ],
+      "message_delay": 1,
+      "order_cap": 30,
+      "order_likelihood_scale": 4.0,
+      "regime_hazard": 0.05,
+      "report_cycle": 4,
+      "report_likelihood_scale": 0.8,
+      "report_price": 2,
+      "schema": "gnn-supply-chains/config-v1",
+      "warmup": 4,
+      "weeks": 52
+    },
+    "config_sha256": "6e4096c760364465becb45b5248de413804960605a40c45ad0ba3963ad669bab",
+    "fixture_sha256": "19ba120ba35e855f3b998f75e159a9c88342c9a8741d66b5fce781de5cdf19fd",
+    "model_sha256": "719a0e302f0a48b4e7c35c39434811f0b33dfe58311669fdf6e45b4cffaffae1",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "unit_of_analysis": "one matched demand path"
+  },
+  "episodes": [
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 1,
+                "requested_week": 51,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 63,
+            "on_hand": [
+              2,
+              1,
+              0,
+              0
+            ],
+            "production": 8,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 6,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 834,
+              "holding": 317,
+              "reporting": 0
+            },
+            "customer_requested_units": 374,
+            "demand_variance": 1.7482638888888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 268,
+            "immediate_fill_rate": 0.7165775401069518,
+            "order_variance": [
+              1.7482638888888888,
+              1.8958333333333333,
+              2.1731770833333335,
+              2.6141493055555554
+            ],
+            "total_cost": 1151,
+            "variance_ratio": [
+              1.0,
+              1.0844091360476664,
+              1.24304865938431,
+              1.4952830188679245
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 64,
+            "on_hand": [
+              27,
+              26,
+              25,
+              20
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1410,
+              "holding": 3391,
+              "reporting": 66
+            },
+            "customer_requested_units": 374,
+            "demand_variance": 1.7482638888888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 374,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              4.229166666666667,
+              14.430555555555555,
+              28.791666666666668,
+              42.72222222222222
+            ],
+            "total_cost": 4867,
+            "variance_ratio": [
+              2.419066534260179,
+              8.254220456802383,
+              16.468718967229396,
+              24.436941410129098
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 66,
+            "on_hand": [
+              27,
+              26,
+              24,
+              19
+            ],
+            "production": 11,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1254,
+              "holding": 3381,
+              "reporting": 0
+            },
+            "customer_requested_units": 374,
+            "demand_variance": 1.7482638888888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 374,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              4.229166666666667,
+              9.930555555555555,
+              22.10373263888889,
+              39.68055555555556
+            ],
+            "total_cost": 4635,
+            "variance_ratio": [
+              2.419066534260179,
+              5.680238331678252,
+              12.643247269116188,
+              22.697120158887788
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 30,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 64,
+            "on_hand": [
+              29,
+              26,
+              19,
+              46
+            ],
+            "production": 0,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 666,
+              "holding": 5689,
+              "reporting": 0
+            },
+            "customer_requested_units": 374,
+            "demand_variance": 1.7482638888888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 374,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              11.472222222222221,
+              80.81206597222223,
+              135.05164930555554,
+              173.31206597222223
+            ],
+            "total_cost": 6355,
+            "variance_ratio": [
+              6.562065541211519,
+              46.22418073485601,
+              77.2490069513406,
+              99.13381330685205
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        5,
+        3,
+        4,
+        5,
+        3,
+        4,
+        5,
+        5,
+        9,
+        8,
+        7,
+        9,
+        7,
+        7,
+        8,
+        8,
+        9,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        7,
+        9,
+        8,
+        8,
+        8,
+        9,
+        8,
+        9,
+        9,
+        8,
+        9,
+        9,
+        8,
+        7,
+        8,
+        9,
+        9,
+        9,
+        8,
+        7,
+        7,
+        9,
+        7,
+        8,
+        8,
+        9,
+        7,
+        7,
+        7
+      ],
+      "seed": 0
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 58,
+            "on_hand": [
+              1,
+              3,
+              2,
+              2
+            ],
+            "production": 8,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 6,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 447,
+              "holding": 454,
+              "reporting": 0
+            },
+            "customer_requested_units": 361,
+            "demand_variance": 1.6662326388888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 305,
+            "immediate_fill_rate": 0.8448753462603878,
+            "order_variance": [
+              1.6662326388888888,
+              1.8680555555555556,
+              2.103732638888889,
+              2.4891493055555554
+            ],
+            "total_cost": 901,
+            "variance_ratio": [
+              1.0,
+              1.121125293045064,
+              1.2625683771815577,
+              1.4938786142224536
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 56,
+            "on_hand": [
+              24,
+              28,
+              26,
+              28
+            ],
+            "production": 11,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 921,
+              "holding": 3503,
+              "reporting": 66
+            },
+            "customer_requested_units": 361,
+            "demand_variance": 1.6662326388888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 361,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              3.7083333333333335,
+              11.526041666666666,
+              25.21831597222222,
+              42.600260416666664
+            ],
+            "total_cost": 4490,
+            "variance_ratio": [
+              2.2255795780151084,
+              6.917426413128418,
+              15.13493097160719,
+              25.566814274550662
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 57,
+            "on_hand": [
+              24,
+              27,
+              25,
+              26
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 810,
+              "holding": 3442,
+              "reporting": 0
+            },
+            "customer_requested_units": 361,
+            "demand_variance": 1.6662326388888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 361,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              3.7083333333333335,
+              7.984375,
+              17.50998263888889,
+              33.59331597222222
+            ],
+            "total_cost": 4252,
+            "variance_ratio": [
+              2.2255795780151084,
+              4.791872883563428,
+              10.508726230789268,
+              20.16123990622558
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 3,
+                "requested_week": 52,
+                "stage": 2
+              }
+            ],
+            "in_transit": 25,
+            "on_hand": [
+              21,
+              28,
+              34,
+              50
+            ],
+            "production": 0,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 567,
+              "holding": 5428,
+              "reporting": 0
+            },
+            "customer_requested_units": 361,
+            "demand_variance": 1.6662326388888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 361,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              9.312065972222221,
+              61.71831597222222,
+              126.53776041666667,
+              166.96831597222223
+            ],
+            "total_cost": 5995,
+            "variance_ratio": [
+              5.588694972649127,
+              37.04063558218286,
+              75.94243292524095,
+              100.2070851784319
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        3,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        7,
+        8,
+        8,
+        7,
+        9,
+        8,
+        9,
+        8,
+        7,
+        9,
+        9,
+        9,
+        8,
+        8,
+        9,
+        9,
+        7,
+        9,
+        9,
+        7,
+        7,
+        9,
+        7,
+        8,
+        7,
+        7,
+        9,
+        7,
+        8,
+        7,
+        8,
+        7,
+        7,
+        7,
+        9
+      ],
+      "seed": 1
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              1,
+              3,
+              2,
+              2
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 3,
+                "requested_week": 51,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 3
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 66,
+            "on_hand": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 4,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 483,
+              "holding": 345,
+              "reporting": 0
+            },
+            "customer_requested_units": 370,
+            "demand_variance": 1.9982638888888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 313,
+            "immediate_fill_rate": 0.845945945945946,
+            "order_variance": [
+              1.9982638888888888,
+              2.2703993055555554,
+              2.498263888888889,
+              2.625
+            ],
+            "total_cost": 828,
+            "variance_ratio": [
+              1.0,
+              1.1361859252823632,
+              1.2502172024326672,
+              1.313640312771503
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 10,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 64,
+            "on_hand": [
+              25,
+              24,
+              26,
+              22
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 1,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1383,
+              "holding": 3422,
+              "reporting": 66
+            },
+            "customer_requested_units": 370,
+            "demand_variance": 1.9982638888888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 369,
+            "immediate_fill_rate": 0.9972972972972973,
+            "order_variance": [
+              4.65234375,
+              13.493055555555555,
+              28.368055555555557,
+              42.61805555555556
+            ],
+            "total_cost": 4871,
+            "variance_ratio": [
+              2.3281928757602084,
+              6.75238922675934,
+              14.196350999131191,
+              21.32754126846221
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 10,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 66,
+            "on_hand": [
+              25,
+              24,
+              26,
+              20
+            ],
+            "production": 10,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 1,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1161,
+              "holding": 3411,
+              "reporting": 0
+            },
+            "customer_requested_units": 370,
+            "demand_variance": 1.9982638888888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 369,
+            "immediate_fill_rate": 0.9972972972972973,
+            "order_variance": [
+              4.65234375,
+              11.784722222222221,
+              24.09331597222222,
+              40.65972222222222
+            ],
+            "total_cost": 4572,
+            "variance_ratio": [
+              2.3281928757602084,
+              5.8974804517810595,
+              12.057124239791486,
+              20.347523892267592
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 12,
+                "requested_week": 52,
+                "stage": 1
+              }
+            ],
+            "in_transit": 88,
+            "on_hand": [
+              28,
+              36,
+              56,
+              26
+            ],
+            "production": 29,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 2,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 618,
+              "holding": 5654,
+              "reporting": 0
+            },
+            "customer_requested_units": 370,
+            "demand_variance": 1.9982638888888888,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 367,
+            "immediate_fill_rate": 0.9918918918918919,
+            "order_variance": [
+              15.972222222222221,
+              89.38888888888889,
+              156.41493055555554,
+              195.16623263888889
+            ],
+            "total_cost": 6272,
+            "variance_ratio": [
+              7.993049522154648,
+              44.73327541268462,
+              78.27541268462207,
+              97.66789748045178
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        4,
+        5,
+        4,
+        4,
+        5,
+        3,
+        3,
+        5,
+        9,
+        9,
+        8,
+        7,
+        8,
+        7,
+        7,
+        7,
+        7,
+        9,
+        8,
+        9,
+        7,
+        7,
+        9,
+        9,
+        7,
+        7,
+        9,
+        7,
+        8,
+        9,
+        8,
+        9,
+        9,
+        7,
+        8,
+        9,
+        8,
+        8,
+        8,
+        9,
+        7,
+        8,
+        9,
+        7,
+        9,
+        8,
+        9,
+        9,
+        8,
+        7,
+        9,
+        7
+      ],
+      "seed": 2
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              2,
+              2,
+              1,
+              2
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 1,
+                "requested_week": 51,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 3
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 65,
+            "on_hand": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "production": 8,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 6,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 723,
+              "holding": 297,
+              "reporting": 0
+            },
+            "customer_requested_units": 376,
+            "demand_variance": 1.6805555555555556,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 287,
+            "immediate_fill_rate": 0.7632978723404256,
+            "order_variance": [
+              1.6805555555555556,
+              1.8125,
+              1.96484375,
+              2.103732638888889
+            ],
+            "total_cost": 1020,
+            "variance_ratio": [
+              1.0,
+              1.078512396694215,
+              1.1691632231404958,
+              1.2518078512396693
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 64,
+            "on_hand": [
+              24,
+              24,
+              26,
+              21
+            ],
+            "production": 8,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 4,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1737,
+              "holding": 3353,
+              "reporting": 66
+            },
+            "customer_requested_units": 376,
+            "demand_variance": 1.6805555555555556,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 360,
+            "immediate_fill_rate": 0.9574468085106383,
+            "order_variance": [
+              5.423177083333333,
+              16.96484375,
+              31.55859375,
+              46.204427083333336
+            ],
+            "total_cost": 5156,
+            "variance_ratio": [
+              3.227014462809917,
+              10.09478305785124,
+              18.7786673553719,
+              27.493543388429753
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 66,
+            "on_hand": [
+              24,
+              24,
+              26,
+              19
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 2,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1548,
+              "holding": 3324,
+              "reporting": 0
+            },
+            "customer_requested_units": 376,
+            "demand_variance": 1.6805555555555556,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 366,
+            "immediate_fill_rate": 0.973404255319149,
+            "order_variance": [
+              5.423177083333333,
+              13.21484375,
+              26.289930555555557,
+              42.787760416666664
+            ],
+            "total_cost": 4872,
+            "variance_ratio": [
+              3.227014462809917,
+              7.863378099173554,
+              15.643595041322314,
+              25.46048553719008
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 1
+              }
+            ],
+            "in_transit": 66,
+            "on_hand": [
+              27,
+              31,
+              65,
+              31
+            ],
+            "production": 11,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 981,
+              "holding": 5323,
+              "reporting": 0
+            },
+            "customer_requested_units": 376,
+            "demand_variance": 1.6805555555555556,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 376,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              13.94748263888889,
+              96.89539930555556,
+              159.42664930555554,
+              185.98914930555554
+            ],
+            "total_cost": 6304,
+            "variance_ratio": [
+              8.299328512396695,
+              57.65676652892562,
+              94.86544421487602,
+              110.67122933884296
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        9,
+        9,
+        9,
+        8,
+        8,
+        9,
+        8,
+        9,
+        9,
+        7,
+        8,
+        9,
+        9,
+        9,
+        9,
+        7,
+        8,
+        7,
+        7,
+        9,
+        9,
+        7,
+        8,
+        8,
+        7,
+        9,
+        7,
+        7,
+        7,
+        8,
+        8,
+        9,
+        7,
+        9,
+        7,
+        8,
+        7,
+        9,
+        9,
+        8,
+        9,
+        7,
+        8,
+        9
+      ],
+      "seed": 3
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              4,
+              3,
+              2,
+              1
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 51,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 3
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 67,
+            "on_hand": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 5,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 822,
+              "holding": 337,
+              "reporting": 0
+            },
+            "customer_requested_units": 376,
+            "demand_variance": 2.1805555555555554,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 272,
+            "immediate_fill_rate": 0.723404255319149,
+            "order_variance": [
+              2.1805555555555554,
+              2.3433159722222223,
+              2.5972222222222223,
+              2.8294270833333335
+            ],
+            "total_cost": 1159,
+            "variance_ratio": [
+              1.0,
+              1.0746417197452232,
+              1.1910828025477709,
+              1.2975716560509556
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 11,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 66,
+            "on_hand": [
+              21,
+              23,
+              23,
+              26
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 3,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1386,
+              "holding": 3351,
+              "reporting": 66
+            },
+            "customer_requested_units": 376,
+            "demand_variance": 2.1805555555555554,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 371,
+            "immediate_fill_rate": 0.9867021276595744,
+            "order_variance": [
+              5.256510416666667,
+              13.218315972222221,
+              27.817708333333332,
+              42.567708333333336
+            ],
+            "total_cost": 4803,
+            "variance_ratio": [
+              2.4106289808917203,
+              6.061902866242038,
+              12.757165605095542,
+              19.52149681528663
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 10,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 3,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 64,
+            "on_hand": [
+              21,
+              23,
+              24,
+              27
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 3,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1389,
+              "holding": 3280,
+              "reporting": 0
+            },
+            "customer_requested_units": 376,
+            "demand_variance": 2.1805555555555554,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 371,
+            "immediate_fill_rate": 0.9867021276595744,
+            "order_variance": [
+              5.256510416666667,
+              11.551649305555555,
+              24.25998263888889,
+              44.89539930555556
+            ],
+            "total_cost": 4669,
+            "variance_ratio": [
+              2.4106289808917203,
+              5.297571656050955,
+              11.125597133757964,
+              20.588972929936308
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 11,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 2
+              }
+            ],
+            "in_transit": 117,
+            "on_hand": [
+              22,
+              32,
+              35,
+              17
+            ],
+            "production": 30,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 4,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1188,
+              "holding": 5216,
+              "reporting": 0
+            },
+            "customer_requested_units": 376,
+            "demand_variance": 2.1805555555555554,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 369,
+            "immediate_fill_rate": 0.9813829787234043,
+            "order_variance": [
+              16.430555555555557,
+              92.20138888888889,
+              164.99826388888889,
+              186.98567708333334
+            ],
+            "total_cost": 6404,
+            "variance_ratio": [
+              7.53503184713376,
+              42.283439490445865,
+              75.66799363057325,
+              85.75139331210192
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        9,
+        7,
+        9,
+        7,
+        9,
+        7,
+        7,
+        9,
+        9,
+        9,
+        9,
+        8,
+        7,
+        8,
+        9,
+        7,
+        8,
+        8,
+        7,
+        7,
+        9,
+        9,
+        8,
+        9,
+        9,
+        8,
+        7,
+        9,
+        8,
+        9,
+        7,
+        9,
+        9,
+        8,
+        7,
+        9,
+        8,
+        8,
+        9,
+        9,
+        7,
+        9,
+        9,
+        8
+      ],
+      "seed": 4
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              4,
+              3,
+              2,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 51,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 3,
+                "requested_week": 51,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 66,
+            "on_hand": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 7,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1110,
+              "holding": 369,
+              "reporting": 0
+            },
+            "customer_requested_units": 378,
+            "demand_variance": 2.359375,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 235,
+            "immediate_fill_rate": 0.6216931216931217,
+            "order_variance": [
+              2.359375,
+              2.8433159722222223,
+              3.0972222222222223,
+              3.201388888888889
+            ],
+            "total_cost": 1479,
+            "variance_ratio": [
+              1.0,
+              1.2051140544518029,
+              1.312729948491538,
+              1.3568800588668137
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 69,
+            "on_hand": [
+              22,
+              22,
+              20,
+              24
+            ],
+            "production": 11,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 3,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1467,
+              "holding": 3349,
+              "reporting": 66
+            },
+            "customer_requested_units": 378,
+            "demand_variance": 2.359375,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 373,
+            "immediate_fill_rate": 0.9867724867724867,
+            "order_variance": [
+              5.526041666666667,
+              17.53081597222222,
+              29.38498263888889,
+              44.25
+            ],
+            "total_cost": 4882,
+            "variance_ratio": [
+              2.3421633554083887,
+              7.43027961736571,
+              12.454562178072113,
+              18.75496688741722
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 69,
+            "on_hand": [
+              22,
+              21,
+              18,
+              25
+            ],
+            "production": 13,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 3,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1557,
+              "holding": 3277,
+              "reporting": 0
+            },
+            "customer_requested_units": 378,
+            "demand_variance": 2.359375,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 373,
+            "immediate_fill_rate": 0.9867724867724867,
+            "order_variance": [
+              5.526041666666667,
+              13.364149305555555,
+              26.46831597222222,
+              44.41493055555556
+            ],
+            "total_cost": 4834,
+            "variance_ratio": [
+              2.3421633554083887,
+              5.6642752023546725,
+              11.218359087564385,
+              18.82487122884474
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 10,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 18,
+                "requested_week": 52,
+                "stage": 2
+              }
+            ],
+            "in_transit": 56,
+            "on_hand": [
+              23,
+              25,
+              26,
+              65
+            ],
+            "production": 0,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 3,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1515,
+              "holding": 5264,
+              "reporting": 0
+            },
+            "customer_requested_units": 378,
+            "demand_variance": 2.359375,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 371,
+            "immediate_fill_rate": 0.9814814814814815,
+            "order_variance": [
+              13.124565972222221,
+              82.24826388888889,
+              136.59722222222223,
+              186.47916666666666
+            ],
+            "total_cost": 6779,
+            "variance_ratio": [
+              5.562729948491538,
+              34.86019131714496,
+              57.895511405445184,
+              79.03752759381898
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        3,
+        5,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        7,
+        7,
+        9,
+        9,
+        8,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        8,
+        9,
+        9,
+        7,
+        9,
+        9,
+        8,
+        9,
+        9,
+        7,
+        7,
+        7,
+        8,
+        9,
+        7,
+        9,
+        8,
+        9,
+        9,
+        8,
+        9,
+        7,
+        9,
+        7,
+        9,
+        9,
+        8,
+        7,
+        9,
+        8,
+        9,
+        9,
+        8
+      ],
+      "seed": 5
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              2,
+              4,
+              2,
+              2
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 51,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 3
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 65,
+            "on_hand": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 5,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 696,
+              "holding": 374,
+              "reporting": 0
+            },
+            "customer_requested_units": 373,
+            "demand_variance": 2.1766493055555554,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 287,
+            "immediate_fill_rate": 0.7694369973190348,
+            "order_variance": [
+              2.1766493055555554,
+              2.6315104166666665,
+              3.0377604166666665,
+              3.291232638888889
+            ],
+            "total_cost": 1070,
+            "variance_ratio": [
+              1.0,
+              1.2089730807577268,
+              1.3956131605184448,
+              1.5120638085742772
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 69,
+            "on_hand": [
+              24,
+              22,
+              22,
+              22
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 2,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1578,
+              "holding": 3406,
+              "reporting": 66
+            },
+            "customer_requested_units": 373,
+            "demand_variance": 2.1766493055555554,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 370,
+            "immediate_fill_rate": 0.9919571045576407,
+            "order_variance": [
+              4.979166666666667,
+              15.631510416666666,
+              29.291666666666668,
+              43.98914930555556
+            ],
+            "total_cost": 5050,
+            "variance_ratio": [
+              2.287537387836491,
+              7.181455633100699,
+              13.457228315054838,
+              20.20957128614158
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 72,
+            "on_hand": [
+              24,
+              22,
+              22,
+              19
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 2,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1560,
+              "holding": 3344,
+              "reporting": 0
+            },
+            "customer_requested_units": 373,
+            "demand_variance": 2.1766493055555554,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 370,
+            "immediate_fill_rate": 0.9919571045576407,
+            "order_variance": [
+              4.979166666666667,
+              11.881510416666666,
+              25.041666666666668,
+              41.447482638888886
+            ],
+            "total_cost": 4904,
+            "variance_ratio": [
+              2.287537387836491,
+              5.458624127617149,
+              11.50468594217348,
+              19.04187437686939
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 11,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 17,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 105,
+            "on_hand": [
+              28,
+              31,
+              25,
+              16
+            ],
+            "production": 30,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 13,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 2838,
+              "holding": 4812,
+              "reporting": 0
+            },
+            "customer_requested_units": 373,
+            "demand_variance": 2.1766493055555554,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 329,
+            "immediate_fill_rate": 0.8820375335120644,
+            "order_variance": [
+              14.020399305555555,
+              88.45833333333333,
+              162.20659722222223,
+              190.484375
+            ],
+            "total_cost": 7650,
+            "variance_ratio": [
+              6.441276171485544,
+              40.63968095712862,
+              74.52123629112663,
+              87.51266201395813
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        3,
+        4,
+        8,
+        9,
+        7,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        9,
+        8,
+        8,
+        9,
+        9,
+        7,
+        9,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        7,
+        8,
+        9,
+        9,
+        8,
+        8,
+        8,
+        8,
+        9,
+        7,
+        7,
+        9,
+        8,
+        9,
+        9,
+        8,
+        9,
+        7
+      ],
+      "seed": 6
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              1,
+              2,
+              1,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 1,
+                "requested_week": 51,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 64,
+            "on_hand": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "production": 8,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 2,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 183,
+              "holding": 427,
+              "reporting": 0
+            },
+            "customer_requested_units": 360,
+            "demand_variance": 1.7916666666666667,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 340,
+            "immediate_fill_rate": 0.9444444444444444,
+            "order_variance": [
+              1.7916666666666667,
+              2.0377604166666665,
+              2.103732638888889,
+              2.2708333333333335
+            ],
+            "total_cost": 610,
+            "variance_ratio": [
+              1.0,
+              1.1373546511627906,
+              1.1741763565891472,
+              1.2674418604651163
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 72,
+            "on_hand": [
+              23,
+              22,
+              22,
+              20
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1455,
+              "holding": 3534,
+              "reporting": 66
+            },
+            "customer_requested_units": 360,
+            "demand_variance": 1.7916666666666667,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 360,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              5.039930555555555,
+              15.489149305555555,
+              30.039930555555557,
+              42.263888888888886
+            ],
+            "total_cost": 5055,
+            "variance_ratio": [
+              2.812984496124031,
+              8.645106589147286,
+              16.766472868217054,
+              23.589147286821703
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 73,
+            "on_hand": [
+              23,
+              22,
+              21,
+              20
+            ],
+            "production": 11,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1299,
+              "holding": 3499,
+              "reporting": 0
+            },
+            "customer_requested_units": 360,
+            "demand_variance": 1.7916666666666667,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 360,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              5.039930555555555,
+              11.030815972222221,
+              21.37326388888889,
+              37.22222222222222
+            ],
+            "total_cost": 4798,
+            "variance_ratio": [
+              2.812984496124031,
+              6.15673449612403,
+              11.929263565891473,
+              20.77519379844961
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 11,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 21,
+                "requested_week": 52,
+                "stage": 2
+              }
+            ],
+            "in_transit": 102,
+            "on_hand": [
+              22,
+              19,
+              10,
+              36
+            ],
+            "production": 30,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 2,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1059,
+              "holding": 5214,
+              "reporting": 0
+            },
+            "customer_requested_units": 360,
+            "demand_variance": 1.7916666666666667,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 358,
+            "immediate_fill_rate": 0.9944444444444445,
+            "order_variance": [
+              10.937065972222221,
+              83.65581597222223,
+              161.27604166666666,
+              183.83159722222223
+            ],
+            "total_cost": 6273,
+            "variance_ratio": [
+              6.1044089147286815,
+              46.69161821705426,
+              90.01453488372093,
+              102.60368217054264
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        4,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        5,
+        8,
+        8,
+        7,
+        9,
+        8,
+        8,
+        9,
+        8,
+        8,
+        9,
+        8,
+        7,
+        8,
+        7,
+        8,
+        7,
+        7,
+        7,
+        7,
+        8,
+        8,
+        8,
+        9,
+        8,
+        8,
+        7,
+        8,
+        7,
+        9,
+        8,
+        7,
+        8,
+        7,
+        7,
+        9,
+        7,
+        8,
+        7,
+        8,
+        8,
+        8,
+        9,
+        9,
+        7
+      ],
+      "seed": 7
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              3,
+              2,
+              1,
+              0
+            ],
+            "customer_deliveries": 9,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 5,
+                "requested_week": 51,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 3,
+                "requested_week": 51,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 65,
+            "on_hand": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "production": 7,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 5,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 702,
+              "holding": 357,
+              "reporting": 0
+            },
+            "customer_requested_units": 372,
+            "demand_variance": 2.1875,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 285,
+            "immediate_fill_rate": 0.7661290322580645,
+            "order_variance": [
+              2.1875,
+              2.46484375,
+              2.9097222222222223,
+              3
+            ],
+            "total_cost": 1059,
+            "variance_ratio": [
+              1.0,
+              1.1267857142857143,
+              1.33015873015873,
+              1.3714285714285714
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 9,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 10,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 66,
+            "on_hand": [
+              24,
+              21,
+              21,
+              25
+            ],
+            "production": 8,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 1,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1410,
+              "holding": 3399,
+              "reporting": 66
+            },
+            "customer_requested_units": 372,
+            "demand_variance": 2.1875,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 371,
+            "immediate_fill_rate": 0.9973118279569892,
+            "order_variance": [
+              5.009982638888889,
+              15.562065972222221,
+              29.97873263888889,
+              42.951388888888886
+            ],
+            "total_cost": 4875,
+            "variance_ratio": [
+              2.290277777777778,
+              7.114087301587301,
+              13.704563492063492,
+              19.634920634920633
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 10,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 10,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 65,
+            "on_hand": [
+              24,
+              20,
+              19,
+              27
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 1,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1302,
+              "holding": 3344,
+              "reporting": 0
+            },
+            "customer_requested_units": 372,
+            "demand_variance": 2.1875,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 371,
+            "immediate_fill_rate": 0.9973118279569892,
+            "order_variance": [
+              5.009982638888889,
+              11.60373263888889,
+              23.645399305555557,
+              42.14539930555556
+            ],
+            "total_cost": 4646,
+            "variance_ratio": [
+              2.290277777777778,
+              5.304563492063492,
+              10.809325396825397,
+              19.266468253968256
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 7,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 16,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 30,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 85,
+            "on_hand": [
+              25,
+              13,
+              15,
+              49
+            ],
+            "production": 0,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 3,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 636,
+              "holding": 5665,
+              "reporting": 0
+            },
+            "customer_requested_units": 372,
+            "demand_variance": 2.1875,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 369,
+            "immediate_fill_rate": 0.9919354838709677,
+            "order_variance": [
+              16.9375,
+              84.47222222222223,
+              158.69270833333334,
+              188.24826388888889
+            ],
+            "total_cost": 6301,
+            "variance_ratio": [
+              7.742857142857143,
+              38.61587301587302,
+              72.5452380952381,
+              86.05634920634921
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        3,
+        9,
+        8,
+        7,
+        8,
+        7,
+        7,
+        9,
+        9,
+        9,
+        8,
+        7,
+        7,
+        9,
+        8,
+        8,
+        9,
+        9,
+        9,
+        7,
+        8,
+        9,
+        7,
+        9,
+        7,
+        8,
+        7,
+        9,
+        7,
+        9,
+        8,
+        7,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        9,
+        7,
+        7,
+        9,
+        9,
+        8,
+        7
+      ],
+      "seed": 8
+    },
+    {
+      "conditions": {
+        "base_stock": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 1,
+                "requested_week": 51,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 1,
+                "requested_week": 51,
+                "stage": 3
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 7,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 65,
+            "on_hand": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 4,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 480,
+              "holding": 353,
+              "reporting": 0
+            },
+            "customer_requested_units": 369,
+            "demand_variance": 1.71484375,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 313,
+            "immediate_fill_rate": 0.8482384823848238,
+            "order_variance": [
+              1.71484375,
+              2.1597222222222223,
+              2.2899305555555554,
+              2.49609375
+            ],
+            "total_cost": 833,
+            "variance_ratio": [
+              1.0,
+              1.2594279929131866,
+              1.3353581371804606,
+              1.4555808656036446
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 11,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 63,
+            "on_hand": [
+              23,
+              26,
+              23,
+              26
+            ],
+            "production": 9,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 36,
+          "scores": {
+            "costs": {
+              "backlog": 1290,
+              "holding": 3463,
+              "reporting": 66
+            },
+            "customer_requested_units": 369,
+            "demand_variance": 1.71484375,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 369,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              5.180555555555555,
+              16.166666666666668,
+              29.868055555555557,
+              47.141927083333336
+            ],
+            "total_cost": 4819,
+            "variance_ratio": [
+              3.021007339913946,
+              9.427486712224754,
+              17.41736269298912,
+              27.490508731966592
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "belief_masked": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 6,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 10,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 3,
+                "requested_week": 52,
+                "stage": 3
+              }
+            ],
+            "in_transit": 63,
+            "on_hand": [
+              23,
+              26,
+              23,
+              25
+            ],
+            "production": 10,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 1146,
+              "holding": 3405,
+              "reporting": 0
+            },
+            "customer_requested_units": 369,
+            "demand_variance": 1.71484375,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 369,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              5.180555555555555,
+              11.625,
+              23.301649305555557,
+              43.603732638888886
+            ],
+            "total_cost": 4551,
+            "variance_ratio": [
+              3.021007339913946,
+              6.779043280182233,
+              13.588205517590485,
+              25.427233611743862
+            ],
+            "warmup_weeks": 4
+          }
+        },
+        "forecast": {
+          "final_ledger": {
+            "backlog": [
+              0,
+              0,
+              0,
+              11
+            ],
+            "customer_deliveries": 8,
+            "fulfillment": [
+              {
+                "fulfilled_week": 52,
+                "quantity": 8,
+                "requested_week": 52,
+                "stage": 0
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 4,
+                "requested_week": 52,
+                "stage": 1
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 13,
+                "requested_week": 52,
+                "stage": 2
+              },
+              {
+                "fulfilled_week": 52,
+                "quantity": 2,
+                "requested_week": 51,
+                "stage": 3
+              }
+            ],
+            "in_transit": 111,
+            "on_hand": [
+              23,
+              35,
+              25,
+              0
+            ],
+            "production": 30,
+            "week": 52
+          },
+          "initial_goods": 80,
+          "peak_retailer_backlog": 0,
+          "purchased_reports": 0,
+          "scores": {
+            "costs": {
+              "backlog": 876,
+              "holding": 5638,
+              "reporting": 0
+            },
+            "customer_requested_units": 369,
+            "demand_variance": 1.71484375,
+            "evaluation_weeks": 48,
+            "immediate_customer_units": 369,
+            "immediate_fill_rate": 1.0,
+            "order_variance": [
+              11.972222222222221,
+              76.28081597222223,
+              146.24305555555554,
+              183.35373263888889
+            ],
+            "total_cost": 6514,
+            "variance_ratio": [
+              6.981523664894963,
+              44.48266261705898,
+              85.28068843330801,
+              106.92153885092381
+            ],
+            "warmup_weeks": 4
+          }
+        }
+      },
+      "demand": [
+        5,
+        4,
+        5,
+        3,
+        5,
+        3,
+        5,
+        4,
+        8,
+        7,
+        7,
+        8,
+        9,
+        9,
+        9,
+        7,
+        7,
+        8,
+        7,
+        7,
+        9,
+        8,
+        7,
+        9,
+        9,
+        7,
+        8,
+        8,
+        9,
+        9,
+        8,
+        9,
+        9,
+        8,
+        7,
+        9,
+        7,
+        8,
+        8,
+        9,
+        8,
+        7,
+        8,
+        8,
+        7,
+        8,
+        8,
+        9,
+        7,
+        9,
+        7,
+        8
+      ],
+      "seed": 9
+    }
+  ],
+  "example_seed_17": {
+    "demand": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "scores": {
+      "base_stock": {
+        "costs": {
+          "backlog": 0,
+          "holding": 312,
+          "reporting": 0
+        },
+        "customer_requested_units": 368,
+        "demand_variance": 1.2222222222222223,
+        "evaluation_weeks": 48,
+        "immediate_customer_units": 368,
+        "immediate_fill_rate": 1.0,
+        "order_variance": [
+          1.2222222222222223,
+          1.4930555555555556,
+          1.75,
+          1.9930555555555556
+        ],
+        "total_cost": 312,
+        "variance_ratio": [
+          1.0,
+          1.221590909090909,
+          1.4318181818181817,
+          1.6306818181818181
+        ],
+        "warmup_weeks": 4
+      },
+      "belief": {
+        "costs": {
+          "backlog": 1554,
+          "holding": 3469,
+          "reporting": 66
+        },
+        "customer_requested_units": 368,
+        "demand_variance": 1.2222222222222223,
+        "evaluation_weeks": 48,
+        "immediate_customer_units": 368,
+        "immediate_fill_rate": 1.0,
+        "order_variance": [
+          3.513888888888889,
+          13.82638888888889,
+          26.68359375,
+          40.638888888888886
+        ],
+        "total_cost": 5089,
+        "variance_ratio": [
+          2.8749999999999996,
+          11.3125,
+          21.83203125,
+          33.24999999999999
+        ],
+        "warmup_weeks": 4
+      },
+      "forecast": {
+        "costs": {
+          "backlog": 2268,
+          "holding": 3607,
+          "reporting": 0
+        },
+        "customer_requested_units": 368,
+        "demand_variance": 1.2222222222222223,
+        "evaluation_weeks": 48,
+        "immediate_customer_units": 368,
+        "immediate_fill_rate": 1.0,
+        "order_variance": [
+          4.388888888888889,
+          29.868055555555557,
+          55.958333333333336,
+          71.53472222222223
+        ],
+        "total_cost": 5875,
+        "variance_ratio": [
+          3.590909090909091,
+          24.4375,
+          45.78409090909091,
+          58.52840909090909
+        ],
+        "warmup_weeks": 4
+      }
+    }
+  },
+  "findings": "The belief filter reduced order amplification relative to the adaptive forecast, while buying reports raised cost relative to the same filter without reports.",
+  "limits": "The pilot covers one synthetic demand transition and a fixed delay regime, with no calibration to observed supply chains.",
+  "paired_differences": {
+    "belief_minus_belief_masked": {
+      "immediate_fill_rate": {
+        "mean": -0.0015957446808510633,
+        "range": [
+          -0.015957446808510634,
+          0.0
+        ],
+        "values": [
+          0.0,
+          0.0,
+          0.0,
+          -0.015957446808510634,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "total_cost": {
+        "mean": 213.5,
+        "range": [
+          48,
+          299
+        ],
+        "values": [
+          232,
+          238,
+          299,
+          284,
+          134,
+          48,
+          146,
+          257,
+          229,
+          268
+        ]
+      },
+      "variance_ratio": {
+        "mean": 1.543446828974287,
+        "range": [
+          -1.0674761146496792,
+          5.405574368325084
+        ],
+        "values": [
+          1.7398212512413096,
+          5.405574368325084,
+          0.9800173761946169,
+          2.033057851239672,
+          -1.0674761146496792,
+          -0.06990434142752022,
+          1.1676969092721876,
+          2.8139534883720927,
+          0.36845238095237676,
+          2.0632751202227304
+        ]
+      }
+    },
+    "belief_minus_forecast": {
+      "immediate_fill_rate": {
+        "mean": 0.00943138388303726,
+        "range": [
+          -0.04255319148936165,
+          0.10991957104557637
+        ],
+        "values": [
+          0.0,
+          0.0,
+          0.005405405405405461,
+          -0.04255319148936165,
+          0.005319148936170137,
+          0.005291005291005235,
+          0.10991957104557637,
+          0.005555555555555536,
+          0.005376344086021501,
+          0.0
+        ]
+      },
+      "total_cost": {
+        "mean": -1597.9,
+        "range": [
+          -2600,
+          -1148
+        ],
+        "values": [
+          -1488,
+          -1505,
+          -1401,
+          -1148,
+          -1601,
+          -1897,
+          -2600,
+          -1218,
+          -1426,
+          -1695
+        ]
+      },
+      "variance_ratio": {
+        "mean": -72.75377264681472,
+        "range": [
+          -83.1776859504132,
+          -60.28256070640176
+        ],
+        "values": [
+          -74.69687189672295,
+          -74.64027090388123,
+          -76.34035621198957,
+          -83.1776859504132,
+          -66.2298964968153,
+          -60.28256070640176,
+          -67.30309072781655,
+          -79.01453488372094,
+          -66.42142857142858,
+          -79.43103011895721
+        ]
+      }
+    }
+  },
+  "panels": [
+    {
+      "caption": "Factory orders were most variable relative to demand under the adaptive forecast.",
+      "labels": [
+        "Base stock",
+        "Forecast",
+        "Belief + report",
+        "Belief only"
+      ],
+      "title": "Factory order amplification",
+      "unit": "variance ratio",
+      "values": [
+        1.381557661809093,
+        95.55631784522734,
+        22.80254519841261,
+        21.25909836943832
+      ]
+    },
+    {
+      "caption": "Base stock incurred the lowest cost alongside a lower immediate fill rate.",
+      "labels": [
+        "Base stock",
+        "Forecast",
+        "Belief + report",
+        "Belief only"
+      ],
+      "title": "Evaluated inventory costs",
+      "unit": "simulation credits",
+      "values": [
+        1011,
+        6484.7,
+        4886.8,
+        4673.3
+      ]
+    },
+    {
+      "caption": "The belief policies filled nearly all customer units within their request week.",
+      "labels": [
+        "Base stock",
+        "Forecast",
+        "Belief + report",
+        "Belief only"
+      ],
+      "title": "Immediate retailer fill",
+      "unit": "share of units",
+      "values": [
+        0.7844043038072349,
+        0.9823173813924254,
+        0.9917487652754626,
+        0.9933445099563137
+      ]
+    },
+    {
+      "caption": "The largest retailer deficits by week were higher under base stock.",
+      "labels": [
+        "Base stock",
+        "Forecast",
+        "Belief + report",
+        "Belief only"
+      ],
+      "title": "Peak retailer backlog",
+      "unit": "items",
+      "values": [
+        5,
+        2.7,
+        1.4,
+        1.2
+      ]
+    }
+  ],
+  "question": "How do local order forecasts and paid demand reports change upstream variability and service?",
+  "schema": "gnn-supply-chains/pilot-v1",
+  "short": "Delayed Supply-Chain Orders",
+  "summary": {
+    "base_stock": {
+      "mean_cost": 1011,
+      "mean_costs_by_component": {
+        "backlog": 648,
+        "holding": 363,
+        "reporting": 0
+      },
+      "mean_factory_variance_ratio": 1.381557661809093,
+      "mean_immediate_fill": 0.7844043038072349,
+      "mean_retailer_peak_backlog": 5
+    },
+    "belief": {
+      "mean_cost": 4886.8,
+      "mean_costs_by_component": {
+        "backlog": 1403.7,
+        "holding": 3417.1,
+        "reporting": 66
+      },
+      "mean_factory_variance_ratio": 22.80254519841261,
+      "mean_immediate_fill": 0.9917487652754626,
+      "mean_retailer_peak_backlog": 1.4
+    },
+    "belief_masked": {
+      "mean_cost": 4673.3,
+      "mean_costs_by_component": {
+        "backlog": 1302.6,
+        "holding": 3370.7,
+        "reporting": 0
+      },
+      "mean_factory_variance_ratio": 21.25909836943832,
+      "mean_immediate_fill": 0.9933445099563137,
+      "mean_retailer_peak_backlog": 1.2
+    },
+    "forecast": {
+      "mean_cost": 6484.7,
+      "mean_costs_by_component": {
+        "backlog": 1094.4,
+        "holding": 5390.3,
+        "reporting": 0
+      },
+      "mean_factory_variance_ratio": 95.55631784522734,
+      "mean_immediate_fill": 0.9823173813924254,
+      "mean_retailer_peak_backlog": 2.7
+    }
+  },
+  "title": "Order Amplification and Delayed Demand Reports in a Conserved Supply Chain"
+}

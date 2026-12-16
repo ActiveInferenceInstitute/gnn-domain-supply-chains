@@ -1,0 +1,38 @@
+{
+  "action": "purchase_and_order",
+  "baseline": "opening_report",
+  "direction": "min",
+  "latent": "demand_regimes",
+  "limitation": "One stockkeeping item, one ordering deadline and known regime persistence omit multi-echelon feedback.",
+  "mechanism": "The report snapshot shifts toward fulfillment while delivery still precedes the ordering cutoff.",
+  "name": "Report timing against the replenishment clock",
+  "observation": "purchased_demand_report",
+  "parameters": {
+    "accuracy": 0.87,
+    "due": 7,
+    "high": 14,
+    "holding_cost": 2,
+    "lead": 2,
+    "low": 4,
+    "persistence": 0.92,
+    "report_fee": 1,
+    "report_lag": 1,
+    "shortage_cost": 3
+  },
+  "proposal": "deadline_report",
+  "question": "Does buying a report at the latest actionable snapshot reduce stock imbalance?",
+  "recovery": "Absolute unit mismatch at the service deadline.",
+  "settings": {
+    "development": {
+      "lead": 4
+    },
+    "mechanism": {},
+    "stress": {
+      "lead": 5,
+      "persistence": 0.78,
+      "report_lag": 2
+    }
+  },
+  "stress": "Supplier and report delays nearly eliminate the actionable window.",
+  "unit": "inventory and report cost per replenishment episode"
+}

@@ -1,0 +1,11 @@
+{
+  "measurements": {
+    "new_expiry_decline": 0.521484375,
+    "original_saving": 13.8984375,
+    "reduced_expiry": 0.6015625,
+    "reduced_unmet": 4.15625,
+    "saved_carry": 1.81875,
+    "saved_shortage": 16.625
+  },
+  "source": "45668ee62ea9dbfc63a43572df6431800561479bd4a6ed1b9ab768a87bcc3385"
+}

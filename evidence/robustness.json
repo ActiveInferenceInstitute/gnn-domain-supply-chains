@@ -1,0 +1,384 @@
+{
+  "finding": "Free reports still cost 147.5 extra credits per path, so mean break-even would require a subsidy of 4.47 credits per report. Immediate fulfillment fell by 6 units in total.",
+  "inputs": {
+    "matched_paths": {
+      "0": {
+        "break_even_price": -5.03030303030303,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": 166,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 374,
+        "with_reports": {
+          "costs": {
+            "backlog": 1410,
+            "holding": 3391,
+            "reporting": 66
+          },
+          "immediate_units": 374
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1254,
+            "holding": 3381,
+            "reporting": 0
+          },
+          "immediate_units": 374
+        }
+      },
+      "1": {
+        "break_even_price": -5.212121212121212,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": 172,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 361,
+        "with_reports": {
+          "costs": {
+            "backlog": 921,
+            "holding": 3503,
+            "reporting": 66
+          },
+          "immediate_units": 361
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 810,
+            "holding": 3442,
+            "reporting": 0
+          },
+          "immediate_units": 361
+        }
+      },
+      "2": {
+        "break_even_price": -7.0606060606060606,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": 233,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 370,
+        "with_reports": {
+          "costs": {
+            "backlog": 1383,
+            "holding": 3422,
+            "reporting": 66
+          },
+          "immediate_units": 369
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1161,
+            "holding": 3411,
+            "reporting": 0
+          },
+          "immediate_units": 369
+        }
+      },
+      "3": {
+        "break_even_price": -6.606060606060606,
+        "immediate_units_difference": -6,
+        "operating_cost_difference": 218,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 376,
+        "with_reports": {
+          "costs": {
+            "backlog": 1737,
+            "holding": 3353,
+            "reporting": 66
+          },
+          "immediate_units": 360
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1548,
+            "holding": 3324,
+            "reporting": 0
+          },
+          "immediate_units": 366
+        }
+      },
+      "4": {
+        "break_even_price": -2.0606060606060606,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": 68,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 376,
+        "with_reports": {
+          "costs": {
+            "backlog": 1386,
+            "holding": 3351,
+            "reporting": 66
+          },
+          "immediate_units": 371
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1389,
+            "holding": 3280,
+            "reporting": 0
+          },
+          "immediate_units": 371
+        }
+      },
+      "5": {
+        "break_even_price": 0.5454545454545454,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": -18,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 378,
+        "with_reports": {
+          "costs": {
+            "backlog": 1467,
+            "holding": 3349,
+            "reporting": 66
+          },
+          "immediate_units": 373
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1557,
+            "holding": 3277,
+            "reporting": 0
+          },
+          "immediate_units": 373
+        }
+      },
+      "6": {
+        "break_even_price": -2.4242424242424243,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": 80,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 373,
+        "with_reports": {
+          "costs": {
+            "backlog": 1578,
+            "holding": 3406,
+            "reporting": 66
+          },
+          "immediate_units": 370
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1560,
+            "holding": 3344,
+            "reporting": 0
+          },
+          "immediate_units": 370
+        }
+      },
+      "7": {
+        "break_even_price": -5.787878787878788,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": 191,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 360,
+        "with_reports": {
+          "costs": {
+            "backlog": 1455,
+            "holding": 3534,
+            "reporting": 66
+          },
+          "immediate_units": 360
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1299,
+            "holding": 3499,
+            "reporting": 0
+          },
+          "immediate_units": 360
+        }
+      },
+      "8": {
+        "break_even_price": -4.9393939393939394,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": 163,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 372,
+        "with_reports": {
+          "costs": {
+            "backlog": 1410,
+            "holding": 3399,
+            "reporting": 66
+          },
+          "immediate_units": 371
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1302,
+            "holding": 3344,
+            "reporting": 0
+          },
+          "immediate_units": 371
+        }
+      },
+      "9": {
+        "break_even_price": -6.121212121212121,
+        "immediate_units_difference": 0,
+        "operating_cost_difference": 202,
+        "purchases_including_warmup": 36,
+        "scored_purchases": 33,
+        "scoring_weeks": 48,
+        "units_requested": 369,
+        "with_reports": {
+          "costs": {
+            "backlog": 1290,
+            "holding": 3463,
+            "reporting": 66
+          },
+          "immediate_units": 369
+        },
+        "without_reports": {
+          "costs": {
+            "backlog": 1146,
+            "holding": 3405,
+            "reporting": 0
+          },
+          "immediate_units": 369
+        }
+      }
+    },
+    "recorded_price": 2
+  },
+  "limitation": "Repricing holds the observed purchase decisions, report contents and inventory trajectories fixed.",
+  "outputs": {
+    "break_even_price": -4.46969696969697,
+    "paths_with_higher_immediate_units": 0,
+    "paths_with_lower_immediate_units": 1,
+    "price_scenarios": [
+      {
+        "cost_differences_by_seed": {
+          "0": 166,
+          "1": 172,
+          "2": 233,
+          "3": 218,
+          "4": 68,
+          "5": -18,
+          "6": 80,
+          "7": 191,
+          "8": 163,
+          "9": 202
+        },
+        "equal_cost_paths": 0,
+        "less_costly_paths": 1,
+        "mean_cost_difference": 147.5,
+        "more_costly_paths": 9,
+        "price": 0
+      },
+      {
+        "cost_differences_by_seed": {
+          "0": 182.5,
+          "1": 188.5,
+          "2": 249.5,
+          "3": 234.5,
+          "4": 84.5,
+          "5": -1.5,
+          "6": 96.5,
+          "7": 207.5,
+          "8": 179.5,
+          "9": 218.5
+        },
+        "equal_cost_paths": 0,
+        "less_costly_paths": 1,
+        "mean_cost_difference": 164.0,
+        "more_costly_paths": 9,
+        "price": 0.5
+      },
+      {
+        "cost_differences_by_seed": {
+          "0": 199.0,
+          "1": 205.0,
+          "2": 266.0,
+          "3": 251.0,
+          "4": 101.0,
+          "5": 15.0,
+          "6": 113.0,
+          "7": 224.0,
+          "8": 196.0,
+          "9": 235.0
+        },
+        "equal_cost_paths": 0,
+        "less_costly_paths": 0,
+        "mean_cost_difference": 180.5,
+        "more_costly_paths": 10,
+        "price": 1.0
+      },
+      {
+        "cost_differences_by_seed": {
+          "0": 232,
+          "1": 238,
+          "2": 299,
+          "3": 284,
+          "4": 134,
+          "5": 48,
+          "6": 146,
+          "7": 257,
+          "8": 229,
+          "9": 268
+        },
+        "equal_cost_paths": 0,
+        "less_costly_paths": 0,
+        "mean_cost_difference": 213.5,
+        "more_costly_paths": 10,
+        "price": 2
+      },
+      {
+        "cost_differences_by_seed": {
+          "0": 298,
+          "1": 304,
+          "2": 365,
+          "3": 350,
+          "4": 200,
+          "5": 114,
+          "6": 212,
+          "7": 323,
+          "8": 295,
+          "9": 334
+        },
+        "equal_cost_paths": 0,
+        "less_costly_paths": 0,
+        "mean_cost_difference": 279.5,
+        "more_costly_paths": 10,
+        "price": 4
+      }
+    ],
+    "scored_purchases": 330,
+    "total_immediate_units_difference": -6,
+    "total_operating_cost_difference": 1475
+  },
+  "panel": {
+    "caption": "The observed reporting schedule costs more on average even at a zero report price.",
+    "labels": [
+      "0 per report",
+      "0.5 per report",
+      "1 per report",
+      "2 per report",
+      "4 per report"
+    ],
+    "title": "Cost of repricing periodic reports",
+    "unit": "Extra credits per path",
+    "values": [
+      147.5,
+      164.0,
+      180.5,
+      213.5,
+      279.5
+    ]
+  },
+  "question": "At what price would the observed periodic report schedule break even?"
+}
