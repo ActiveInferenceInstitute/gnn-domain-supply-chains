@@ -180,3 +180,98 @@ Raising acceptance alone did not separate the replenishment policies. Capacity, 
 ## Limits of the comparison
 
 The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.
+
+
+# Exploratory sensitivity of the comparisons
+
+We chose the following diagnostics after examining the registered outcomes. All calculations reuse the public labels. The comparisons describe what happens inside the simulators and supply no independent replication.
+
+## Changing two assumptions together
+
+Write $g_i(a,b)$ for the oriented gain on label $i$. The registered parameter moves from the stressed value $a_0$ to the restored value $a_1$. We repeat that comparison after changing a second parameter from $b_0$ to $b_1$. For each label we calculate
+
+$$
+I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
+$$ {#eq:twofactors}
+
+The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid. In a sequential simulation the same random stream can yield a different event sequence after the first parameter change.
+
+## Order cost saved
+
+Does shorter lead time become valuable when demand regimes last longer?
+
+The proposal `deadline_report` competes with `opening_report`. Gain is measured in inventory and report cost per replenishment episode. The two gain columns vary `persistence`.
+
+| Lead | Original 0.78, gain (SE) | Alternate 0.92, gain (SE) |
+| --- | --- | --- |
+| 5 | 0 (0) | 0 (0) |
+| 4 | 0 (0) | 0 (0) |
+| 3 | 0 (0) | -0.58984 (0.75621) |
+| 2 | 0 (0) | 0.50391 (0.71229) |
+
+The original endpoint change was 0 (0). The alternative change was 0.50391 (0.71229). Their paired interaction was **0.50391 (0.71229)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 512 labels, the pair of policy outputs for 512 and the pair of scores for 0. The gain changed for 0 labels. The winning policy switched strictly for 0. A policy output can include a probability even when the terminal action stays the same.
+
+Under stress, shorter lead times move the recorded order time without changing either score. With persistence 0.92, gains at lead times three and two have finite-law expectations of 0.36846 and 1.10531 cost units. The sampled three-period mean has the opposite sign. A noisy estimate can obscure the value of a purchasable report.
+
+## Waste and shortage cost saved
+
+Does one extra inventory slot unlock a different substitution order?
+
+The proposal `substitution_stock` competes with `separate_stock`. Gain is measured in lost-sales and waste cost per shop episode. The two gain columns vary `capacity`.
+
+| Acceptance | Original 7, gain (SE) | Alternate 8, gain (SE) |
+| --- | --- | --- |
+| 0.18 | 0 (0) | 0 (0) |
+| 0.335 | 0 (0) | 0 (0) |
+| 0.49 | 0 (0) | 0 (0) |
+| 0.645 | 0 (0) | 0 (0) |
+| 0.8 | 0 (0) | 0 (0) |
+
+The original endpoint change was 0 (0). The alternative change was 0 (0). Their paired interaction was **0 (0)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 512 labels, the pair of policy outputs for 0 and the pair of scores for 0. The gain changed for 0 labels. The winning policy switched strictly for 0. A policy output can include a probability even when the terminal action stays the same.
+
+Demand realizations respond to acceptance, yet the policies always place the same orders. Enumeration found zero unequal reachable order states in all ten cells. Increasing capacity by one slot alone fails to create a difference under the stressed demand and waste assumptions. A follow-up should vary the waste charge and spike law jointly.
+
+The two cover panels show these gains in their respective units. Bars represent one paired standard error within a cell. A line joins evaluated settings to guide the eye. It does not specify an interpolation law.
+
+## What is recovery worth?
+
+Let $g$ denote mean gain and $r$ the proposed policy’s mean recovery loss minus the baseline’s. A nonnegative weight $t$ converts recovery units into score units. For this hypothetical tradeoff,
+
+$$
+U(t)=g-tr,\qquad
+(\forall t\geq 0,\ U(t)>0)\ \Longleftrightarrow\ (g>0\ \land\ r\leq 0).
+$$ {#eq:recoverysign}
+
+The equivalence in [@eq:recoverysign] follows by testing zero and allowing arbitrarily large weights. Recovery may already contribute to the primary score. The weight measures an additional preference and needs a separate justification before practical use.
+
+## How concentrated is a strict lead?
+
+Orient individual contributions $x_i$ toward the leading arm. For any threshold $z\geq 0$, removing a set $D$ of at most $k$ labels discards a total bounded by
+
+$$
+\sum_{i\in D} x_i\ \leq\ kz+\sum_i\max(0,x_i-z).
+$$ {#eq:omitpairs}
+
+Each term is at most its capped part plus the positive excess. Sorting contributions from largest to smallest attains the worst removal. We report the smallest prefix that can erase the lead while retaining at least one label. A zero denotes an initial tie. If every pair favors one policy, no such prefix exists. The bound in [@eq:omitpairs] holds regardless of the probability that a particular pair goes missing.
+
+| Setting | Study I omissions | Study II omissions |
+|:---|---:|---:|
+| Mechanism | 19 | 179 |
+| Stress | 0 | 0 |
+| Restored | 0 | 0 |
+
+In the mechanism setting the order policy’s advantage can disappear after removing 19 selected episodes. The substitution policy’s advantage requires 179 omissions to erase. Under stress and after restoration both studies tie on the mean cost and recovery contrasts. Those ties alone do not identify how the underlying actions differed.
+
+The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
+
+## Locating the point where information loses value
+
+In a two-level supply chain, serial dependence in demand can make sharing a demand history particularly valuable [@lee2000sharing]. In the present deadline model even an informative forecast may arrive too late to affect an admissible order. The stressed timing comparison returned equal scores and equal recorded outputs throughout. The substitution comparison did the same after acceptance increased. These observations narrow the explanation. Neither set of ties requires different orders whose costs happened to cancel.
+
+The first comparison also illustrates why the frequency of winning matters alongside the mean. In the mechanism setting the proposed policy lost more often than it won, yet its mean saving was positive and smaller than its standard error. A few expensive shortages could dominate many small report charges. A cost decomposition by order deadline, fee and shortage would test this explanation directly.
+
+For a field study, reserve later store-weeks and reconstruct which replenishments could still reach the shelf at every report time. For the substitution question, index eligible alternatives by remaining shelf life and record declined offers as well as accepted ones. A sale of a substitute cannot reveal the requests that were lost. Separate the effect of having a feasible alternative from willingness to accept it [@bassok1999inventory]. In a prospective replay, vary delivery slack at unchanged forecast quality and vary shelf capacity at unchanged acceptance. If actions still coincide when earlier information and spare capacity create genuine choice, the constraint explanation needs revision.

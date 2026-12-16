@@ -4,7 +4,7 @@
 
 Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
 
-**Public research draft.** The manuscript DOI `10.5281/zenodo.25247896` is reserved. The identifier may remain inactive until publication on Zenodo. Cite the software revision separately using [CITATION.cff](CITATION.cff).
+**Preprint** · [DOI 10.5281/zenodo.25247896](https://doi.org/10.5281/zenodo.25247896) · [Source release v2026.12.16](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/tree/v2026.12.16) · [Exploratory analysis](exploratory/) · [Offline HTML](paper/gnn-domain-supply-chains.html)
 
 ## Report timing against the replenishment clock
 

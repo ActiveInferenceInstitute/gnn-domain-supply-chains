@@ -1,0 +1,446 @@
+{
+  "arms": [
+    "separate_stock",
+    "substitution_stock"
+  ],
+  "cells": [
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "2ca6c3be3465959ed97216427e6ffc69d90c57625172ffb9970583d29572028d",
+      "value": 0.18,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "9cfe8525dde6005507cdc0d7226614a53566c520e44450977990373404cc32aa",
+      "value": 0.335,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 389,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 389
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "553a0f84a46a0ff1ba95152fd6d6600e8e541d229d81a5befd2c9ec5b017c7e6",
+      "value": 0.49,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 484,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 484
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "df7c4ed1d022a90d665a2b5fc5a6cde72d7cc76ef986442f07ab95e09b45d7cf",
+      "value": 0.645,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 509,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 509
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 7,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "17f94659452e722796612ba41dad4a6cc17cea39f66e43db786efa47a23bd3c8",
+      "value": 0.8,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 512,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      },
+      "context": 8,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "2ca6c3be3465959ed97216427e6ffc69d90c57625172ffb9970583d29572028d",
+      "value": 0.18,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      },
+      "context": 8,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "9cfe8525dde6005507cdc0d7226614a53566c520e44450977990373404cc32aa",
+      "value": 0.335,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 389,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 389
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      },
+      "context": 8,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "553a0f84a46a0ff1ba95152fd6d6600e8e541d229d81a5befd2c9ec5b017c7e6",
+      "value": 0.49,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 484,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 484
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      },
+      "context": 8,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "df7c4ed1d022a90d665a2b5fc5a6cde72d7cc76ef986442f07ab95e09b45d7cf",
+      "value": 0.645,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 509,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 509
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      },
+      "context": 8,
+      "decisive": 0,
+      "finite_support": {
+        "law": "reachable_order_pairs",
+        "unequal_states": 0
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "17f94659452e722796612ba41dad4a6cc17cea39f66e43db786efa47a23bd3c8",
+      "value": 0.8,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 512,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "contexts": [
+    7,
+    8
+  ],
+  "direction": "min",
+  "exploratory": true,
+  "factor": "acceptance",
+  "interaction": [
+    0.0,
+    0.0
+  ],
+  "labels": "6f55cdac075e8182d23b1f86d3e2b27a13e3462a66d71b66a6779343f54584a0",
+  "levels": [
+    0.18,
+    0.335,
+    0.49,
+    0.645,
+    0.8
+  ],
+  "n": 512,
+  "nuisance": "capacity",
+  "protocol": "915a94b882a1c8fc74009a07a36a5f2fd1dacbb3c7c44d98d700c75d33884aea",
+  "question": "Does one extra inventory slot unlock a different substitution order?",
+  "registration": "13619cf92b11042439da862f84ee8a174b370926",
+  "schema": "gnn-exploratory-sensitivity/v1",
+  "smoke": false,
+  "study": "05.second",
+  "unit": "lost-sales and waste cost per shop episode"
+}
