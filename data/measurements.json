@@ -9,6 +9,12 @@
     3.14,
     3.15
   ],
+  "design_counts": [
+    512,
+    10240,
+    20480,
+    40
+  ],
   "extension_summary": {
     "last_read_margin_exponent": -14,
     "mean_factory_variance_ratio": {
@@ -18649,6 +18655,95 @@
       },
       "sha256": "a78188ab74cb0c9fcec16f8b2cac1620579e195092bde623a0ade823a583f2d7"
     },
+    "studies/primary/protocol.json": {
+      "data": {
+        "baseline": "opening_report",
+        "direction": "min",
+        "inputs": {
+          "docs/registration.md": "eded8cb5d342bc2216cb194e83177a8a65ee3d59817a6687ca8744d4ccdff281",
+          "methods.lock.json": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+          "round.lock.json": "efc86d61663aa761bab40800c9e85e0d631dd2dd2643f7fc65b8b55f6c68d700",
+          "run.sh": "f65f2f467eb80191e61119d848cf46c80f06f31734f65ed7b1e7b6652c45a592",
+          "scripts/generative.py": "78bc1851a959fcb692c3c0ffb7b88362aa772a1d2e99d2b94c1115f468c732f8",
+          "src/gnn_supply_chains/__init__.py": "176d518557855c295d93b33fab28b3708606d5a00fd5d75c5203344ea2361b60",
+          "src/gnn_supply_chains/binding.py": "d4d86255ec0960c5e7bc5fea9fda55f02651d420692adc9b8f77d320c120b02c",
+          "src/gnn_supply_chains/orders.py": "97f66e2c92da9ed19400a767eafef06962249dcd8b3f3104538dc7935bd38fa3",
+          "src/gnn_supply_chains/pipeline.py": "ba267710ce3dd7ab24444e81a9abeefb8a45c478526fbb2611fbf0aead4c266d",
+          "src/gnn_supply_chains/policies.py": "982a99da7c001cca9d55da874a159cbef2cfc7bf54da95da8983e2efd492816b",
+          "src/gnn_supply_chains/simulation.py": "60a55b398fcf315fb56ad612c3736122a2cd76144de4a85aedd2e6583ff39659",
+          "studies/primary/binding.json": "b2e23b41279146c5f24400702e7f46a0aeddcb1f8e5eaeb1fac33f77b9a21e69",
+          "studies/primary/channel.py": "3d3a4b1a6896426ff8caa60fcd96ddca877952febd90c5f1199427860a358967",
+          "studies/primary/design.json": "6f28a9a5ad1c3019f5fde34f0258ad03291127cadaf26fc7150c87e19c2fb956",
+          "studies/primary/intervention.json": "2fa5612dd7bb3522bf44f1223b29acebbfa7b0aeb04b5b3688c3781b8285293c",
+          "studies/primary/jax_policy.py": "e3a2ca14ca17ecb4f04b8079b20a5748e9e0c204123ae965faf42a0e1e36fdb2",
+          "studies/primary/validation.py": "44d338177ef793a402a459ba2aef7bd9581daf2b94165d472ae91548654500a3"
+        },
+        "intervention": {
+          "factor": "lead",
+          "question": "Is replenishment lead time alone sufficient to reopen the ordering decision?",
+          "restored": 2,
+          "stress": 5
+        },
+        "n": 512,
+        "plan": "f00319cf5d501bdeeee89e83c4277c7fafe9ee6abdfc8e8ea405281ef7adc859",
+        "proposal": "deadline_report",
+        "question": "Does buying a report at the latest actionable snapshot reduce stock imbalance?",
+        "recovery": "Absolute unit mismatch at the service deadline.",
+        "scenarios": [
+          "mechanism",
+          "stress",
+          "restored"
+        ],
+        "schema": "gnn-preregistration/v2",
+        "study": "05.primary",
+        "unit": "inventory and report cost per replenishment episode"
+      },
+      "sha256": "e516588a3003fd27361ad0f9cb59c03b0333898b2a5b5b980a50ce4f0f3ea77b"
+    },
+    "studies/second/protocol.json": {
+      "data": {
+        "baseline": "separate_stock",
+        "direction": "min",
+        "inputs": {
+          "docs/registration.md": "eded8cb5d342bc2216cb194e83177a8a65ee3d59817a6687ca8744d4ccdff281",
+          "methods.lock.json": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+          "round.lock.json": "efc86d61663aa761bab40800c9e85e0d631dd2dd2643f7fc65b8b55f6c68d700",
+          "run.sh": "f65f2f467eb80191e61119d848cf46c80f06f31734f65ed7b1e7b6652c45a592",
+          "scripts/generative.py": "78bc1851a959fcb692c3c0ffb7b88362aa772a1d2e99d2b94c1115f468c732f8",
+          "src/gnn_supply_chains/__init__.py": "176d518557855c295d93b33fab28b3708606d5a00fd5d75c5203344ea2361b60",
+          "src/gnn_supply_chains/binding.py": "d4d86255ec0960c5e7bc5fea9fda55f02651d420692adc9b8f77d320c120b02c",
+          "src/gnn_supply_chains/orders.py": "97f66e2c92da9ed19400a767eafef06962249dcd8b3f3104538dc7935bd38fa3",
+          "src/gnn_supply_chains/pipeline.py": "ba267710ce3dd7ab24444e81a9abeefb8a45c478526fbb2611fbf0aead4c266d",
+          "src/gnn_supply_chains/policies.py": "982a99da7c001cca9d55da874a159cbef2cfc7bf54da95da8983e2efd492816b",
+          "src/gnn_supply_chains/simulation.py": "60a55b398fcf315fb56ad612c3736122a2cd76144de4a85aedd2e6583ff39659",
+          "studies/second/binding.json": "7095ade164619798f9037b34b31432554c5b5344ba93acf5303924f3837cab3e",
+          "studies/second/design.json": "630ce2f432ba69cbe27bfb4e27500590ed8b6d2499c7664701f029f4dfe853a6",
+          "studies/second/intervention.json": "54745efba18e97f504f9573f13b45f2302813b2b6c83d696d52d9aff06fcfb5b",
+          "studies/second/jax_policy.py": "84a520f6fe1c3b8436f440536a5d7016a5972d101217a5dd0d031acb6e81c140",
+          "studies/second/validation.py": "fe5fc40d446ae3b6c88d7de1f3e18adbd5a413cf929583fc662d95e9ac460cc2"
+        },
+        "intervention": {
+          "factor": "acceptance",
+          "question": "Does higher substitution acceptance restore the tradeoff between shortages and disposal?",
+          "restored": 0.8,
+          "stress": 0.18
+        },
+        "n": 512,
+        "plan": "f2fe663e623f8fb25798989975f507f19e7b1f84dd8a2009758b396f665970a6",
+        "proposal": "substitution_stock",
+        "question": "Can stocking a flexible substitute reduce lost sales without increasing expiry costs?",
+        "recovery": "Units left unserved after actual substitution.",
+        "scenarios": [
+          "mechanism",
+          "stress",
+          "restored"
+        ],
+        "schema": "gnn-preregistration/v2",
+        "study": "05.second",
+        "unit": "lost-sales and waste cost per shop episode"
+      },
+      "sha256": "915a94b882a1c8fc74009a07a36a5f2fd1dacbb3c7c44d98d700c75d33884aea"
+    },
     "tests/expected.json": {
       "data": {
         "case": "05-supply-chains",
@@ -19155,6 +19250,380 @@
       -13.9,
       1.556
     ]
+  },
+  "prospective_tables": {
+    "primary": [
+      -0.6992,
+      0.7481,
+      0.0,
+      0.0,
+      0.6992,
+      0.7481,
+      -1.699,
+      0.3068,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "second": [
+      -10.9,
+      0.849,
+      0.0,
+      0.0,
+      10.9,
+      0.849,
+      -3.453,
+      0.1792,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "public_round": {
+    "studies": {
+      "primary": {
+        "labels": "b3ba7fcff6831befbff0b31cd6d26f7b2efffc9be8681089f4b19f5c1f2a3c38",
+        "phases": {
+          "mechanism": {
+            "changed": 512,
+            "changed_ties": 0,
+            "gain": [
+              0.69921875,
+              0.7480958779082687
+            ],
+            "losses": 338,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  174.5,
+                  338.5
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  512.5,
+                  0.5
+                ],
+                "predictive": [
+                  0.3398244094099229,
+                  0.0009746588693957392,
+                  0.6592009317206814
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  175.0,
+                  339.0
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  513.0,
+                  1.0
+                ],
+                "predictive": [
+                  0.33980453905433844,
+                  0.0019455252918288979,
+                  0.6582499356538327
+                ]
+              }
+            },
+            "recovery": [
+              -1.69921875,
+              0.306770368487081
+            ],
+            "ties": 0,
+            "wins": 174
+          },
+          "restored": {
+            "changed": 0,
+            "changed_ties": 0,
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "losses": 0,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  0.5,
+                  0.5
+                ],
+                "conditional_identified": false,
+                "decisive": [
+                  0.5,
+                  512.5
+                ],
+                "predictive": [
+                  0.0004873294346978557,
+                  0.9990253411306043,
+                  0.0004873294346978557
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  1.0,
+                  1.0
+                ],
+                "conditional_identified": false,
+                "decisive": [
+                  1.0,
+                  513.0
+                ],
+                "predictive": [
+                  0.0009727626459143968,
+                  0.9980544747081712,
+                  0.0009727626459143968
+                ]
+              }
+            },
+            "recovery": [
+              0.0,
+              0.0
+            ],
+            "ties": 512,
+            "wins": 0
+          },
+          "stress": {
+            "changed": 0,
+            "changed_ties": 0,
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "losses": 0,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  0.5,
+                  0.5
+                ],
+                "conditional_identified": false,
+                "decisive": [
+                  0.5,
+                  512.5
+                ],
+                "predictive": [
+                  0.0004873294346978557,
+                  0.9990253411306043,
+                  0.0004873294346978557
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  1.0,
+                  1.0
+                ],
+                "conditional_identified": false,
+                "decisive": [
+                  1.0,
+                  513.0
+                ],
+                "predictive": [
+                  0.0009727626459143968,
+                  0.9980544747081712,
+                  0.0009727626459143968
+                ]
+              }
+            },
+            "recovery": [
+              0.0,
+              0.0
+            ],
+            "ties": 512,
+            "wins": 0
+          }
+        },
+        "protocol": "e516588a3003fd27361ad0f9cb59c03b0333898b2a5b5b980a50ce4f0f3ea77b",
+        "restoration": [
+          0.0,
+          0.0
+        ],
+        "schema": "gnn-public-pairs/v2",
+        "shift": [
+          -0.69921875,
+          0.7480958779082687
+        ],
+        "study": "05.primary"
+      },
+      "second": {
+        "labels": "6f55cdac075e8182d23b1f86d3e2b27a13e3462a66d71b66a6779343f54584a0",
+        "phases": {
+          "mechanism": {
+            "changed": 512,
+            "changed_ties": 0,
+            "gain": [
+              10.899999999999999,
+              0.8490362687285146
+            ],
+            "losses": 165,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  347.5,
+                  165.5
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  512.5,
+                  0.5
+                ],
+                "predictive": [
+                  0.6767276920913936,
+                  0.0009746588693957392,
+                  0.3222976490392106
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  348.0,
+                  166.0
+                ],
+                "conditional_identified": true,
+                "decisive": [
+                  513.0,
+                  1.0
+                ],
+                "predictive": [
+                  0.6757255976623415,
+                  0.0019455252918288979,
+                  0.3223288770458295
+                ]
+              }
+            },
+            "recovery": [
+              -3.453125,
+              0.17916993177101928
+            ],
+            "ties": 0,
+            "wins": 347
+          },
+          "restored": {
+            "changed": 0,
+            "changed_ties": 0,
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "losses": 0,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  0.5,
+                  0.5
+                ],
+                "conditional_identified": false,
+                "decisive": [
+                  0.5,
+                  512.5
+                ],
+                "predictive": [
+                  0.0004873294346978557,
+                  0.9990253411306043,
+                  0.0004873294346978557
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  1.0,
+                  1.0
+                ],
+                "conditional_identified": false,
+                "decisive": [
+                  1.0,
+                  513.0
+                ],
+                "predictive": [
+                  0.0009727626459143968,
+                  0.9980544747081712,
+                  0.0009727626459143968
+                ]
+              }
+            },
+            "recovery": [
+              0.0,
+              0.0
+            ],
+            "ties": 512,
+            "wins": 0
+          },
+          "stress": {
+            "changed": 0,
+            "changed_ties": 0,
+            "gain": [
+              0.0,
+              0.0
+            ],
+            "losses": 0,
+            "n": 512,
+            "priors": {
+              "0.5": {
+                "conditional": [
+                  0.5,
+                  0.5
+                ],
+                "conditional_identified": false,
+                "decisive": [
+                  0.5,
+                  512.5
+                ],
+                "predictive": [
+                  0.0004873294346978557,
+                  0.9990253411306043,
+                  0.0004873294346978557
+                ]
+              },
+              "1.0": {
+                "conditional": [
+                  1.0,
+                  1.0
+                ],
+                "conditional_identified": false,
+                "decisive": [
+                  1.0,
+                  513.0
+                ],
+                "predictive": [
+                  0.0009727626459143968,
+                  0.9980544747081712,
+                  0.0009727626459143968
+                ]
+              }
+            },
+            "recovery": [
+              0.0,
+              0.0
+            ],
+            "ties": 512,
+            "wins": 0
+          }
+        },
+        "protocol": "915a94b882a1c8fc74009a07a36a5f2fd1dacbb3c7c44d98d700c75d33884aea",
+        "restoration": [
+          0.0,
+          0.0
+        ],
+        "schema": "gnn-public-pairs/v2",
+        "shift": [
+          -10.899999999999999,
+          0.8490362687285146
+        ],
+        "study": "05.second"
+      }
+    }
   },
   "renderer_interpreter": 3.14,
   "report_display": {

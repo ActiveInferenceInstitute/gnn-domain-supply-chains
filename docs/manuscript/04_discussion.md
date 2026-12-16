@@ -130,3 +130,53 @@ A shop trial should measure attempted purchases and accepted substitutions separ
 Stress changed the mean gain by -11.26 (paired SE 0.8818). The complete policy outputs differed in 512 mechanism worlds and 0 stress worlds. The recovery endpoint was units left unserved after actual substitution. Its proposed-minus-comparator contrast was -3.594 under the mechanism and 0 under stress.
 
 Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.0004873 to 0.0009728. Both positive estimates come entirely from smoothing. No stress win or loss was observed.
+
+# Prospective replication and sensitivity
+
+We committed each protocol and the executable scoring rules to the public repository before drawing any labels for this replication. We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value. It shares that label and contributes no extra independent observation.
+
+The primary estimate is the mean gain under stress. A positive gain favors the proposed policy in the study’s own units. Write $g_i(s)$ for the signed gain on label $i$ in setting $s$. If $r$ restores a single factor of the stress setting $s$, the paired sensitivity estimate and its Monte Carlo standard error are
+
+$$
+d_i = g_i(r)-g_i(s), \qquad
+\bar d=\frac{1}{n}\sum_i d_i, \qquad
+\mathrm{SE}(\bar d)=\sqrt{\frac{\sum_i(d_i-\bar d)^2}{n(n-1)}}.
+$$ {#eq:pairedrestore}
+
+The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses below give paired standard errors. A tie means equal utility on one label. The last column counts ties on which the full reference outputs differ, including differences in reported probabilities.
+
+## Report timing against the replenishment clock
+
+Is replenishment lead time alone sufficient to reopen the ordering decision? The diagnostic changes `lead` from 5 to 2. We measure gain in inventory and report cost per replenishment episode.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 0.6992 (0.7481) | 174 | 0 | 338 | 0 |
+| Stress | 0 (0) | 0 | 512 | 0 | 0 |
+| Restored | 0 (0) | 0 | 512 | 0 | 0 |
+
+Stress minus mechanism was −0.6992 (0.7481). Restoration minus stress was 0 (0). The recovery endpoint was absolute unit mismatch at the service deadline. Its stress difference, proposed minus baseline, was 0 (0).
+
+Shortening the lead time left the policy scores tied under stress. The remaining observation lag still limits how late information can be used. Lead time in isolation fails to explain the earlier advantage of waiting.
+
+**Decision boundary.** For equal prior odds, a symmetric report on terminal demand and on-time orders restricted to four or fourteen units, a report costing one unit pays exactly above 64 percent accuracy. This threshold assumes holding and shortage costs of two and three per unit.
+
+## Expiry and substitution in replenishment
+
+Does higher substitution acceptance restore the tradeoff between shortages and disposal? The diagnostic changes `acceptance` from 0.18 to 0.8. We measure gain in lost-sales and waste cost per shop episode.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 10.9 (0.849) | 347 | 0 | 165 | 0 |
+| Stress | 0 (0) | 0 | 512 | 0 | 0 |
+| Restored | 0 (0) | 0 | 512 | 0 | 0 |
+
+Stress minus mechanism was −10.9 (0.849). Restoration minus stress was 0 (0). The recovery endpoint was units left unserved after actual substitution. Its stress difference, proposed minus baseline, was 0 (0).
+
+Raising acceptance alone did not separate the replenishment policies. Capacity, demand and disposal costs remained at their stressed values. This is a useful negative result for explanations based on substitution willingness alone.
+
+**Decision boundary.** At fixed demand, fewer lost requests lower total cost only if the shortage saving net of ordering costs exceeds extra carrying costs and the combined purchase and disposal costs of additional waste, including terminal stock.
+
+## Limits of the comparison
+
+The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.

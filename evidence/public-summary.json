@@ -1,0 +1,336 @@
+{
+  "studies": {
+    "primary": {
+      "labels": "b3ba7fcff6831befbff0b31cd6d26f7b2efffc9be8681089f4b19f5c1f2a3c38",
+      "phases": {
+        "mechanism": {
+          "changed": 512,
+          "changed_ties": 0,
+          "gain": [
+            0.69921875,
+            0.7480958779082687
+          ],
+          "losses": 338,
+          "n": 512,
+          "priors": {
+            "0.5": {
+              "conditional": [
+                174.5,
+                338.5
+              ],
+              "conditional_identified": true,
+              "decisive": [
+                512.5,
+                0.5
+              ],
+              "predictive": [
+                0.3398244094099229,
+                0.0009746588693957392,
+                0.6592009317206814
+              ]
+            },
+            "1.0": {
+              "conditional": [
+                175.0,
+                339.0
+              ],
+              "conditional_identified": true,
+              "decisive": [
+                513.0,
+                1.0
+              ],
+              "predictive": [
+                0.33980453905433844,
+                0.0019455252918288979,
+                0.6582499356538327
+              ]
+            }
+          },
+          "recovery": [
+            -1.69921875,
+            0.306770368487081
+          ],
+          "ties": 0,
+          "wins": 174
+        },
+        "restored": {
+          "changed": 0,
+          "changed_ties": 0,
+          "gain": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "n": 512,
+          "priors": {
+            "0.5": {
+              "conditional": [
+                0.5,
+                0.5
+              ],
+              "conditional_identified": false,
+              "decisive": [
+                0.5,
+                512.5
+              ],
+              "predictive": [
+                0.0004873294346978557,
+                0.9990253411306043,
+                0.0004873294346978557
+              ]
+            },
+            "1.0": {
+              "conditional": [
+                1.0,
+                1.0
+              ],
+              "conditional_identified": false,
+              "decisive": [
+                1.0,
+                513.0
+              ],
+              "predictive": [
+                0.0009727626459143968,
+                0.9980544747081712,
+                0.0009727626459143968
+              ]
+            }
+          },
+          "recovery": [
+            0.0,
+            0.0
+          ],
+          "ties": 512,
+          "wins": 0
+        },
+        "stress": {
+          "changed": 0,
+          "changed_ties": 0,
+          "gain": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "n": 512,
+          "priors": {
+            "0.5": {
+              "conditional": [
+                0.5,
+                0.5
+              ],
+              "conditional_identified": false,
+              "decisive": [
+                0.5,
+                512.5
+              ],
+              "predictive": [
+                0.0004873294346978557,
+                0.9990253411306043,
+                0.0004873294346978557
+              ]
+            },
+            "1.0": {
+              "conditional": [
+                1.0,
+                1.0
+              ],
+              "conditional_identified": false,
+              "decisive": [
+                1.0,
+                513.0
+              ],
+              "predictive": [
+                0.0009727626459143968,
+                0.9980544747081712,
+                0.0009727626459143968
+              ]
+            }
+          },
+          "recovery": [
+            0.0,
+            0.0
+          ],
+          "ties": 512,
+          "wins": 0
+        }
+      },
+      "protocol": "e516588a3003fd27361ad0f9cb59c03b0333898b2a5b5b980a50ce4f0f3ea77b",
+      "restoration": [
+        0.0,
+        0.0
+      ],
+      "schema": "gnn-public-pairs/v2",
+      "shift": [
+        -0.69921875,
+        0.7480958779082687
+      ],
+      "study": "05.primary"
+    },
+    "second": {
+      "labels": "6f55cdac075e8182d23b1f86d3e2b27a13e3462a66d71b66a6779343f54584a0",
+      "phases": {
+        "mechanism": {
+          "changed": 512,
+          "changed_ties": 0,
+          "gain": [
+            10.899999999999999,
+            0.8490362687285146
+          ],
+          "losses": 165,
+          "n": 512,
+          "priors": {
+            "0.5": {
+              "conditional": [
+                347.5,
+                165.5
+              ],
+              "conditional_identified": true,
+              "decisive": [
+                512.5,
+                0.5
+              ],
+              "predictive": [
+                0.6767276920913936,
+                0.0009746588693957392,
+                0.3222976490392106
+              ]
+            },
+            "1.0": {
+              "conditional": [
+                348.0,
+                166.0
+              ],
+              "conditional_identified": true,
+              "decisive": [
+                513.0,
+                1.0
+              ],
+              "predictive": [
+                0.6757255976623415,
+                0.0019455252918288979,
+                0.3223288770458295
+              ]
+            }
+          },
+          "recovery": [
+            -3.453125,
+            0.17916993177101928
+          ],
+          "ties": 0,
+          "wins": 347
+        },
+        "restored": {
+          "changed": 0,
+          "changed_ties": 0,
+          "gain": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "n": 512,
+          "priors": {
+            "0.5": {
+              "conditional": [
+                0.5,
+                0.5
+              ],
+              "conditional_identified": false,
+              "decisive": [
+                0.5,
+                512.5
+              ],
+              "predictive": [
+                0.0004873294346978557,
+                0.9990253411306043,
+                0.0004873294346978557
+              ]
+            },
+            "1.0": {
+              "conditional": [
+                1.0,
+                1.0
+              ],
+              "conditional_identified": false,
+              "decisive": [
+                1.0,
+                513.0
+              ],
+              "predictive": [
+                0.0009727626459143968,
+                0.9980544747081712,
+                0.0009727626459143968
+              ]
+            }
+          },
+          "recovery": [
+            0.0,
+            0.0
+          ],
+          "ties": 512,
+          "wins": 0
+        },
+        "stress": {
+          "changed": 0,
+          "changed_ties": 0,
+          "gain": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "n": 512,
+          "priors": {
+            "0.5": {
+              "conditional": [
+                0.5,
+                0.5
+              ],
+              "conditional_identified": false,
+              "decisive": [
+                0.5,
+                512.5
+              ],
+              "predictive": [
+                0.0004873294346978557,
+                0.9990253411306043,
+                0.0004873294346978557
+              ]
+            },
+            "1.0": {
+              "conditional": [
+                1.0,
+                1.0
+              ],
+              "conditional_identified": false,
+              "decisive": [
+                1.0,
+                513.0
+              ],
+              "predictive": [
+                0.0009727626459143968,
+                0.9980544747081712,
+                0.0009727626459143968
+              ]
+            }
+          },
+          "recovery": [
+            0.0,
+            0.0
+          ],
+          "ties": 512,
+          "wins": 0
+        }
+      },
+      "protocol": "915a94b882a1c8fc74009a07a36a5f2fd1dacbb3c7c44d98d700c75d33884aea",
+      "restoration": [
+        0.0,
+        0.0
+      ],
+      "schema": "gnn-public-pairs/v2",
+      "shift": [
+        -10.899999999999999,
+        0.8490362687285146
+      ],
+      "study": "05.second"
+    }
+  }
+}

@@ -16,14 +16,20 @@ The separate comparison of experiments [@blackwell1953] prices a degraded report
 
 ## Replaying the paired studies
 
-Run `sh run.sh full`, then `sh run.sh inference primary --check` and repeat with `second`. The timing tests check which paid reports can reach the order cutoff. See `evidence/inference.json` for predictive probabilities and paired shifts, `formal/Paired.lean` for the conditional identities, and the companion for JAX and RxInfer checks.
+Run `sh run.sh full`, then `sh run.sh inference primary --sample historical` and repeat with `second`. The timing tests check which paid reports can reach the order cutoff. See `evidence/inference.json` for predictive probabilities and paired shifts, `formal/Paired.lean` for the conditional identities, and the companion for JAX and RxInfer checks.
 
 ## Reproducing the independent comparison
 
-Run the two independent experiments with `sh run.sh validate --all`. Use `sh run.sh study primary --backend jax` for a batched policy replay or `sh run.sh inference second --backend rxinfer` for a fresh factor-graph fit. The study folders contain the protocol and random draw. The two validation ledgers and development diagnostics are stored separately. Mathematical obligations and their assumptions are indexed in `formal/obligations.json`.
+Run the two independent experiments with `sh run.sh validate --all`. Use `sh run.sh study primary --backend jax` for a batched policy replay or `sh run.sh inference second --sample validation --backend rxinfer` for a fresh factor-graph fit. The study folders contain the protocol and random draw. The two validation ledgers and development diagnostics are stored separately. Mathematical obligations and their assumptions are indexed in `formal/obligations.json`.
 
 The additional Lean checks address latest snapshot, inventory partition and waste contrast. The ontology bridge resolves the hidden state, observation and action roles. Outcome denotes the evaluator output in the executable study graph. The ontology bridge leaves that role undeclared.
 
+## Public protocol and evidence
+
+Access the [public repository](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains). The paper uses simulated observations. The original controls, independent validation and prospective replication have different draw records and must be analyzed separately. Results include ties and adverse comparisons. The DOI on the cover is reserved.
+
+The [registration commit](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/tree/13619cf92b11042439da862f84ee8a174b370926) fixes both protocols. Run `sh run.sh round verify --all` to regenerate the public paired ledgers. Select `--sample registered` for posterior inference. A separate JAX replay checks actions against the reference policy. RxInfer fits the decisive and conditional rates for each setting. A conditional rate with no decisive outcomes retains its prior.
+
 ## AI assistance and review status
 
-Daniel Ari Friedman is the proposed author. Codex and Sol assisted with code, analysis, figures and writing. This unpublished draft awaits author and subject review.
+Daniel Ari Friedman is the proposed author. Codex and Sol assisted with code, analysis, figures and writing. This public working draft awaits author and subject review.
