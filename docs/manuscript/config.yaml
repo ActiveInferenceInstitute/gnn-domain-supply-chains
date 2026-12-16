@@ -2,7 +2,7 @@ paper:
   title: The value of demand reports and substitution in inventory control
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Four stages with twelve starting units at each stage
+    alt: Paired mean gains with standard errors for Order cost saved and Waste and shortage cost saved under two alternative settings.
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md
@@ -14,8 +14,8 @@ authors:
   email: daniel@activeinference.institute
   orcid: 0000-0001-6232-9096
 publication:
-  release_status: unreleased
-  doi_status: 10.5281/zenodo.25247896 (reserved)
+  release_status: published
+  doi: 10.5281/zenodo.25247896
 metadata:
   language: en
 manuscript_dir: docs/manuscript

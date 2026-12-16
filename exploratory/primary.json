@@ -1,0 +1,427 @@
+{
+  "arms": [
+    "opening_report",
+    "deadline_report"
+  ],
+  "cells": [
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 0.78,
+      "decisive": 0,
+      "finite_support": {
+        "cost": [
+          10.0,
+          10.0
+        ],
+        "gain": 0.0,
+        "law": "binary_report",
+        "snapshots": [
+          null,
+          null
+        ]
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "5d498e5e67bfe417b595faaec25dcf2f09c885166172cbf884e00d4c57594ede",
+      "value": 5,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 0.78,
+      "decisive": 0,
+      "finite_support": {
+        "cost": [
+          10.0,
+          10.0
+        ],
+        "gain": 0.0,
+        "law": "binary_report",
+        "snapshots": [
+          null,
+          null
+        ]
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "7475378c31c379f07025f68734e822ed3cfab040d0834851563231bbee39c251",
+      "value": 4,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 512,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 0.78,
+      "decisive": 0,
+      "finite_support": {
+        "cost": [
+          10.0,
+          10.0
+        ],
+        "gain": 0.0,
+        "law": "binary_report",
+        "snapshots": [
+          null,
+          null
+        ]
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "fdf1865eef51507280d990b92472011db26c47d3a1fed9614bb2a053430ed6b2",
+      "value": 3,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 512,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": null,
+      "context": 0.78,
+      "decisive": 0,
+      "finite_support": {
+        "cost": [
+          10.0,
+          10.0
+        ],
+        "gain": 0.0,
+        "law": "binary_report",
+        "snapshots": [
+          null,
+          null
+        ]
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "18b3799277796e14a48f91d9d62db1a0e7f4a8f0b538e51200ecfdfea4662262",
+      "value": 2,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 512,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": {
+        "changed": {
+          "gain": 0,
+          "observation": 221,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 331
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      },
+      "context": 0.92,
+      "decisive": 0,
+      "finite_support": {
+        "cost": [
+          10.0,
+          10.0
+        ],
+        "gain": 0.0,
+        "law": "binary_report",
+        "snapshots": [
+          null,
+          null
+        ]
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "47dc2727725042e86e5c7c2930fca142fd3d32a7c399ed0c865d8931a9a4d675",
+      "value": 5,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 0,
+      "between_contexts": {
+        "changed": {
+          "gain": 0,
+          "observation": 265,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 331
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      },
+      "context": 0.92,
+      "decisive": 0,
+      "finite_support": {
+        "cost": [
+          10.0,
+          10.0
+        ],
+        "gain": 0.0,
+        "law": "binary_report",
+        "snapshots": [
+          null,
+          null
+        ]
+      },
+      "gain": [
+        0.0,
+        0.0
+      ],
+      "rows_sha256": "e56817de55523e172c9e1270e4d433afc17bab14f8cc5ca44cf4d3ff15314b58",
+      "value": 4,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 512,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 512,
+          "observation": 289,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 331
+        },
+        "delta": [
+          -0.58984375,
+          0.7562066527507885
+        ]
+      },
+      "context": 0.92,
+      "decisive": 512,
+      "finite_support": {
+        "cost": [
+          10.0,
+          9.6315395328
+        ],
+        "gain": 0.3684604672,
+        "law": "binary_report",
+        "snapshots": [
+          null,
+          2
+        ]
+      },
+      "gain": [
+        -0.58984375,
+        0.7562066527507885
+      ],
+      "rows_sha256": "f79f52e96f62040376451a1ebfdc090239235b69f993c1e4d080c0e46cc39dfe",
+      "value": 3,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          -0.58984375,
+          0.7562066527507885
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 512,
+          "observation": 309,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 331
+        },
+        "delta": [
+          0.50390625,
+          0.7122930962553375
+        ]
+      },
+      "context": 0.92,
+      "decisive": 512,
+      "finite_support": {
+        "cost": [
+          10.0,
+          8.89468992
+        ],
+        "gain": 1.10531008,
+        "law": "binary_report",
+        "snapshots": [
+          null,
+          3
+        ]
+      },
+      "gain": [
+        0.50390625,
+        0.7122930962553375
+      ],
+      "rows_sha256": "5fd06355b7a4df3ceb3a0e1e61d9bd6aa59aa826ff1feed8aeaee0aa9fc9711f",
+      "value": 2,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.50390625,
+          0.7122930962553375
+        ]
+      }
+    }
+  ],
+  "contexts": [
+    0.78,
+    0.92
+  ],
+  "direction": "min",
+  "exploratory": true,
+  "factor": "lead",
+  "interaction": [
+    0.50390625,
+    0.7122930962553375
+  ],
+  "labels": "b3ba7fcff6831befbff0b31cd6d26f7b2efffc9be8681089f4b19f5c1f2a3c38",
+  "levels": [
+    5,
+    4,
+    3,
+    2
+  ],
+  "n": 512,
+  "nuisance": "persistence",
+  "protocol": "e516588a3003fd27361ad0f9cb59c03b0333898b2a5b5b980a50ce4f0f3ea77b",
+  "question": "Does shorter lead time become valuable when demand regimes last longer?",
+  "registration": "13619cf92b11042439da862f84ee8a174b370926",
+  "schema": "gnn-exploratory-sensitivity/v1",
+  "smoke": false,
+  "study": "05.primary",
+  "unit": "inventory and report cost per replenishment episode"
+}

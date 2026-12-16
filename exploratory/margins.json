@@ -1,0 +1,132 @@
+{
+  "primary": {
+    "phases": {
+      "mechanism": {
+        "break_even": null,
+        "deletion": {
+          "count": 19,
+          "excess": "0",
+          "removed": "361",
+          "status": "erasable",
+          "survives": 18,
+          "threshold": "19",
+          "total": "358",
+          "witness_sha256": "8e6327e4f7441bb6a4b1f02b8a900fa089c354aa1b723c54eb02aef5913fdbc3"
+        },
+        "gain": "179/256",
+        "recovery": "-435/256",
+        "recovery_deletion": {
+          "count": 87,
+          "excess": "0",
+          "removed": "870",
+          "status": "erasable",
+          "survives": 86,
+          "threshold": "10",
+          "total": "870",
+          "witness_sha256": "41c349c6f822e4257c33e79da14ab985d0cd8a0026bcd6f4b161201ef7b451ed"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.supply_chains_primary_mechanism"
+      },
+      "restored": {
+        "break_even": null,
+        "deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "gain": "0",
+        "recovery": "0",
+        "recovery_deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "regime": "tie",
+        "theorem": "StudyMargins.supply_chains_primary_restored"
+      },
+      "stress": {
+        "break_even": null,
+        "deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "gain": "0",
+        "recovery": "0",
+        "recovery_deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "regime": "tie",
+        "theorem": "StudyMargins.supply_chains_primary_stress"
+      }
+    },
+    "question": "Does buying a report at the latest actionable snapshot reduce stock imbalance?",
+    "recovery": "Absolute unit mismatch at the service deadline.",
+    "study": "05.primary",
+    "unit": "inventory and report cost per replenishment episode"
+  },
+  "second": {
+    "phases": {
+      "mechanism": {
+        "break_even": null,
+        "deletion": {
+          "count": 179,
+          "excess": "18679383141960899/8796093022208",
+          "removed": "196898783083521635/35184372088832",
+          "status": "erasable",
+          "survives": 178,
+          "threshold": "682576818523341/35184372088832",
+          "total": "392713887506707223/70368744177664",
+          "witness_sha256": "19f9641c104d30e2bbb51380a60642f2c6e3644d7a572e07f4abfdfb59ad3b66"
+        },
+        "gain": "392713887506707223/36028797018963968",
+        "recovery": "-221/64",
+        "recovery_deletion": {
+          "count": 281,
+          "excess": "927",
+          "removed": "1770",
+          "status": "erasable",
+          "survives": 280,
+          "threshold": "3",
+          "total": "1768",
+          "witness_sha256": "1d47c433425ecd8e20477acaefee67caa78c366a5c0d4ecde5078888de60bd49"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.supply_chains_second_mechanism"
+      },
+      "restored": {
+        "break_even": null,
+        "deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "gain": "0",
+        "recovery": "0",
+        "recovery_deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "regime": "tie",
+        "theorem": "StudyMargins.supply_chains_second_restored"
+      },
+      "stress": {
+        "break_even": null,
+        "deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "gain": "0",
+        "recovery": "0",
+        "recovery_deletion": {
+          "count": 0,
+          "status": "tied"
+        },
+        "regime": "tie",
+        "theorem": "StudyMargins.supply_chains_second_stress"
+      }
+    },
+    "question": "Can stocking a flexible substitute reduce lost sales without increasing expiry costs?",
+    "recovery": "Units left unserved after actual substitution.",
+    "study": "05.second",
+    "unit": "lost-sales and waste cost per shop episode"
+  }
+}
