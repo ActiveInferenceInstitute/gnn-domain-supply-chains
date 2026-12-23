@@ -249,9 +249,9 @@ def draw_cover():
     fig.text(
         0.035,
         0.858,
-        "Two linked synthetic paired studies: a report-timing decision against the replenishment clock and a one-day expiry-and-substitution stocking decision",
+        "Two linked synthetic paired studies: a report-timing decision against the replenishment clock and a nine-day expiry-and-substitution shop episode",
         color=MUTED,
-        size=10.2,
+        size=10.4,
     )
 
     # Left column: two mechanism schematics.
@@ -280,10 +280,11 @@ def draw_cover():
     mech_latest = due - mech_lead - lag
     stress_latest = due - stress_lead - stress_lag
     ax1.plot([0.13, 0.93], [0.38, 0.38], color=SLATE, lw=2.4)
-    for week, text in ((0, "0"), (stress_latest, f"{stress_latest}"), (mech_latest, f"{mech_latest}"), (due, f"{due}")):
+    tick_labels = {0: "0", stress_latest: f"{stress_latest}", mech_latest: f"{mech_latest}", due: f"{due}"}
+    for week, text in tick_labels.items():
         x = 0.13 + 0.80 * week / due
         ax1.plot([x, x], [0.325, 0.43], color=SLATE, lw=1.3)
-        ax1.text(x, 0.22, text, ha="center", va="top", fontsize=8.0, color=MUTED)
+        ax1.text(x, 0.22, text, ha="center", va="top", fontsize=8.2, color=MUTED)
     ax1.scatter([0.13], [0.38], s=42, color=SLATE, zorder=3)
     ax1.scatter([0.13 + 0.80 * mech_latest / due], [0.38], s=58, color=TEAL, marker="D", zorder=4)
     ax1.scatter([0.13 + 0.80 * due / due], [0.38], s=58, color=ACCENT, marker="s", zorder=4)
@@ -344,8 +345,8 @@ def draw_cover():
         rect = Rectangle((0.502, y), 0.463, 0.135, transform=fig.transFigure, facecolor=WHITE, edgecolor=RULE, lw=0.8)
         fig.patches.append(rect)
         fig.text(0.518, y + 0.085, big, fontsize=22, weight="bold", color=color, va="center")
-        fig.text(0.518, y + 0.045, caption, fontsize=9.6, weight="bold", color=INK, va="center")
-        fig.text(0.518, y + 0.012, detail, fontsize=8.1, color=MUTED, va="bottom")
+        fig.text(0.518, y + 0.045, caption, fontsize=10.2, weight="bold", color=INK, va="center")
+        fig.text(0.518, y + 0.012, detail, fontsize=8.6, color=MUTED, va="bottom")
 
     tile(
         0.665,
@@ -356,22 +357,22 @@ def draw_cover():
     )
     tile(
         0.515,
-        f"{fmt(val_ii[0], 4)} ± {fmt(val_ii[1], 3)}",
+        f"{fmt(val_ii[0], 4)} ± {val_ii[1]:.3f}",
         "Study II mechanism gain · shop cost units per episode",
-        f"Validation: {vs['second']['phases']['mechanism']['wins']} wins / {vs['second']['phases']['mechanism']['losses']} losses of {n_val} · discarded units +{fmt(waste[0], 3)} (SE {fmt(waste[1], 3)})",
+        f"Validation: {vs['second']['phases']['mechanism']['wins']} wins / {vs['second']['phases']['mechanism']['losses']} losses of {n_val} · discarded units +{fmt(waste[0], 3)} (SE {waste[1]:.3f})",
         color=ACCENT,
     )
     tile(
         0.365,
-        f"{fmt(val_i[0], 4)} ± {fmt(val_i[1], 3)}",
+        f"{fmt(val_i[0], 4)} ± {val_i[1]:.3f}",
         "Study I mechanism gain · inventory + report cost units per episode",
-        f"Validation: {vs['primary']['phases']['mechanism']['wins']} wins / {vs['primary']['phases']['mechanism']['losses']} losses of {n_val} · replication {fmt(pub_i[0], 3)} ± {fmt(pub_i[1], 3)}",
+        f"Validation: {vs['primary']['phases']['mechanism']['wins']} wins / {vs['primary']['phases']['mechanism']['losses']} losses of {n_val} · replication {fmt(pub_i[0], 3)} ± {pub_i[1]:.3f}",
         color=ACCENT,
     )
 
     # Mini paired evidence forest on the lower right.
-    ax3 = fig.add_axes([0.505, 0.115, 0.46, 0.205])
-    ax3.set_xlim(-3.2, 22.5)
+    ax3 = fig.add_axes([0.52, 0.115, 0.445, 0.205])
+    ax3.set_xlim(-3.4, 22.5)
     ax3.set_ylim(0.15, 3.95)
     ax3.axis("off")
     ax3.plot([0, 0], [0.35, 3.45], color=SLATE, lw=0.9, ls="--")
@@ -382,25 +383,25 @@ def draw_cover():
         ("Study I · replication", pub_i, 0.75, TEAL, "D"),
     ]
     for text, gain, ypos, color, marker in rows:
-        ax3.text(-0.25, ypos, text, ha="right", va="center", fontsize=8.0, color=INK)
+        ax3.text(-0.6, ypos, text, ha="right", va="center", fontsize=7.9, color=INK)
         ax3.errorbar(gain[0], ypos, xerr=1.96 * gain[1], fmt=marker, color=color, capsize=2.2, ms=4.8, lw=1.4)
         ax3.text(
             min(21.8, gain[0] + 1.96 * gain[1] + 0.45),
             ypos,
-            f"{fmt(gain[0], 4)} ± {fmt(gain[1], 2)}",
+            f"{fmt(gain[0], 4)} ± {gain[1]:.3f}",
             va="center",
             fontsize=7.9,
             color=color,
         )
-    ax3.text(-3.2, 3.72, "Mechanism gains with 95% paired intervals (0 = tie; units differ by study)", fontsize=8.4, color=INK, weight="bold")
-    ax3.text(-3.2, 0.20, "Stress and restored rows are exact zero ties in both cohorts", fontsize=7.8, color=MUTED)
+    ax3.text(-3.4, 3.72, "Mechanism gains with 95% paired intervals (labels give mean ± SE; units differ by study)", fontsize=8.4, color=INK, weight="bold")
+    ax3.text(-3.4, 0.20, "Stress and restored rows are exact zero ties in both cohorts", fontsize=7.8, color=MUTED)
 
     footer = (
         f"Synthetic paired simulations only; no field validation. Validation: n={n_val} fresh worlds per study and setting. "
-        f"Prospective replication: n={n_pub} shared labels per study. Error bars ±1 SE in tiles and ±1.96 SE in forest. "
+        f"Prospective replication: n={n_pub} shared labels per study. Values are mean ± SE in tiles; forest whiskers span ±1.96 SE. "
         "Units per replenishment or shop episode."
     )
-    fig.text(0.035, 0.078, wrap(footer, 142), fontsize=8.0, color=MUTED, va="top", linespacing=1.35)
+    fig.text(0.035, 0.078, wrap(footer, 142), fontsize=8.2, color=MUTED, va="top", linespacing=1.35)
     fig.text(
         0.035,
         0.020,
@@ -480,7 +481,7 @@ def draw_plate(k: int, data, fill_pair, cost_pair, var_pair, cost_forecast):
     weeks = data["weeks"]
     title = panel["title"]
     extra = {
-        1: f"Belief-only amplification is {fmt(values[1] / values[3], 3)}x lower than the forecast ({fmt(values[3], 5)} vs {fmt(values[1], 5)}); paid reports do not lower it further ({fmt(values[2], 5)}).",
+        1: f"Forecast amplification is {fmt(values[1] / values[3], 3)}x the belief-only value ({fmt(values[1], 5)} vs {fmt(values[3], 5)}); paid reports do not lower it further ({fmt(values[2], 5)}).",
         2: f"Base stock costs {fmt(values[0], 5)} credits; paid reports add {fmt(cost_pair[0], 5)} ± {fmt(cost_pair[1], 3)} credits per path versus belief-only (paired range {fmt(cost_pair[2], 3)} to {fmt(cost_pair[3], 3)}).",
         3: f"Belief policies fill at least 99% of requested units immediately; belief+report minus belief-only = {fmt(fill_pair[0] * 100, 3)} ± {fmt(fill_pair[1] * 100, 3)} percentage points.",
         4: f"Base stock peaks at {fmt(values[0], 5)} items per path versus {fmt(values[3], 5)} for belief-only; value is each path's maximum before averaging.",
@@ -590,12 +591,12 @@ def plate_captions(panels, fill_pair, cost_pair):
     w = panels[0]["weeks"]
     caps = [
         f"Factory order amplification (order variance / demand variance) over {n} matched synthetic paths ({w} scored weeks each; mean ± 1 SE). Belief-only reaches {fmt(v[0][3], 5)} versus {fmt(v[0][1], 5)} under the adaptive forecast and {fmt(v[0][2], 5)} with paid reports; base stock stays at {fmt(v[0][0], 5)}. Whiskers in the figure span 1.96 standard errors.",
-        f"Evaluated inventory costs over {n} matched paths ({w} scored weeks; simulation credits, mean ± 1 SE). Base stock costs {fmt(v[1][0], 5)} with {v[2][0] * 100:.2f}% immediate fill; belief-only costs {fmt(v[1][3], 5)} and belief+report {fmt(v[1][2], 5)}, so buying reports adds {fmt(cost_pair[0], 5)} credits per path (paired range {fmt(cost_pair[2], 3)} to {fmt(cost_pair[3], 3)}).",
-        f"Immediate retailer fill within the request week (share of requested units; {n} matched paths; mean ± 1 SE). Belief-only fills {v[2][3] * 100:.2f}%, belief+report {v[2][2] * 100:.2f}%, the adaptive forecast {v[2][1] * 100:.2f}% and base stock {v[2][0] * 100:.2f}%; the paid-report difference is {fmt(fill_pair[0], 4)} in share units.",
-        f"Peak weekly retailer backlog per path (items; {n} matched paths; mean ± 1 SE). Each path contributes its largest deficit before averaging: base stock {fmt(v[3][0], 5)}, adaptive forecast {fmt(v[3][1], 5)}, belief+report {fmt(v[3][2], 5)} and belief-only {fmt(v[3][3], 5)}; backlog excludes queues elsewhere in the chain.",
+        f"Evaluated inventory costs over {n} matched paths ({w} scored weeks; simulation credits, mean ± 1 SE). Base stock costs {fmt(v[1][0], 5)} with {v[2][0] * 100:.2f}% immediate fill; belief-only costs {fmt(v[1][3], 5)} and belief+report {fmt(v[1][2], 5)}, so buying reports adds {fmt(cost_pair[0], 5)} credits per path (paired range {fmt(cost_pair[2], 3)} to {fmt(cost_pair[3], 3)}). Whiskers span 1.96 standard errors.",
+        f"Immediate retailer fill within the request week (share of requested units; {n} matched paths; mean ± 1 SE). Belief-only fills {v[2][3] * 100:.2f}%, belief+report {v[2][2] * 100:.2f}%, the adaptive forecast {v[2][1] * 100:.2f}% and base stock {v[2][0] * 100:.2f}%; the paid-report difference is {fmt(fill_pair[0], 4)} in share units. Whiskers span 1.96 standard errors.",
+        f"Peak weekly retailer backlog per path (items; {n} matched paths; mean ± 1 SE). Each path contributes its largest deficit before averaging: base stock {fmt(v[3][0], 5)}, adaptive forecast {fmt(v[3][1], 5)}, belief+report {fmt(v[3][2], 5)} and belief-only {fmt(v[3][3], 5)}; backlog excludes queues elsewhere in the chain. Whiskers span 1.96 standard errors.",
     ]
     alts = [
-        f"Horizontal dot plot on a log scale of order variance divided by demand variance for four policies on {n} matched paths: base stock {fmt(v[0][0], 5)}, adaptive forecast {fmt(v[0][1], 5)}, belief plus report {fmt(v[0][2], 5)}, belief only {fmt(v[0][3], 5)}; whiskers show 1.96 standard errors and direct labels give mean and standard error. Belief-only is {fmt(v[0][1] / v[0][3], 3)} times lower than the forecast.",
+        f"Horizontal dot plot on a log scale of order variance divided by demand variance for four policies on {n} matched paths: base stock {fmt(v[0][0], 5)}, adaptive forecast {fmt(v[0][1], 5)}, belief plus report {fmt(v[0][2], 5)}, belief only {fmt(v[0][3], 5)}; whiskers show 1.96 standard errors and direct labels give mean and standard error. The forecast ratio is {fmt(v[0][1] / v[0][3], 3)} times the belief-only ratio.",
         f"Horizontal dot plot of mean simulation credits per path on {n} matched paths: base stock {fmt(v[1][0], 5)} with {v[2][0] * 100:.1f}% immediate fill, adaptive forecast {fmt(v[1][1], 5)}, belief plus report {fmt(v[1][2], 5)}, belief only {fmt(v[1][3], 5)}; whiskers show 1.96 standard errors; paid reports add {fmt(cost_pair[0], 5)} credits per path over belief-only.",
         f"Horizontal dot plot of immediate fill rate (share of requested units) on {n} matched paths: base stock {v[2][0] * 100:.2f}%, adaptive forecast {v[2][1] * 100:.2f}%, belief plus report {v[2][2] * 100:.2f}%, belief only {v[2][3] * 100:.2f}%; whiskers show 1.96 standard errors; the axis covers 70 to 100 percent.",
         f"Horizontal dot plot of peak retailer backlog in items per path on {n} matched paths: base stock {fmt(v[3][0], 5)}, adaptive forecast {fmt(v[3][1], 5)}, belief plus report {fmt(v[3][2], 5)}, belief only {fmt(v[3][3], 5)}; whiskers show 1.96 standard errors.",
@@ -696,13 +697,13 @@ def draw_panel5():
     takeaway_box(
         fig,
         f"Free reports still add {fmt(means[0])} credits per path; mean break-even would require a {fmt(subsidy, 3)}-credit subsidy per report. "
-        f"All {n} paths cost more at price >=1 credit; {data['outputs']['scored_purchases']} scored purchases underlie the revaluation.",
+        f"All {n} paths cost more at price ≥1 credit; {data['outputs']['scored_purchases']} scored purchases underlie the revaluation.",
         y=0.03,
         height=0.11,
         wrap_chars=132,
     )
     caption = (
-        f"The observed periodic reporting schedule costs more on average even at a zero report price ({fmt(means[0])} extra credits per path, SE {fmt(errors[0], 3)}; "
+        f"On {n} matched pilot paths, the observed periodic reporting schedule costs more on average even at a zero report price ({fmt(means[0])} extra credits per path, SE {fmt(errors[0], 3)}; "
         f"{scenarios[0]['more_costly_paths']} of {n} paths costlier). Mean extra cost rises from {fmt(means[0])} at price 0 to {fmt(means[-1])} at price 4 credits per report; "
         f"reach zero difference requires a subsidy of {fmt(subsidy, 3)} credits per report. Positive values favor masking."
     )
@@ -801,12 +802,12 @@ def draw_panel6():
     )
     caption = (
         f"Mean report-access minus masked-report cost at fixed target coverage across {n} paired demand paths ({reports:g} reports per path). "
-        + "; ".join(f"{d} wk: {fmt(m, 5)} credits (95% CI {fmt(c[0], 5)} to {fmt(c[1], 5)})" for d, m, c in zip(delays, means, cis))
+        + "; ".join(f"{d} wk: {fmt(m, 5)} extra credits per path (95% CI {fmt(c[0], 5)} to {fmt(c[1], 5)})" for d, m, c in zip(delays, means, cis))
         + ". Positive values favor masking; the right panel gives masked and report-access immediate fill rates."
     )
     alt = (
         f"Two-panel figure over {n} paired demand paths. Left, horizontal intervals of mean report-access minus masked cost: "
-        + ", ".join(f"{d} week delay {fmt(m, 5)} credits (95% CI {fmt(c[0], 5)} to {fmt(c[1], 5)})" for d, m, c in zip(delays, means, cis))
+        + ", ".join(f"{d} week delay {fmt(m, 5)} extra credits per path (95% CI {fmt(c[0], 5)} to {fmt(c[1], 5)})" for d, m, c in zip(delays, means, cis))
         + ". Right, immediate fill rates decline with delay: masked "
         + ", ".join(f"{d} wk {a:.3f}" for d, a in zip(delays, masked))
         + " and report access "
@@ -975,9 +976,9 @@ def draw_design():
                 "Study I: opening vs deadline",
                 "Study II: separate vs substitute",
                 f"stress lead {p1['settings']['stress']['lead']}, lag {p1['settings']['stress']['report_lag']}, rho {p1['settings']['stress']['persistence']}",
-                f"stress acceptance {p2['settings']['stress']['acceptance']}, cap {p2['settings']['stress']['capacity']}",
+                f"stress acceptance {p2['settings']['stress']['acceptance']:.2f}, cap {p2['settings']['stress']['capacity']}",
                 f"mechanism lead {p1['parameters']['lead']}, lag {p1['parameters']['report_lag']}, rho {p1['parameters']['persistence']}",
-                f"mechanism acceptance {p2['parameters']['acceptance']}, cap {p2['parameters']['capacity']}",
+                f"mechanism acceptance {p2['parameters']['acceptance']:.2f}, cap {p2['parameters']['capacity']}",
             ],
             ACCENT,
         ),
@@ -1000,7 +1001,7 @@ def draw_design():
                 "shared labels per study",
                 "mechanism / stress / restored",
                 "primary endpoint: stress gain",
-                f"restore lead {proto1['intervention']['stress']}->{proto1['intervention']['restored']}; acceptance {proto2['intervention']['stress']}->{proto2['intervention']['restored']}",
+                f"restore lead {proto1['intervention']['stress']}→{proto1['intervention']['restored']}; acceptance {proto2['intervention']['stress']}→{proto2['intervention']['restored']:.2f}",
                 "preregistered before draw",
             ],
             ACCENT,
@@ -1012,7 +1013,7 @@ def draw_design():
                 "matched labels per cell",
                 f"Study I: {n_cells1} cells (lead x persistence)",
                 f"Study II: {n_cells2} cells (acceptance x capacity)",
-                "single-factor restoration",
+                "paired interaction contrasts",
                 "omission margins; post hoc",
             ],
             PURPLE,
@@ -1154,9 +1155,9 @@ def draw_sensitivity():
             color=MUTED,
         )
 
-    ax1 = fig.add_axes([0.115, 0.315, 0.35, 0.455])
+    ax1 = fig.add_axes([0.115, 0.285, 0.35, 0.485])
     draw_grid(ax1, exp1, "A  Study I: lead x persistence", "persistence", "lead (weeks)")
-    ax2 = fig.add_axes([0.575, 0.315, 0.35, 0.455])
+    ax2 = fig.add_axes([0.575, 0.285, 0.35, 0.485])
     draw_grid(ax2, exp2, "B  Study II: acceptance x capacity", "capacity", "acceptance")
     i1, i2 = exp1["interaction"], exp2["interaction"]
     summary = (
@@ -1170,13 +1171,13 @@ def draw_sensitivity():
     nonzero1 = [c for c in exp1["cells"] if c["gain"][0] != 0]
     caption = (
         f"Exploratory two-factor sensitivity grids over {exp1['n']} matched labels per cell. "
-        f"Study I (lead x persistence, {len(exp1['cells'])} cells): "
+        f"Study I (lead x persistence, {len(exp1['cells'])} cells; inventory and report cost units per replenishment episode): "
         + "; ".join(
             f"lead {c['value']:g}, persistence {c['context']:g}: gain {fmt(c['gain'][0], 3)} (SE {fmt(c['gain'][1], 3)}), outputs differ in {c['within_context']['changed']['output']}/{exp1['n']}"
             for c in nonzero1
         )
         + f"; interaction {fmt(i1[0], 3)} (SE {fmt(i1[1], 3)}). "
-        f"Study II (acceptance x capacity, {len(exp2['cells'])} cells): all cells tie on score with zero output differences; interaction {fmt(i2[0], 3)} (SE {fmt(i2[1], 3)})."
+        f"Study II (acceptance x capacity, {len(exp2['cells'])} cells; lost-sales and waste cost units per shop episode): all cells tie on score with zero output differences; interaction {fmt(i2[0], 3)} (SE {fmt(i2[1], 3)})."
     )
     alt = (
         f"Two annotated heatmap grids with direct text labels and hatching for ties. Grid A, Study I lead by persistence over {exp1['n']} labels per cell: "
@@ -1185,7 +1186,8 @@ def draw_sensitivity():
             for c in exp1["cells"]
         )
         + f". Grid B, Study II acceptance by capacity: all {len(exp2['cells'])} cells show gain 0 (exact tie) with 0 output differences and observation changes up to 512. "
-        f"Study I interaction {fmt(i1[0], 3)} (SE {fmt(i1[1], 3)}); Study II interaction {fmt(i2[0], 3)}."
+        f"Study I interaction {fmt(i1[0], 3)} (SE {fmt(i1[1], 3)}); Study II interaction {fmt(i2[0], 3)}. "
+        "Study I gains are inventory and report cost units per replenishment episode; Study II gains are lost-sales and waste cost units per shop episode."
     )
     save_figure(fig, "sensitivity.png", width, height)
     return caption, alt
@@ -1211,11 +1213,10 @@ def draw_paired():
 
     def original_gain(key, phase):
         summary = original[key]["phases"][phase]["summary"]
-        direction = -1 if key in ("primary", "second") else 1
         # Both linked studies minimize cost, so oriented gain = baseline - proposal = -delta.
         gain = -summary["delta"]
         se = summary["se"]
-        wins = summary.get("favorable", 0) if phase != "development" else summary.get("favorable", 0)
+        wins = summary.get("favorable", 0)
         losses = summary.get("adverse", 0)
         ties = summary.get("ties", 0)
         n = summary.get("n", 0) or original[key]["phases"][phase].get("n") or len(original[key]["phases"][phase]["rows"])
@@ -1365,7 +1366,7 @@ def draw_paired():
                     lw=1.8,
                     zorder=3,
                 )
-                text = f"{fmt(gain, 3)} ± {fmt(se, 3)}  ({wins} wins / {losses} losses)"
+                text = f"{fmt(gain, 3)} ± {se:.3f}  ({wins} wins / {losses} losses)"
                 xtext = gain + 1.96 * se + 0.35 if gain >= 0 else gain - 1.96 * se - 0.35
                 ha = "left" if gain >= 0 else "right"
                 ax.text(xtext, yi, text, va="center", ha=ha, fontsize=8.6, color=color)
@@ -1419,15 +1420,15 @@ def draw_paired():
     )
     vals = {r[0]: r for r in rows}
     caption = (
-        "Oriented paired mean gains across original historical pairs (128 worlds per setting), independent validation (512 fresh worlds per setting) and prospective replication (512 shared labels per study). "
+        "Oriented paired mean gains across original historical mechanism and stress pairs (128 worlds per setting), independent validation (512 fresh worlds per setting) and prospective replication (512 shared labels per study). "
         f"Study I mechanism gains are {fmt(vals['Original · mechanism'][1][0], 3)} (original), {fmt(vals['Validation · mechanism'][1][0], 3)} (validation) and {fmt(vals['Registered · mechanism'][1][0], 3)} (registered); "
         f"Study II mechanism gains are {fmt(vals['Original · mechanism'][2][0], 3)}, {fmt(vals['Validation · mechanism'][2][0], 3)} and {fmt(vals['Registered · mechanism'][2][0], 3)}. "
         "Stress and restored rows are exact zero ties; positive values favor the proposed policy and panels use different units."
     )
     alt = (
         "Two stacked forest plots with rows for original mechanism, original stress, validation mechanism, validation stress, registered mechanism, registered stress and registered restored. "
-        f"Study I gains: original mechanism {fmt(vals['Original · mechanism'][1][0], 3)} (SE {fmt(vals['Original · mechanism'][1][1], 3)}), validation mechanism {fmt(vals['Validation · mechanism'][1][0], 3)} (SE {fmt(vals['Validation · mechanism'][1][1], 3)}), registered mechanism {fmt(vals['Registered · mechanism'][1][0], 3)} (SE {fmt(vals['Registered · mechanism'][1][1], 3)}), all stress and restored rows 0 with 512 ties where applicable. "
-        f"Study II gains: original mechanism {fmt(vals['Original · mechanism'][2][0], 3)} (SE {fmt(vals['Original · mechanism'][2][1], 3)}), validation mechanism {fmt(vals['Validation · mechanism'][2][0], 3)} (SE {fmt(vals['Validation · mechanism'][2][1], 3)}), registered mechanism {fmt(vals['Registered · mechanism'][2][0], 3)} (SE {fmt(vals['Registered · mechanism'][2][1], 3)}), stress and restored rows 0. Whiskers show 1.96 paired standard errors."
+        f"Study I gains: original mechanism {fmt(vals['Original · mechanism'][1][0], 3)} (SE {vals['Original · mechanism'][1][1]:.3f}), validation mechanism {fmt(vals['Validation · mechanism'][1][0], 3)} (SE {vals['Validation · mechanism'][1][1]:.3f}), registered mechanism {fmt(vals['Registered · mechanism'][1][0], 3)} (SE {vals['Registered · mechanism'][1][1]:.3f}), all stress and restored rows 0 with 512 ties where applicable. "
+        f"Study II gains: original mechanism {fmt(vals['Original · mechanism'][2][0], 3)} (SE {vals['Original · mechanism'][2][1]:.3f}), validation mechanism {fmt(vals['Validation · mechanism'][2][0], 3)} (SE {vals['Validation · mechanism'][2][1]:.3f}), registered mechanism {fmt(vals['Registered · mechanism'][2][0], 3)} (SE {vals['Registered · mechanism'][2][1]:.3f}), stress and restored rows 0. Whiskers show 1.96 paired standard errors."
     )
     save_figure(fig, "paired.png", width, height)
     return caption, alt
@@ -1509,10 +1510,10 @@ def main():
         "fig:panel3",
         "fig:panel4",
         "fig:design",
+        "fig:paired",
+        "fig:panel7",
         "fig:panel5",
         "fig:panel6",
-        "fig:panel7",
-        "fig:paired",
         "fig:sensitivity",
     ]
     by_label = {row["label"]: row for row in registry}

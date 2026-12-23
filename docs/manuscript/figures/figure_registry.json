@@ -6,13 +6,13 @@
       "caption": "Factory order amplification (order variance / demand variance) over 10 matched synthetic paths (48 scored weeks each; mean ± 1 SE). Belief-only reaches 21.259 versus 95.556 under the adaptive forecast and 22.803 with paid reports; base stock stays at 1.3816. Whiskers in the figure span 1.96 standard errors.",
       "label": "fig:panel1",
       "metadata": {
-        "alt_text": "Horizontal dot plot on a log scale of order variance divided by demand variance for four policies on 10 matched paths: base stock 1.3816, adaptive forecast 95.556, belief plus report 22.803, belief only 21.259; whiskers show 1.96 standard errors and direct labels give mean and standard error. Belief-only is 4.49 times lower than the forecast."
+        "alt_text": "Horizontal dot plot on a log scale of order variance divided by demand variance for four policies on 10 matched paths: base stock 1.3816, adaptive forecast 95.556, belief plus report 22.803, belief only 21.259; whiskers show 1.96 standard errors and direct labels give mean and standard error. The forecast ratio is 4.49 times the belief-only ratio."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-2.png",
-      "caption": "Evaluated inventory costs over 10 matched paths (48 scored weeks; simulation credits, mean ± 1 SE). Base stock costs 1011 with 78.44% immediate fill; belief-only costs 4673.3 and belief+report 4886.8, so buying reports adds 213.5 credits per path (paired range 48 to 299).",
+      "caption": "Evaluated inventory costs over 10 matched paths (48 scored weeks; simulation credits, mean ± 1 SE). Base stock costs 1011 with 78.44% immediate fill; belief-only costs 4673.3 and belief+report 4886.8, so buying reports adds 213.5 credits per path (paired range 48 to 299). Whiskers span 1.96 standard errors.",
       "label": "fig:panel2",
       "metadata": {
         "alt_text": "Horizontal dot plot of mean simulation credits per path on 10 matched paths: base stock 1011 with 78.4% immediate fill, adaptive forecast 6484.7, belief plus report 4886.8, belief only 4673.3; whiskers show 1.96 standard errors; paid reports add 213.5 credits per path over belief-only."
@@ -21,7 +21,7 @@
     },
     {
       "filename": "panel-3.png",
-      "caption": "Immediate retailer fill within the request week (share of requested units; 10 matched paths; mean ± 1 SE). Belief-only fills 99.33%, belief+report 99.17%, the adaptive forecast 98.23% and base stock 78.44%; the paid-report difference is -0.001596 in share units.",
+      "caption": "Immediate retailer fill within the request week (share of requested units; 10 matched paths; mean ± 1 SE). Belief-only fills 99.33%, belief+report 99.17%, the adaptive forecast 98.23% and base stock 78.44%; the paid-report difference is -0.001596 in share units. Whiskers span 1.96 standard errors.",
       "label": "fig:panel3",
       "metadata": {
         "alt_text": "Horizontal dot plot of immediate fill rate (share of requested units) on 10 matched paths: base stock 78.44%, adaptive forecast 98.23%, belief plus report 99.17%, belief only 99.33%; whiskers show 1.96 standard errors; the axis covers 70 to 100 percent."
@@ -30,7 +30,7 @@
     },
     {
       "filename": "panel-4.png",
-      "caption": "Peak weekly retailer backlog per path (items; 10 matched paths; mean ± 1 SE). Each path contributes its largest deficit before averaging: base stock 5, adaptive forecast 2.7, belief+report 1.4 and belief-only 1.2; backlog excludes queues elsewhere in the chain.",
+      "caption": "Peak weekly retailer backlog per path (items; 10 matched paths; mean ± 1 SE). Each path contributes its largest deficit before averaging: base stock 5, adaptive forecast 2.7, belief+report 1.4 and belief-only 1.2; backlog excludes queues elsewhere in the chain. Whiskers span 1.96 standard errors.",
       "label": "fig:panel4",
       "metadata": {
         "alt_text": "Horizontal dot plot of peak retailer backlog in items per path on 10 matched paths: base stock 5, adaptive forecast 2.7, belief plus report 1.4, belief only 1.2; whiskers show 1.96 standard errors."
@@ -47,20 +47,11 @@
       "generated_by": "scripts/illustrate.py"
     },
     {
-      "filename": "panel-5.png",
-      "caption": "The observed periodic reporting schedule costs more on average even at a zero report price (147.5 extra credits per path, SE 25.1; 9 of 10 paths costlier). Mean extra cost rises from 147.5 at price 0 to 279.5 at price 4 credits per report; reach zero difference requires a subsidy of 4.47 credits per report. Positive values favor masking.",
-      "label": "fig:panel5",
+      "filename": "paired.png",
+      "caption": "Oriented paired mean gains across original historical mechanism and stress pairs (128 worlds per setting), independent validation (512 fresh worlds per setting) and prospective replication (512 shared labels per study). Study I mechanism gains are 1.19 (original), 1.79 (validation) and 0.699 (registered); Study II mechanism gains are 13.9, 11.3 and 10.9. Stress and restored rows are exact zero ties; positive values favor the proposed policy and panels use different units.",
+      "label": "fig:paired",
       "metadata": {
-        "alt_text": "Paired line and bar figure over 10 matched paths. Left, mean extra credits per path with standard errors for report prices 0: 147.5, 0.5: 164, 1: 180.5, 2: 213.5, 4: 279.5. Right, number of paths where reports cost more versus less at each price. Break-even subsidy is 4.47 credits per report."
-      },
-      "generated_by": "scripts/illustrate.py"
-    },
-    {
-      "filename": "panel-6.png",
-      "caption": "Mean report-access minus masked-report cost at fixed target coverage across 32 paired demand paths (33 reports per path). 1 wk: 171.53 credits (95% CI 163.59 to 178.5); 2 wk: 218.03 credits (95% CI 197.16 to 237.91); 3 wk: 242.06 credits (95% CI 199 to 284.19); 4 wk: 231.66 credits (95% CI 175 to 290.38). Positive values favor masking; the right panel gives masked and report-access immediate fill rates.",
-      "label": "fig:panel6",
-      "metadata": {
-        "alt_text": "Two-panel figure over 32 paired demand paths. Left, horizontal intervals of mean report-access minus masked cost: 1 week delay 171.53 credits (95% CI 163.59 to 178.5), 2 week delay 218.03 credits (95% CI 197.16 to 237.91), 3 week delay 242.06 credits (95% CI 199 to 284.19), 4 week delay 231.66 credits (95% CI 175 to 290.38). Right, immediate fill rates decline with delay: masked 1 wk 1.000, 2 wk 0.996, 3 wk 0.686, 4 wk 0.538 and report access 1 wk 1.000, 2 wk 0.994, 3 wk 0.691, 4 wk 0.537."
+        "alt_text": "Two stacked forest plots with rows for original mechanism, original stress, validation mechanism, validation stress, registered mechanism, registered stress and registered restored. Study I gains: original mechanism 1.19 (SE 1.467), validation mechanism 1.79 (SE 0.700), registered mechanism 0.699 (SE 0.748), all stress and restored rows 0 with 512 ties where applicable. Study II gains: original mechanism 13.9 (SE 1.568), validation mechanism 11.3 (SE 0.882), registered mechanism 10.9 (SE 0.849), stress and restored rows 0. Whiskers show 1.96 paired standard errors."
       },
       "generated_by": "scripts/illustrate.py"
     },
@@ -74,20 +65,29 @@
       "generated_by": "scripts/illustrate.py"
     },
     {
-      "filename": "paired.png",
-      "caption": "Oriented paired mean gains across original historical pairs (128 worlds per setting), independent validation (512 fresh worlds per setting) and prospective replication (512 shared labels per study). Study I mechanism gains are 1.19 (original), 1.79 (validation) and 0.699 (registered); Study II mechanism gains are 13.9, 11.3 and 10.9. Stress and restored rows are exact zero ties; positive values favor the proposed policy and panels use different units.",
-      "label": "fig:paired",
+      "filename": "panel-5.png",
+      "caption": "On 10 matched pilot paths, the observed periodic reporting schedule costs more on average even at a zero report price (147.5 extra credits per path, SE 25.1; 9 of 10 paths costlier). Mean extra cost rises from 147.5 at price 0 to 279.5 at price 4 credits per report; reach zero difference requires a subsidy of 4.47 credits per report. Positive values favor masking.",
+      "label": "fig:panel5",
       "metadata": {
-        "alt_text": "Two stacked forest plots with rows for original mechanism, original stress, validation mechanism, validation stress, registered mechanism, registered stress and registered restored. Study I gains: original mechanism 1.19 (SE 1.47), validation mechanism 1.79 (SE 0.7), registered mechanism 0.699 (SE 0.748), all stress and restored rows 0 with 512 ties where applicable. Study II gains: original mechanism 13.9 (SE 1.57), validation mechanism 11.3 (SE 0.882), registered mechanism 10.9 (SE 0.849), stress and restored rows 0. Whiskers show 1.96 paired standard errors."
+        "alt_text": "Paired line and bar figure over 10 matched paths. Left, mean extra credits per path with standard errors for report prices 0: 147.5, 0.5: 164, 1: 180.5, 2: 213.5, 4: 279.5. Right, number of paths where reports cost more versus less at each price. Break-even subsidy is 4.47 credits per report."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-6.png",
+      "caption": "Mean report-access minus masked-report cost at fixed target coverage across 32 paired demand paths (33 reports per path). 1 wk: 171.53 extra credits per path (95% CI 163.59 to 178.5); 2 wk: 218.03 extra credits per path (95% CI 197.16 to 237.91); 3 wk: 242.06 extra credits per path (95% CI 199 to 284.19); 4 wk: 231.66 extra credits per path (95% CI 175 to 290.38). Positive values favor masking; the right panel gives masked and report-access immediate fill rates.",
+      "label": "fig:panel6",
+      "metadata": {
+        "alt_text": "Two-panel figure over 32 paired demand paths. Left, horizontal intervals of mean report-access minus masked cost: 1 week delay 171.53 extra credits per path (95% CI 163.59 to 178.5), 2 week delay 218.03 extra credits per path (95% CI 197.16 to 237.91), 3 week delay 242.06 extra credits per path (95% CI 199 to 284.19), 4 week delay 231.66 extra credits per path (95% CI 175 to 290.38). Right, immediate fill rates decline with delay: masked 1 wk 1.000, 2 wk 0.996, 3 wk 0.686, 4 wk 0.538 and report access 1 wk 1.000, 2 wk 0.994, 3 wk 0.691, 4 wk 0.537."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "sensitivity.png",
-      "caption": "Exploratory two-factor sensitivity grids over 512 matched labels per cell. Study I (lead x persistence, 8 cells): lead 3, persistence 0.92: gain -0.59 (SE 0.756), outputs differ in 512/512; lead 2, persistence 0.92: gain 0.504 (SE 0.712), outputs differ in 512/512; interaction 0.504 (SE 0.712). Study II (acceptance x capacity, 10 cells): all cells tie on score with zero output differences; interaction 0 (SE 0).",
+      "caption": "Exploratory two-factor sensitivity grids over 512 matched labels per cell. Study I (lead x persistence, 8 cells; inventory and report cost units per replenishment episode): lead 3, persistence 0.92: gain -0.59 (SE 0.756), outputs differ in 512/512; lead 2, persistence 0.92: gain 0.504 (SE 0.712), outputs differ in 512/512; interaction 0.504 (SE 0.712). Study II (acceptance x capacity, 10 cells; lost-sales and waste cost units per shop episode): all cells tie on score with zero output differences; interaction 0 (SE 0).",
       "label": "fig:sensitivity",
       "metadata": {
-        "alt_text": "Two annotated heatmap grids with direct text labels and hatching for ties. Grid A, Study I lead by persistence over 512 labels per cell: persistence 0.78, lead 5: gain 0 (SE 0), 0 outputs differ; persistence 0.78, lead 4: gain 0 (SE 0), 512 outputs differ; persistence 0.78, lead 3: gain 0 (SE 0), 512 outputs differ; persistence 0.78, lead 2: gain 0 (SE 0), 512 outputs differ; persistence 0.92, lead 5: gain 0 (SE 0), 0 outputs differ; persistence 0.92, lead 4: gain 0 (SE 0), 512 outputs differ; persistence 0.92, lead 3: gain -0.59 (SE 0.756), 512 outputs differ; persistence 0.92, lead 2: gain 0.504 (SE 0.712), 512 outputs differ. Grid B, Study II acceptance by capacity: all 10 cells show gain 0 (exact tie) with 0 output differences and observation changes up to 512. Study I interaction 0.504 (SE 0.712); Study II interaction 0."
+        "alt_text": "Two annotated heatmap grids with direct text labels and hatching for ties. Grid A, Study I lead by persistence over 512 labels per cell: persistence 0.78, lead 5: gain 0 (SE 0), 0 outputs differ; persistence 0.78, lead 4: gain 0 (SE 0), 512 outputs differ; persistence 0.78, lead 3: gain 0 (SE 0), 512 outputs differ; persistence 0.78, lead 2: gain 0 (SE 0), 512 outputs differ; persistence 0.92, lead 5: gain 0 (SE 0), 0 outputs differ; persistence 0.92, lead 4: gain 0 (SE 0), 512 outputs differ; persistence 0.92, lead 3: gain -0.59 (SE 0.756), 512 outputs differ; persistence 0.92, lead 2: gain 0.504 (SE 0.712), 512 outputs differ. Grid B, Study II acceptance by capacity: all 10 cells show gain 0 (exact tie) with 0 output differences and observation changes up to 512. Study I interaction 0.504 (SE 0.712); Study II interaction 0. Study I gains are inventory and report cost units per replenishment episode; Study II gains are lost-sales and waste cost units per shop episode."
       },
       "generated_by": "scripts/illustrate.py"
     }

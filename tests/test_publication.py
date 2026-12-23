@@ -122,6 +122,7 @@ class PresentationTests(unittest.TestCase):
         )
 
     def test_figure_registry_and_cover(self):
+        import re
         import struct
 
         registry = json.loads(
@@ -156,6 +157,13 @@ class PresentationTests(unittest.TestCase):
         )
         for label in labels:
             self.assertIn("@" + label, body, label)
+        image_order = []
+        for path in sorted((ROOT / "docs/manuscript").glob("0*.md")):
+            image_order.extend(
+                re.findall(r"!\[.*?\]\(figures/[^)]+\)\{#(fig:[\w-]+)", path.read_text())
+            )
+        self.assertEqual([row["label"] for row in rows], image_order)
+        self.assertEqual(len(image_order), len(set(image_order)))
 
     def test_claims_trace_and_illustration_are_bound(self):
         claims = (ROOT / "docs/claims.md").read_text()

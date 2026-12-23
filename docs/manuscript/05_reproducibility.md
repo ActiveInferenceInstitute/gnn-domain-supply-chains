@@ -33,7 +33,8 @@ sh run.sh paper
 | Periodic-report repricing [@fig:panel5] | `evidence/robustness.json` | `scripts/robustness.py`; recomputation test `scripts/robustness.py::recompute` |
 | Report cost under shipment delays [@fig:panel6] | `evidence/extension.json` | `scripts/extension.py`; 32 paired demand paths |
 | Stochastic four-stage chain [@fig:panel7] | `evidence/generative.json`; `evidence/evaluator.jsonl`; `evidence/trials.jsonl` | `scripts/generative.py`; 64 development and 128 held-out worlds |
-| Original linked studies and microcase [@ex:ledger-microcase] | `evidence/primary.json`; `evidence/second.json`; `evidence/inference.json` | `studies/primary/`, `studies/second/`; 64 development and 128 mechanism/stress worlds per study |
+| Original linked studies | `evidence/primary.json`; `evidence/second.json`; `evidence/diagnostics-second.json`; `evidence/inference.json` | `studies/primary/`, `studies/second/`; 64 development and 128 mechanism/stress worlds per study |
+| Worked receipt and posterior microcase [@ex:ledger-microcase] | `evidence/generative.json` (`microcase`) | `scripts/generative.py`; receipt position 12 and lagged high-state probability 0.65 |
 | Independent validation | `evidence/validation-primary.json`; `evidence/validation-second.json`; `evidence/validation-summary.json` | `sh run.sh validate --all`; 512 fresh worlds per study and setting |
 | Prospective replication [@fig:paired] | `evidence/public-primary.json`; `evidence/public-second.json`; `evidence/public-summary.json` | `sh run.sh round verify --all`; 512 shared labels per study |
 | Exploratory sensitivity and margins [@fig:sensitivity] | `exploratory/primary.json`; `exploratory/second.json`; `exploratory/margins.json` | `exploratory/sensitivity.py`; post hoc, reused public labels |
@@ -44,7 +45,7 @@ sh run.sh paper
 | Formal obligations | `formal/obligations.json`; `formal/integrated-obligations.json` | Lean modules in `formal/`; conditional statements, not simulator certification |
 : Evidence map for claims, displays and analyses. Each generated figure is registered in `docs/manuscript/figures/figure_registry.json` with a stable label, caption, generator and alt text. {#tbl:evidence}
 
-`sh run.sh model` reproduces the model comparison and acquisition records; `sh run.sh robustness` reproduces the repricing follow-up. The study protocols and random draw records are in `studies/primary/` and `studies/second/`; the earlier 52-week fixture and its controls are documented in `docs/methods.md` and `docs/release.md`. The original fixtures, ledgers and protocols are retained separately from the linked single-decision studies and must not be pooled with them.
+`sh run.sh model` reproduces the model comparison and acquisition records; `sh run.sh robustness` reproduces the repricing follow-up. The study protocols and random draw records are in `studies/primary/` and `studies/second/`; the earlier 52-week fixture and its controls are documented in `docs/methods.md` and `docs/release.md`. The original fixtures, ledgers and protocols are retained separately from the linked studies and must not be pooled with them.
 
 ## Formal and computational scope
 
@@ -60,6 +61,6 @@ For the independent comparison, run `sh run.sh validate --all`. Use `sh run.sh s
 
 ## Public source, metadata and AI assistance
 
-The public repository is [the GNN domain supply-chains project](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains), with the versioned source at `v2026.12.16`. The paper uses simulated observations only. The original controls, independent validation and prospective replication have different draw records and are analysed separately; the exploratory directory records post hoc analyses and supplies no independent replication. The DOI on the cover and in `docs/manuscript/config.yaml` identifies this preprint, `10.5281/zenodo.25247896`. The public repository retains a dated copy of the original reservation (`docs/manuscript/reservation.json`); that reservation preserves the earlier title and is not a claim of journal publication. The release metadata are in `publication.json` and `CITATION.cff`; the claim trace is in `docs/claims.md`.
+The public repository is [the GNN domain supply-chains project](https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains), with the versioned source at `v2026.12.16`. The paper uses simulated observations only. The original controls, independent validation and prospective replication have different draw records and are analyzed separately; the exploratory directory records post hoc analyses and supplies no independent replication. The DOI on the cover and in `docs/manuscript/config.yaml` identifies this preprint, `10.5281/zenodo.25247896`. The public repository retains a dated copy of the original reservation (`docs/manuscript/reservation.json`); that reservation preserves the earlier title and is not a claim of journal publication. The release metadata are in `publication.json` and `CITATION.cff`; the claim trace is in `docs/claims.md`.
 
 Daniel Ari Friedman is the named author. Codex and Sol assisted with code, numerical analysis, formalization, literature review, figures and writing. This is a preprint: the computational checks, formal proofs and paired simulations do not constitute independent peer review or empirical validation.
