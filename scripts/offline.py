@@ -152,12 +152,17 @@ def create() -> None:
     labels = prepare()
     aux = (ROOT / "output/pdf/_combined_manuscript.aux").read_text()
     pdf_order = re.findall(r"\\newlabel\{eq:([^}]+)\}\{\{(\d+)\}", aux)
-    html_order = re.findall(r'<span id="eq:([^"]+)">\s*<math display="block".*?\\qquad\{\((\d+)\)\}</annotation>', body, re.S)
+    html_order = re.findall(r'<span id="eq:([^"]+)">\s*<math\b[^>]*display="block"[^>]*>.*?\\qquad\{\((\d+)\)\}</annotation>', body, re.S)
     expected = [(key, str(index)) for index, key in enumerate(labels, 1)]
     if pdf_order != expected or html_order != expected or not labels:
         raise ValueError(("Display numbering disagreement", expected, pdf_order, html_order))
     pdf = ROOT / "output/pdf" / (ROOT.name + "_combined.pdf")
     printed = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"], text=True)
+    try:
+        info = subprocess.check_output(["pdfinfo", str(pdf)], text=True)
+        pages = int(next(line.split(":", 1)[1] for line in info.splitlines() if line.startswith("Pages:")))
+    except (OSError, StopIteration, ValueError):
+        pages = len([part for part in printed.split("\f") if part.strip()])
     cover = printed.split("\f")[0]
     for field in (author["name"], author["affiliation"], contact, orcid, "DOI: " + status):
         if field not in cover:
@@ -184,12 +189,17 @@ def create() -> None:
     a = Audit()
     a.feed(body)
     missing = a.links - a.labels - {""}
+    registry = json.loads((PAPER / "figures/figure_registry.json").read_bytes())
+    registered = registry["figures"]
+    if len({row["label"] for row in registered}) != len(registered):
+        raise ValueError("Duplicate registered figure labels")
+    expected_figures = len(registered) + 1  # configured cover plus registered displays
     if (
         missing
-        or a.figures != (9 if (ROOT / "domain.json").is_file() else 8)
+        or a.figures != expected_figures
         or re.search(r'@import|url\(\s*["\x27]?https?://', body)
     ):
-        raise ValueError((missing, a.figures))
+        raise ValueError((missing, a.figures, expected_figures))
     path = ROOT / "output/offline.html"
     path.write_text(body)
     data = {
@@ -203,6 +213,7 @@ def create() -> None:
         if (ROOT / "scripts/report_market.py").is_file() else None,
         "integration_sha256": digest(ROOT / "evidence/integration.json"),
         "offline_sha256": digest(path),
+        "pages": pages,
         "figures": a.figures,
         "mathml": a.maths,
         "numbered_equations": dict(expected),
