@@ -4,7 +4,7 @@
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
-    "scripts/illustrate.py": "cd52d6eb4df2e1b020dcb49ff19ba1da7e4bd07f2abedd4b2f081f7ba87c1524",
+    "scripts/illustrate.py": "89fc78f8f9e48f27f40acac4af091dd248c6e2a551e6af3dc5c6b6df2d858093",
     "scripts/offline.py": "4713e7b750e936736d3f5dc02dad38177e3e1dcbba5388caeaba3ab5cd337216",
     "tests/test_publication.py": "14f9be399cb267f8780a22f1be58006589e1cdf3e06accfeb746c94685672a97"
   },

@@ -150,13 +150,14 @@ def takeaway_box(
     height: float = 0.105,
     wrap_chars: int = 135,
     color: str = ACCENT,
+    facecolor: str = "#f7f3ed",
 ) -> None:
     band = Rectangle(
         (0.038, y),
         0.924,
         height,
         transform=fig.transFigure,
-        facecolor="#f7f3ed",
+        facecolor=facecolor,
         edgecolor=RULE,
         lw=0.8,
     )
@@ -340,7 +341,7 @@ def draw_cover():
     fig.text(0.505, 0.812, "HEADLINE EVIDENCE", color=ACCENT, weight="bold", size=9.5)
 
     def tile(y, big, caption, detail, color=ACCENT):
-        rect = Rectangle((0.502, y), 0.463, 0.135, transform=fig.transFigure, facecolor="#fbf8f4", edgecolor=RULE, lw=0.8)
+        rect = Rectangle((0.502, y), 0.463, 0.135, transform=fig.transFigure, facecolor=WHITE, edgecolor=RULE, lw=0.8)
         fig.patches.append(rect)
         fig.text(0.518, y + 0.085, big, fontsize=22, weight="bold", color=color, va="center")
         fig.text(0.518, y + 0.045, caption, fontsize=9.6, weight="bold", color=INK, va="center")
@@ -1029,7 +1030,7 @@ def draw_design():
             h,
             boxstyle="round,pad=0.004,rounding_size=0.008",
             transform=fig.transFigure,
-            facecolor="#fbfaf8",
+            facecolor=WHITE,
             edgecolor=RULE,
             lw=1.0,
         )
@@ -1058,7 +1059,7 @@ def draw_design():
         "Recovery: Study I absolute unit mismatch at deadline; Study II units left unserved after substitution. "
         "Stress settings combine several parameter changes; exploratory cells are post hoc and reuse public labels."
     )
-    takeaway_box(fig, metric_note, label="DESIGN INVARIANTS", y=0.045, height=0.135, wrap_chars=150)
+    takeaway_box(fig, metric_note, label="DESIGN INVARIANTS", y=0.045, height=0.135, wrap_chars=150, facecolor=WHITE)
     caption = (
         f"Evidence architecture of the two linked paired studies. The development and historical phase has {n_dev} development worlds per study plus {n_mech} mechanism and {n_stress} stress worlds; "
         f"independent validation adds {n_val} fresh worlds per study and setting; the preregistered replication uses {n_pub} shared labels per study across mechanism, stress and restored settings; "
@@ -1109,7 +1110,7 @@ def draw_sensitivity():
                 outputs = changed["output"]
                 observations = changed["observation"]
                 if gain == 0:
-                    face = "#f4f5f6"
+                    face = WHITE
                     edge = RULE
                     line1 = "0.000"
                     line2 = "exact tie"
@@ -1165,7 +1166,7 @@ def draw_sensitivity():
         "Study I unit: inventory and report cost per replenishment episode. Study II unit: lost-sales and waste cost per shop episode. "
         "Observation counts show where demand realizations change even when policy outputs and scores do not; exploratory grids reuse public labels and are not independent replication."
     )
-    takeaway_box(fig, summary, label="SUMMARY AND INTERPRETATION", y=0.04, height=0.155, wrap_chars=165, color=PURPLE)
+    takeaway_box(fig, summary, label="SUMMARY AND INTERPRETATION", y=0.04, height=0.155, wrap_chars=165, color=PURPLE, facecolor=WHITE)
     nonzero1 = [c for c in exp1["cells"] if c["gain"][0] != 0]
     caption = (
         f"Exploratory two-factor sensitivity grids over {exp1['n']} matched labels per cell. "
