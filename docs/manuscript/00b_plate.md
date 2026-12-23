@@ -1,3 +1,3 @@
 # Evaluated inventory costs
 
-![Base stock incurred the lowest cost alongside a lower immediate fill rate.](figures/panel-2.png){#fig:panel2 width=100% fig-alt="simulation credits. Base stock 1011, Forecast 6484.7, Belief + report 4886.8, Belief only 4673.3."}
+![Evaluated inventory costs over 10 matched paths (48 scored weeks; simulation credits, mean ± 1 SE). Base stock costs 1011 with 78.44% immediate fill; belief-only costs 4673.3 and belief+report 4886.8, so buying reports adds 213.5 credits per path (paired range 48 to 299). Whiskers span 1.96 standard errors.](figures/panel-2.png){#fig:panel2 width=100% fig-alt="Horizontal dot plot of mean simulation credits per path on 10 matched paths: base stock 1011 with 78.4% immediate fill, adaptive forecast 6484.7, belief plus report 4886.8, belief only 4673.3; whiskers show 1.96 standard errors; paid reports add 213.5 credits per path over belief-only."}
