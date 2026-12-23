@@ -1503,11 +1503,11 @@ with probability <math xmlns="http://www.w3.org/1998/Math/MathML" display="inlin
 incur disposal cost <code>waste_cost</code> at closing each day, and on
 the final day unsold fresh leftovers also incur <code>waste_cost</code>
 instead of carrying cost. Both policies re-optimize each morning by
-minimizing expected one-day cost with order cost <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mn>0.6</mn><annotation encoding="application/x-tex">0.6</annotation></semantics></math> per unit, shortage cost <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> per unmet request, carrying cost <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mn>0.8</mn><annotation encoding="application/x-tex">0.8</annotation></semantics></math> per fresh unit held to the next day,
-and the stated disposal cost. The proposed rule includes the acceptance
-probability in its forecasts; the comparator assumes zero substitution
-in its forecasts while realized consumers in both arms use the same
-actual acceptance behavior.</p>
+minimizing expected one-day cost with order cost <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mn>0.6</mn><annotation encoding="application/x-tex">0.6</annotation></semantics></math> per unit, shortage cost <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mn>4</mn><annotation encoding="application/x-tex">4</annotation></semantics></math> per unmet request, the stated carrying
+cost per fresh unit held to the next day, and the stated disposal cost.
+The proposed rule includes the acceptance probability in its forecasts;
+the comparator assumes zero substitution in its forecasts while realized
+consumers in both arms use the same actual acceptance behavior.</p>
 <p>The accepted substitution flow in eq. <a
 href="#eq:substitution-flow">2</a> is</p>
 <p><span id="eq:substitution-flow"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>S</mi><mo>=</mo><mi>A</mi><mrow><mi mathvariant="normal">min</mi><mo>&#8289;</mo></mrow><mo stretchy="false" form="prefix">{</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>D</mi><mn>1</mn></msub><mo>−</mo><msub><mi>I</mi><mn>1</mn></msub><msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo></msub><mo>,</mo><mo stretchy="false" form="prefix">(</mo><msub><mi>I</mi><mn>2</mn></msub><mo>−</mo><msub><mi>D</mi><mn>2</mn></msub><msub><mo stretchy="false" form="postfix">)</mo><mo>+</mo></msub><mo stretchy="false" form="postfix">}</mo><mo>,</mo><mspace width="2.0em"></mspace><mrow><mo stretchy="false" form="prefix">(</mo><mn>2</mn><mo stretchy="false" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">S = A\min\{(D_1-I_1)_+,(I_2-D_2)_+\},
