@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.demand-reports-substitution-inventory-control",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.demand-reports-substitution-inventory-control"
+  },
   "alt": "Graphical abstract for two linked synthetic paired studies. Left, schematics of a report-timing timeline in which stress makes the latest snapshot equal the opening snapshot, and a two-product shelf with one-way substitution and expiry; right, headline evidence tiles and a paired forest. Under stress both studies tie on all 512 validation worlds and 512 replication labels with mean gain 0 and no output changes. In the mechanism setting independent validation gains are 11.26 (SE 0.88) lost-sales and waste cost units per shop episode for substitution (370 wins, 142 losses) and 1.79 (SE 0.70) inventory and report cost units per replenishment episode for deadline reporting (175 wins, 337 losses); discarded units rise 0.953 (SE 0.075) per shop.",
   "category": "Supply networks",
   "components": {
