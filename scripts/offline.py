@@ -158,6 +158,11 @@ def create() -> None:
         raise ValueError(("Display numbering disagreement", expected, pdf_order, html_order))
     pdf = ROOT / "output/pdf" / (ROOT.name + "_combined.pdf")
     printed = subprocess.check_output(["pdftotext", "-layout", str(pdf), "-"], text=True)
+    try:
+        info = subprocess.check_output(["pdfinfo", str(pdf)], text=True)
+        pages = int(next(line.split(":", 1)[1] for line in info.splitlines() if line.startswith("Pages:")))
+    except (OSError, StopIteration, ValueError):
+        pages = len([part for part in printed.split("\f") if part.strip()])
     cover = printed.split("\f")[0]
     for field in (author["name"], author["affiliation"], contact, orcid, "DOI: " + status):
         if field not in cover:
@@ -208,6 +213,7 @@ def create() -> None:
         if (ROOT / "scripts/report_market.py").is_file() else None,
         "integration_sha256": digest(ROOT / "evidence/integration.json"),
         "offline_sha256": digest(path),
+        "pages": pages,
         "figures": a.figures,
         "mathml": a.maths,
         "numbered_equations": dict(expected),
