@@ -1,3 +1,3 @@
 # Immediate retailer fill
 
-![The belief policies filled nearly all customer units within their request week.](figures/panel-3.png){#fig:panel3 width=100% fig-alt="share of units. Base stock 0.7844, Forecast 0.98232, Belief + report 0.99175, Belief only 0.99334."}
+![Immediate retailer fill within the request week (share of requested units; 10 matched paths; mean ± 1 SE). Belief-only fills 99.33%, belief+report 99.17%, the adaptive forecast 98.23% and base stock 78.44%; the paid-report difference is -0.001596 in share units. Whiskers span 1.96 standard errors.](figures/panel-3.png){#fig:panel3 width=100% fig-alt="Horizontal dot plot of immediate fill rate (share of requested units) on 10 matched paths: base stock 78.44%, adaptive forecast 98.23%, belief plus report 99.17%, belief only 99.33%; whiskers show 1.96 standard errors; the axis covers 70 to 100 percent."}
