@@ -17,6 +17,7 @@
   "market_sha256": "4da24c09ad837dacbf8b15f0da96653f48cc9258f3810ffd77829ea66bd123c0",
   "integration_sha256": "e9aeb4dd44db7275edef6dd1cd16dbcefe1ab6fea4c0b4efd8b6efee4af0f460",
   "offline_sha256": "7d510827aa8fab2b461010530b746470d47d3a5491720265d598652acf785b43",
+  "pages": 30,
   "figures": 11,
   "mathml": 122,
   "numbered_equations": {
@@ -39,8 +40,8 @@
   "model_study_sha256": "2563dcc4bc05327b6d93403af5c40755d38c4c64e2d67dcaad209897c1609008",
   "acquisition_sha256": "8fc32a5530574b452f9fccfa1221c53ebf405f3885d79865da702829d36d703c",
   "internal_links": 108,
-  "commit": "b40e304f2d90e19f91bd630717e4bd6139db9202",
-  "pdf_sha256": "bf9a32edb70e3a91ded9a38fbc5b9c5c4d46cd6e20eff2bc0ca69dfc298973f2",
+  "commit": "d443bd5eaf30569486173b5ea0b94749fa5a1bc8",
+  "pdf_sha256": "6edf144ce44b554fdda7cbe885e55371a4327fde2e3c0a2a0dc0c3659a6a83bc",
   "pilot_sha256": "bcd4b7e032498a2147a2e7c979f46ee60260b4cf2cdfea10fe4dbe7641bf776c",
   "robustness_sha256": "42ecb5e7bf396039ae3b5686ac2744be1a2d3f68da286b33470d5f32c3a81957"
 }
