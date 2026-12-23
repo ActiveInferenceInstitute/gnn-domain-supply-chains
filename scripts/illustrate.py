@@ -668,16 +668,16 @@ def draw_panel5():
     ax.set_axisbelow(True)
     ax.set_title("Mean paired difference and standard error", loc="left", fontsize=12, weight="bold", pad=10)
 
-    ax2 = fig.add_axes([0.72, 0.215, 0.225, 0.60])
+    ax2 = fig.add_axes([0.72, 0.24, 0.225, 0.575])
     for spine in ax2.spines.values():
         spine.set_visible(False)
     y = list(range(len(scenarios)))
     more = [row["more_costly_paths"] for row in scenarios]
     less = [row["less_costly_paths"] for row in scenarios]
     equal = [row["equal_cost_paths"] for row in scenarios]
-    ax2.barh(y, more, color=ACCENT, height=0.55, label="more costly")
-    ax2.barh(y, less, left=more, color=TEAL, height=0.55, label="less costly")
-    ax2.barh(y, equal, left=[m + l for m, l in zip(more, less)], color="#b9c7cf", height=0.55, label="equal")
+    bar_more = ax2.barh(y, more, color=ACCENT, height=0.55, label="more costly")
+    bar_less = ax2.barh(y, less, left=more, color=TEAL, height=0.55, label="less costly")
+    bar_equal = ax2.barh(y, equal, left=[m + l for m, l in zip(more, less)], color="#b9c7cf", height=0.55, label="equal")
     for i, (m, l, e) in enumerate(zip(more, less, equal)):
         ax2.text(m / 2, i, f"{m}", ha="center", va="center", color=WHITE, fontsize=10, weight="bold")
         if l:
@@ -691,26 +691,36 @@ def draw_panel5():
     ax2.tick_params(labelsize=10, pad=6)
     ax2.invert_yaxis()
     ax2.set_title("Direction by path", loc="left", fontsize=12, weight="bold", pad=10)
-
+    ax2.legend(
+        handles=[bar_more, bar_less, bar_equal],
+        loc="upper center",
+        bbox_to_anchor=(0.5, -0.13),
+        ncol=3,
+        frameon=False,
+        fontsize=8.8,
+        handlelength=1.1,
+        handletextpad=0.35,
+        columnspacing=0.9,
+    )
 
     subsidy = -data["outputs"]["break_even_price"]
     takeaway_box(
         fig,
         f"Free reports still add {fmt(means[0])} credits per path; mean break-even would require a {fmt(subsidy, 3)}-credit subsidy per report. "
         f"All {n} paths cost more at price ≥1 credit; {data['outputs']['scored_purchases']} scored purchases underlie the revaluation.",
-        y=0.03,
-        height=0.11,
+        y=0.02,
+        height=0.105,
         wrap_chars=132,
     )
     caption = (
         f"On {n} matched pilot paths, the observed periodic reporting schedule costs more on average even at a zero report price ({fmt(means[0])} extra credits per path, SE {fmt(errors[0], 3)}; "
         f"{scenarios[0]['more_costly_paths']} of {n} paths costlier). Mean extra cost rises from {fmt(means[0])} at price 0 to {fmt(means[-1])} at price 4 credits per report; "
-        f"reach zero difference requires a subsidy of {fmt(subsidy, 3)} credits per report. Positive values favor masking."
+        f"reach zero difference requires a subsidy of {fmt(subsidy, 3)} credits per report. Right-hand stacked bars show paths where reports cost more (brown), cost less (teal) or equally (grey). Positive values favor masking."
     )
     alt = (
         f"Paired line and bar figure over {n} matched paths. Left, mean extra credits per path with standard errors for report prices "
         + ", ".join(f"{p:g}: {fmt(v)}" for p, v in zip(prices, means))
-        + f". Right, number of paths where reports cost more versus less at each price. Break-even subsidy is {fmt(subsidy, 3)} credits per report."
+        + f". Right, stacked bars count paths where reports cost more (brown), cost less (teal) or equally (grey) at each price. Break-even subsidy is {fmt(subsidy, 3)} credits per report."
     )
     save_figure(fig, "panel-5.png", width, height)
     return caption, alt

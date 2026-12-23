@@ -66,10 +66,10 @@
     },
     {
       "filename": "panel-5.png",
-      "caption": "On 10 matched pilot paths, the observed periodic reporting schedule costs more on average even at a zero report price (147.5 extra credits per path, SE 25.1; 9 of 10 paths costlier). Mean extra cost rises from 147.5 at price 0 to 279.5 at price 4 credits per report; reach zero difference requires a subsidy of 4.47 credits per report. Positive values favor masking.",
+      "caption": "On 10 matched pilot paths, the observed periodic reporting schedule costs more on average even at a zero report price (147.5 extra credits per path, SE 25.1; 9 of 10 paths costlier). Mean extra cost rises from 147.5 at price 0 to 279.5 at price 4 credits per report; reach zero difference requires a subsidy of 4.47 credits per report. Right-hand stacked bars show paths where reports cost more (brown), cost less (teal) or equally (grey). Positive values favor masking.",
       "label": "fig:panel5",
       "metadata": {
-        "alt_text": "Paired line and bar figure over 10 matched paths. Left, mean extra credits per path with standard errors for report prices 0: 147.5, 0.5: 164, 1: 180.5, 2: 213.5, 4: 279.5. Right, number of paths where reports cost more versus less at each price. Break-even subsidy is 4.47 credits per report."
+        "alt_text": "Paired line and bar figure over 10 matched paths. Left, mean extra credits per path with standard errors for report prices 0: 147.5, 0.5: 164, 1: 180.5, 2: 213.5, 4: 279.5. Right, stacked bars count paths where reports cost more (brown), cost less (teal) or equally (grey) at each price. Break-even subsidy is 4.47 credits per report."
       },
       "generated_by": "scripts/illustrate.py"
     },
