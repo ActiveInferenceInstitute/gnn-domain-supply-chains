@@ -1,15 +1,15 @@
 {
-  "alt": "Paired mean gains with standard errors for Order cost saved and Waste and shortage cost saved under two alternative settings.",
+  "alt": "Graphical abstract for two linked synthetic paired studies. Left, schematics of a report-timing timeline in which stress makes the latest snapshot equal the opening snapshot, and a two-product shelf with one-way substitution and expiry; right, headline evidence tiles and a paired forest. Under stress both studies tie on all 512 validation worlds and 512 replication labels with mean gain 0 and no output changes. In the mechanism setting independent validation gains are 11.26 (SE 0.88) lost-sales and waste cost units per shop episode for substitution (370 wins, 142 losses) and 1.79 (SE 0.70) inventory and report cost units per replenishment episode for deadline reporting (175 wins, 337 losses); discarded units rise 0.953 (SE 0.075) per shop.",
   "category": "Supply networks",
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
-    "scripts/illustrate.py": "5e0870992f2683ffad1f44aaf855f01c13ca0c44560d1516e8a57778a6259509",
-    "scripts/offline.py": "278d516dc6b46190856a93620522cc5e9111ce4a88f76f62224bb475ebad80ba",
-    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+    "scripts/illustrate.py": "7e50d56940202c8b14b2de5bcba6e0fec9a23bcbe90bc8a214d416e3b5cce243",
+    "scripts/offline.py": "4713e7b750e936736d3f5dc02dad38177e3e1dcbba5388caeaba3ab5cd337216",
+    "tests/test_publication.py": "14f9be399cb267f8780a22f1be58006589e1cdf3e06accfeb746c94685672a97"
   },
   "doi": "10.5281/zenodo.25247896",
-  "heading": "Lead times and substitution under scarcity",
+  "heading": "Do later reports and substitutes pay off under scarcity?",
   "previous": "0c6ffd1e4c25c9ec3cf992f673231797f613b7b1",
   "studies": [
     "Order cost saved",

@@ -184,12 +184,17 @@ def create() -> None:
     a = Audit()
     a.feed(body)
     missing = a.links - a.labels - {""}
+    registry = json.loads((PAPER / "figures/figure_registry.json").read_bytes())
+    registered = registry["figures"]
+    if len({row["label"] for row in registered}) != len(registered):
+        raise ValueError("Duplicate registered figure labels")
+    expected_figures = len(registered) + 1  # configured cover plus registered displays
     if (
         missing
-        or a.figures != (9 if (ROOT / "domain.json").is_file() else 8)
+        or a.figures != expected_figures
         or re.search(r'@import|url\(\s*["\x27]?https?://', body)
     ):
-        raise ValueError((missing, a.figures))
+        raise ValueError((missing, a.figures, expected_figures))
     path = ROOT / "output/offline.html"
     path.write_text(body)
     data = {
