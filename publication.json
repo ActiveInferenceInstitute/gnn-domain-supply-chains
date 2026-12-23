@@ -8,13 +8,21 @@
     "scripts/offline.py": "53c29c5762b6b032e9e553eb6cded4242e5a6a13286341421a142dc75c1bd914",
     "tests/test_publication.py": "551105da686d649198bf876f8eb20c1c1beda480bfd5572212576a85a0da4f8a"
   },
-  "doi": "10.5281/zenodo.25247896",
+  "concept_doi": "10.5281/zenodo.25247895",
+  "conceptrecid": "25247895",
+  "doi": "10.5281/zenodo.25581784",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains/releases/tag/v2026.12.23",
   "heading": "Do later reports and substitutes pay off under scarcity?",
   "previous": "0c6ffd1e4c25c9ec3cf992f673231797f613b7b1",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Order cost saved",
     "Waste and shortage cost saved"
   ],
   "title": "The value of demand reports and substitution in inventory control",
-  "version": "2026.12.16"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25581784",
+  "zenodo_record_url": "https://zenodo.org/records/25581784"
 }
