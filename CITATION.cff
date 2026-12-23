@@ -8,6 +8,10 @@ license: Apache-2.0
 version: 2026.12.23
 abstract: A forecast can change an order only while a useful delivery remains possible. A substitute can avert a lost sale only while suitable stock remains. We tested these constraints in two synthetic inventory models using a preregistered replication of 512 fresh paired worlds per study. Under stress both policy comparisons tied on every world, and their recorded outputs also coincided. Shortening the delivery lead time in the timing model and raising acceptance of substitutes in the perishable inventory model preserved the ties. In the mechanism setting, waiting for information lost more often than it won despite a small positive estimate of mean cost saving. The two scoring summaries answer different operational questions. The observed ties constrain explanations based on a single parameter and leave combinations of delivery slack, stock and capacity to be tested.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-supply-chains
+identifiers:
+- type: url
+  value: https://www.alphaxiv.org/abs/2612.demand-reports-substitution-inventory-control
+  description: alphaXiv AI Track discussion page
 date-released: '2026-12-23'
 preferred-citation:
   type: unpublished
