@@ -585,14 +585,13 @@ def draw_plate(k: int, data, fill_pair, cost_pair, var_pair, cost_forecast):
 def plate_captions(panels, fill_pair, cost_pair):
     p = [d["panel"] for d in panels]
     v = [d["values"] for d in panels]
-    e = [d["errors"] for d in panels]
     n = panels[0]["n"]
     w = panels[0]["weeks"]
     caps = [
-        f"Factory order amplification (order variance / demand variance) over {n} matched synthetic paths ({w} scored weeks each; mean ± 1 SE). Belief-only reaches {fmt(v[0][3], 5)} (SE {fmt(e[0][3], 3)}) versus {fmt(v[0][1], 5)} (SE {fmt(e[0][1], 3)}) under the adaptive forecast and {fmt(v[0][2], 5)} (SE {fmt(e[0][2], 3)}) with paid reports; base stock stays at {fmt(v[0][0], 5)}.",
-        f"Evaluated inventory costs over {n} matched paths ({w} scored weeks; simulation credits, mean ± 1 SE). Base stock costs {fmt(v[1][0], 5)} (SE {fmt(e[1][0], 3)}) with {v[2][0] * 100:.2f}% immediate fill; belief-only costs {fmt(v[1][3], 5)} (SE {fmt(e[1][3], 3)}) and belief+report {fmt(v[1][2], 5)} (SE {fmt(e[1][2], 3)}), so buying reports adds {fmt(cost_pair[0], 5)} credits per path (SE {fmt(cost_pair[1], 3)}; paired range {fmt(cost_pair[2], 3)} to {fmt(cost_pair[3], 3)}).",
-        f"Immediate retailer fill within the request week (share of requested units; {n} matched paths; mean ± 1 SE). Belief-only fills {v[2][3] * 100:.2f}% (SE {e[2][3] * 100:.2f} pp) and belief+report {v[2][2] * 100:.2f}% (SE {e[2][2] * 100:.2f} pp), versus {v[2][1] * 100:.2f}% (SE {e[2][1] * 100:.2f} pp) for the adaptive forecast and {v[2][0] * 100:.2f}% (SE {e[2][0] * 100:.2f} pp) for base stock; the paid-report contrast is {fill_pair[0] * 100:.2f} ± {fill_pair[1] * 100:.2f} pp.",
-        f"Peak weekly retailer backlog per path (items; {n} matched paths; mean ± 1 SE). Each path contributes its largest deficit before averaging: base stock {fmt(v[3][0], 5)} (SE {fmt(e[3][0], 3)}), adaptive forecast {fmt(v[3][1], 5)} (SE {fmt(e[3][1], 3)}), belief+report {fmt(v[3][2], 5)} (SE {fmt(e[3][2], 3)}) and belief-only {fmt(v[3][3], 5)} (SE {fmt(e[3][3], 3)}); backlog excludes queues elsewhere in the chain.",
+        f"Factory order amplification (order variance / demand variance) over {n} matched synthetic paths ({w} scored weeks each; mean ± 1 SE). Belief-only reaches {fmt(v[0][3], 5)} versus {fmt(v[0][1], 5)} under the adaptive forecast and {fmt(v[0][2], 5)} with paid reports; base stock stays at {fmt(v[0][0], 5)}. Whiskers in the figure span 1.96 standard errors.",
+        f"Evaluated inventory costs over {n} matched paths ({w} scored weeks; simulation credits, mean ± 1 SE). Base stock costs {fmt(v[1][0], 5)} with {v[2][0] * 100:.2f}% immediate fill; belief-only costs {fmt(v[1][3], 5)} and belief+report {fmt(v[1][2], 5)}, so buying reports adds {fmt(cost_pair[0], 5)} credits per path (paired range {fmt(cost_pair[2], 3)} to {fmt(cost_pair[3], 3)}).",
+        f"Immediate retailer fill within the request week (share of requested units; {n} matched paths; mean ± 1 SE). Belief-only fills {v[2][3] * 100:.2f}%, belief+report {v[2][2] * 100:.2f}%, the adaptive forecast {v[2][1] * 100:.2f}% and base stock {v[2][0] * 100:.2f}%; the paid-report difference is {fmt(fill_pair[0], 4)} in share units.",
+        f"Peak weekly retailer backlog per path (items; {n} matched paths; mean ± 1 SE). Each path contributes its largest deficit before averaging: base stock {fmt(v[3][0], 5)}, adaptive forecast {fmt(v[3][1], 5)}, belief+report {fmt(v[3][2], 5)} and belief-only {fmt(v[3][3], 5)}; backlog excludes queues elsewhere in the chain.",
     ]
     alts = [
         f"Horizontal dot plot on a log scale of order variance divided by demand variance for four policies on {n} matched paths: base stock {fmt(v[0][0], 5)}, adaptive forecast {fmt(v[0][1], 5)}, belief plus report {fmt(v[0][2], 5)}, belief only {fmt(v[0][3], 5)}; whiskers show 1.96 standard errors and direct labels give mean and standard error. Belief-only is {fmt(v[0][1] / v[0][3], 3)} times lower than the forecast.",
@@ -702,7 +701,7 @@ def draw_panel5():
         wrap_chars=132,
     )
     caption = (
-        f"The observed periodic reporting schedule costs more on average even at a zero report price ({fmt(means[0])} extra credits per path, SE {fmt(errors[0], 2)}; "
+        f"The observed periodic reporting schedule costs more on average even at a zero report price ({fmt(means[0])} extra credits per path, SE {fmt(errors[0], 3)}; "
         f"{scenarios[0]['more_costly_paths']} of {n} paths costlier). Mean extra cost rises from {fmt(means[0])} at price 0 to {fmt(means[-1])} at price 4 credits per report; "
         f"reach zero difference requires a subsidy of {fmt(subsidy, 3)} credits per report. Positive values favor masking."
     )
@@ -750,7 +749,7 @@ def draw_panel6():
         capsize=5,
     )
     for yi, m, c in zip(y, means, cis):
-        ax.text(c[1] + 3, yi, f"{fmt(m)} [{fmt(c[0], 3)}, {fmt(c[1], 3)}]", va="center", fontsize=9.6, color=INK)
+        ax.text(c[1] + 3, yi, f"{fmt(m, 5)} [{fmt(c[0], 5)}, {fmt(c[1], 5)}]", va="center", fontsize=9.6, color=INK)
     ax.set_yticks(y, [f"{d} wk" for d in delays])
     ax.set_ylim(-0.6, len(series) - 0.4)
     ax.invert_yaxis()
@@ -801,12 +800,12 @@ def draw_panel6():
     )
     caption = (
         f"Mean report-access minus masked-report cost at fixed target coverage across {n} paired demand paths ({reports:g} reports per path). "
-        + "; ".join(f"{d} wk: {fmt(m)} credits (95% CI {fmt(c[0], 3)} to {fmt(c[1], 3)})" for d, m, c in zip(delays, means, cis))
+        + "; ".join(f"{d} wk: {fmt(m, 5)} credits (95% CI {fmt(c[0], 5)} to {fmt(c[1], 5)})" for d, m, c in zip(delays, means, cis))
         + ". Positive values favor masking; the right panel gives masked and report-access immediate fill rates."
     )
     alt = (
         f"Two-panel figure over {n} paired demand paths. Left, horizontal intervals of mean report-access minus masked cost: "
-        + ", ".join(f"{d} week delay {fmt(m)} credits (95% CI {fmt(c[0], 3)} to {fmt(c[1], 3)})" for d, m, c in zip(delays, means, cis))
+        + ", ".join(f"{d} week delay {fmt(m, 5)} credits (95% CI {fmt(c[0], 5)} to {fmt(c[1], 5)})" for d, m, c in zip(delays, means, cis))
         + ". Right, immediate fill rates decline with delay: masked "
         + ", ".join(f"{d} wk {a:.3f}" for d, a in zip(delays, masked))
         + " and report access "
@@ -905,13 +904,13 @@ def draw_panel7():
         f"Mean simulation credits per chain across {n_dev} development and {n_held} held-out worlds (mean ± 1.96 SE; lower is preferred). "
         f"The preassigned adaptive minus periodic contrast is {fmt(dev_contrast['mean'])} credits in development (SE {fmt(dev_contrast['se'], 3)}) and "
         f"{fmt(contrast['mean'])} credits held out (SE {fmt(contrast['se'], 3)}; {contrast['favorable']} favorable, {contrast['adverse']} adverse); "
-        f"both rules average {rows[0]['periodic']:.0f} purchases per chain, while base stock averages {fmt(held['scores']['base_stock']['mean'])} credits and EWMA {fmt(held['scores']['ewma']['mean'])} credits."
+        f"both rules average {rows[0]['periodic']:.0f} purchases per chain, while base stock averages {fmt(held['scores']['base_stock']['mean'], 5)} credits and EWMA {fmt(held['scores']['ewma']['mean'], 5)} credits."
     )
     alt = (
         f"Dot and interval plot of mean simulation credits per chain for four policies. Development n={n_dev}: "
-        + ", ".join(f"{label} {fmt(dev['scores'][name]['mean'])}" for name, label in zip(names, pretty))
+        + ", ".join(f"{label} {fmt(dev['scores'][name]['mean'], 5)}" for name, label in zip(names, pretty))
         + f". Held-out n={n_held}: "
-        + ", ".join(f"{label} {fmt(held['scores'][name]['mean'])}" for name, label in zip(names, pretty))
+        + ", ".join(f"{label} {fmt(held['scores'][name]['mean'], 5)}" for name, label in zip(names, pretty))
         + f". Whiskers show 1.96 standard errors; paired adaptive minus periodic contrast is {fmt(contrast['mean'])} credits held out."
     )
     save_figure(fig, "panel-7.png", width, height)
