@@ -14,7 +14,7 @@ Does buying a report at the latest actionable snapshot reduce stock imbalance?
 
 The report snapshot shifts toward fulfillment while delivery still precedes the ordering cutoff. The score measures inventory and report cost per replenishment episode. Lower raw scores are better.
 
-[Design](studies/primary/discussion.md) · [GNN model](studies/primary/model.gnn.md) · [Operators](studies/primary/operators.py) · [Settings](settings/primary.json) · [Earlier results](evidence/primary.json) · [Validation results](evidence/validation-primary.json)
+[Design](studies/primary/discussion.md) · [GNN model](studies/primary/model.gnn.md) · [Frozen operators](studies/primary/operators.py) · [Settings](settings/primary.json) · [Earlier results](evidence/primary.json) · [Validation results](evidence/validation-primary.json)
 
 ## Expiry and substitution in replenishment
 
@@ -22,15 +22,31 @@ Can stocking a flexible substitute reduce lost sales without increasing expiry c
 
 A joint one-day stocking rule anticipates one-way substitution and consumes old stock first. The score measures lost-sales and waste cost per shop episode. Lower raw scores are better.
 
-[Design](studies/second/discussion.md) · [GNN model](studies/second/model.gnn.md) · [Operators](studies/second/operators.py) · [Settings](settings/second.json) · [Earlier results](evidence/second.json) · [Validation results](evidence/validation-second.json)
+[Design](studies/second/discussion.md) · [GNN model](studies/second/model.gnn.md) · [Frozen operators](studies/second/operators.py) · [Settings](settings/second.json) · [Earlier results](evidence/second.json) · [Validation results](evidence/validation-second.json)
 
-Both studies use paired synthetic worlds. Keep their units separate. Each policy acts on the observations it can access by the decision deadline. The evaluator can use hidden states when scoring those choices. A tied score can arise even when the actions differ.
+Both studies use paired synthetic worlds. Keep their units separate. The evaluator can use hidden states when scoring choices. A tied score can arise even when the actions differ.
 
 [Research context](studies/synthesis.md) · [Formal assumptions](formal/README.md) · [Shared methods](https://github.com/ActiveInferenceInstitute/gnn-research) · [Independent checks](https://github.com/ActiveInferenceInstitute/gnn-benchmarks)
+
+## Paired decision-time comparisons (2026-12-29)
+
+Run the [decision-time runner](studies/decision_time.py) from the repository root with distinct development seeds from 10000 through 10063. Each seed generates one synthetic world shared by the baseline and proposal. Use `primary` or `second`.
+
+```sh
+python3.15 -m studies.decision_time primary 10001 10002
+```
+
+The [report policy](studies/primary/online.py) commits to a snapshot or declines before seeing any reply. Both arms have the same inclusive range of timely snapshots. The default rules consider the opening and latest snapshots respectively. At the order cutoff it receives only a purchased, timely report. An empty purchase window skips the offer, and an impossible order skips both calls. The [stocking policy](studies/second/online.py) receives the day and opening inventory. Demand and substitution affect the next opening through settlement after the order.
+
+The JSON report (`gnn-decision-time-pairs/2026-12-29`) includes both arms’ decisions, scores and recovery values for each seed. Positive `gain` favors the proposal. Each entry in `steps` records the released observation, its SHA-256 `inputs` digest and the action. See the [examples guide](examples/README.md) for a custom policy and the [trace](examples/trace.py) of historical stress seed 60000.
+
+The comparison and trace are unregistered diagnostics. They leave all registrations, draws and evidence unchanged. The frozen operators and JAX kernels use batch inputs that can expose unreleased values. Archived episode digests cannot establish what was available at each decision.
 
 ## Run the offline checks
 
 Use Python 3.14 or 3.15, Git and a POSIX shell. Run the commands from the repository root. Only execute trusted local study components.
+
+On macOS, CI runs the full reference suite and replays both frozen registered studies with Python 3.14 and 3.15. Some checks compare regenerated floating-point evidence byte for byte, which can depend on the platform math library. Ubuntu runs the policy and observation tests on Python 3.15.
 
 ```sh
 export PYTHON=python3.15
@@ -66,7 +82,6 @@ sh run.sh study plan second
 sh run.sh study verify primary
 sh run.sh validate --all --quick
 sh run.sh full
-python3.15 examples/trace.py second
 ```
 
 The earlier paired studies each use 64 development worlds and 128 worlds in each of two evaluation settings. The [validation summary](evidence/validation-summary.json) covers 512 fresh labels per study under each setting. Preserve the old ledgers when comparing new implementations.
