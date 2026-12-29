@@ -10,6 +10,7 @@ from dataclasses import replace
 from hashlib import sha256
 from pathlib import Path
 
+from experiment import replay_prefix
 from src.gnn_supply_chains.binding import FIXTURE, MODEL, ROOT, check_model
 from src.gnn_supply_chains.orders import Report, View, demand_events, json_bytes, load_config
 from src.gnn_supply_chains.pipeline import replay
@@ -85,6 +86,55 @@ class DomainTests(unittest.TestCase):
         self.assertEqual([row["customer_deliveries"] for row in truth["ledger"][:4]], [2, 0, 0, 2])
         self.assertEqual(truth["ledger"][3]["fulfillment"][0]["requested_week"], 2)
         self.assertEqual(score(config, demand, public, truth)["immediate_fill_rate"], 0.5)
+
+    def test_prefix_rejects_invalid_delays(self) -> None:
+        demand = (0,) * self.config.weeks
+        for field in ("message_delay", "delivery_delay"):
+            for delay in (0, -1, True, 1.0):
+                with self.subTest(field=field, delay=delay):
+                    config = replace(self.config, **{field: delay})
+                    with self.assertRaisesRegex(ValueError, "Delivery and message delays"):
+                        replay_prefix(config, demand, Policy.BASE_STOCK, False)
+
+    def test_prefix_rejects_invalid_horizons_and_queues(self) -> None:
+        for weeks in (0, True, 1.0):
+            with self.subTest(weeks=weeks), self.assertRaisesRegex(ValueError, "Replay weeks"):
+                config = replace(self.config, weeks=weeks)
+                replay_prefix(config, (0,) * int(weeks), Policy.BELIEF, True)
+        empty = (0, 0, 0, 0)
+        for config in (
+            replace(self.config, initial_pipeline=()),
+            replace(self.config, initial_orders=(empty, (100, 0, 0, 0))),
+        ):
+            with self.subTest(config=config), self.assertRaisesRegex(ValueError, "rows"):
+                replay_prefix(config, (0,) * config.weeks, Policy.BASE_STOCK, False)
+
+    def test_one_week_replay_keeps_delayed_shipments_pending(self) -> None:
+        empty = (0, 0, 0, 0)
+        config = replace(
+            self.config,
+            weeks=1,
+            delivery_delay=2,
+            message_delay=2,
+            initial_pipeline=(empty,),
+            initial_outbound=(3, 0, 0, 0),
+            initial_orders=((0, 0, 0, 2), empty),
+        )
+        public, truth = replay_prefix(config, (2,), Policy.BASE_STOCK, False)
+        full, full_truth = replay(replace(config, weeks=3), (2, 99, 0), Policy.BASE_STOCK, False)
+        self.assertEqual(public["frames"], full["frames"][:1])
+        self.assertEqual(truth["ledger"], full_truth["ledger"][:1])
+
+        self.assertEqual([frame["week"] for frame in public["frames"]], [1])
+        self.assertEqual(truth["ledger"][0]["in_transit"], 5)
+        self.assertCountEqual(
+            [
+                (shipment["stage"], shipment["quantity"], shipment["due_week"])
+                for shipment in truth["shipments"]
+                if shipment["due_week"] > config.weeks
+            ],
+            [(0, 3, 2), (3, 2, 3)],
+        )
 
     def test_independent_goods_and_delays(self) -> None:
         public, evaluator = run(self.config, 17)
