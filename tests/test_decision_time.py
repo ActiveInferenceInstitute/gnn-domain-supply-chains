@@ -261,6 +261,18 @@ class DecisionTimeTests(unittest.TestCase):
                 second.score(late, result["decision"], p),
             )
 
+    def test_stock_orders_require_an_ordered_pair(self):
+        p = second.SPEC["parameters"] | dict(days=2)
+        world = dict(demand=[[2, 2, False], [5, 5, True]])
+        for invalid in ({0: 3, 1: 2}, {0, 1}, None, (False, 2), [-1, 1], (1,)):
+            with self.subTest(action=invalid), self.assertRaisesRegex(
+                ValueError, "invalid stock order"
+            ):
+                run("second", world, p, "separate_stock", policy_factory=lambda: lambda *_: invalid)
+        result = run("second", world, p, "separate_stock", policy_factory=lambda: lambda *_: (3, 2))
+        self.assertEqual(result["decision"]["orders"], [[3, 2], [3, 2]])
+        self.assertEqual(result["steps"][1]["observation"]["inventory"], [1, 0])
+
     def test_custom_decline_and_stock_order_are_binding(self):
         def decline(view, settings, arm):
             return None if view["stage"] == "purchase" else settings["low"]

@@ -25,14 +25,17 @@ def play(world, p, arm, choose):
     inventory = (0, 0)
     orders = []
     for day in range(p["days"]):
-        order = choose(dict(day=day, inventory=list(inventory)))
+        action = choose(dict(day=day, inventory=list(inventory)))
+        if type(action) not in (list, tuple):
+            raise ValueError("invalid stock order")
+        order = list(action)
         if (
             len(order) != 2
             or any(type(n) is not int or n < 0 for n in order)
             or sum(order) + sum(inventory) > p["capacity"]
         ):
             raise ValueError("invalid stock order")
-        orders.append(list(order))
+        orders.append(order)
         if day + 1 < p["days"]:
             inventory, _, _ = transition(inventory, order, world["demand"][day])
     return dict(orders=orders)
