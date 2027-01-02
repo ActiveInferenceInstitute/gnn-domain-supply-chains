@@ -1,4 +1,8 @@
 {
+  "baseline": {
+    "commit": "266422882a6ee7a3f2be6bbf0ef0f033728b00cb",
+    "measured_at": "2027-01-01"
+  },
   "default_branch": "main",
   "repo": "ActiveInferenceInstitute/gnn-domain-supply-chains",
   "schema": "aii-readiness/v1",
